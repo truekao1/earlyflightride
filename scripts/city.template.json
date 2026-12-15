@@ -1,0 +1,48 @@
+{
+  "city": "City",
+  "state": "ST",
+  "stateName": "State",
+  "citySlug": "city-slug",
+  "lastUpdated": "YYYY-MM-DD",
+  "metaDescription": "One sentence for search results.",
+  "intro": "Two or three sentences on getting to this city's airport before dawn.",
+  "listings": [
+    {
+      "name": "Operator or route",
+      "website": "https://operator location page",
+      "address": {
+        "street": "",
+        "locality": "",
+        "region": "ST",
+        "postalCode": ""
+      },
+      "phone": "",
+      "hours": "Only if the page states it",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "As published on <date>"
+        },
+        {
+          "label": "Fare",
+          "value": ""
+        }
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "label": "Location page",
+          "url": "https://..."
+        }
+      ],
+      "lastChecked": "YYYY-MM-DD"
+    }
+  ],
+  "tips": [],
+  "faqs": [
+    {
+      "q": "",
+      "a": ""
+    }
+  ]
+}

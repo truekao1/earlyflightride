@@ -1,0 +1,58 @@
+---
+layout: base.njk
+permalink: /guides/getting-to-the-airport-before-5am/
+eleventyComputed:
+  title: "Getting to the airport before 5 a.m.: what actually runs · {{ site.name }}"
+  description: "How to get to the airport for a 5 or 6 a.m. flight: reserve a ride the night before, first trains, night buses, 24-hour taxis, shuttles, or park at the airport."
+  ogType: "article"
+  pageJsonLd:
+    "@context": "https://schema.org"
+    "@type": "Article"
+    headline: "Getting to the airport before 5 a.m.: what actually runs"
+    datePublished: "2026-12-15"
+    dateModified: "2026-12-15"
+    author:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+    publisher:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: Early-flight guide
+      url: /guides/getting-to-the-airport-before-5am/
+---
+<article class="page-hero wrap prose">
+  {% include "partials/breadcrumbs.njk" %}
+  <h1>Getting to the airport before 5 a.m.: what actually runs</h1>
+  <p class="lede">Five options, and the one mistake to avoid: waiting until 3:30 a.m. to find out.</p>
+
+  <h2>1. Reserve a ride the night before</h2>
+  <p>The biggest risk with a pre-dawn on-demand rideshare is that no driver is nearby. A pre-booked transfer, a shuttle reservation, or a taxi company that takes advance bookings removes that risk. Book with a pickup time that leaves a buffer, and save the company's phone number.</p>
+
+  <h2>2. The first train of the day</h2>
+  <p>Many airport rail lines start between 4 and 5 a.m. Seattle's Link 1 Line, for example, has its first weekday southbound trip toward the airport at 4:07 a.m. from Beacon Hill. Check whether the first train gets you to the terminal in time for bag drop and security, and look up weekend and holiday schedules.</p>
+
+  <h2>3. Overnight buses</h2>
+  <p>Some regions run night buses past the airport while trains are shut down, such as Sound Transit's 597 and King County Metro's Route 124 at SEA. They are cheap but infrequent, so know the exact departure time and stop.</p>
+
+  <h2>4. A taxi from a stand, or one you call ahead</h2>
+  <p>Airport taxi stands run 24 hours at many airports, but those are for trips from the airport. For a pre-dawn trip to the airport, call a local cab company the night before and ask about advance booking.</p>
+
+  <h2>5. Drive and park</h2>
+  <p>If you're driving, airport garages and off-site lots can fill up at holidays. Our sister site <a href="https://truekao1.github.io/overflowparking/">OverflowParking</a> covers backup parking when lots fill.</p>
+
+  <h2>The night before</h2>
+  <ul>
+    <li>Check the next morning's schedule on the official source (holiday schedules differ).</li>
+    <li>Confirm your reservation and pickup point by phone or email.</li>
+    <li>Allow time for bag drop and security; airlines publish check-in cutoffs.</li>
+    <li>Have a backup: a second taxi number or the first-train time.</li>
+  </ul>
+
+  <h2>City pages</h2>
+  <ul>{% for c in cities %}<li><a href="{{ c | cityPath }}">{{ c.city }}, {{ c.state }}</a></li>{% endfor %}</ul>
+
+  {% include "partials/affiliate.njk" %}
+</article>

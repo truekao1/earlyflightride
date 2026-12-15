@@ -1,0 +1,185 @@
+{
+  "city": "Portland",
+  "state": "OR",
+  "stateName": "Oregon",
+  "citySlug": "portland",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Getting to PDX for an early flight: the MAX Red Line, taxi companies to book ahead, and scheduled shuttles from Salem, Woodburn, Corvallis and Central Oregon.",
+  "intro": "PDX is on the MAX Red Line, which FlyPDX says runs every 15 minutes, but check the first train from your stop. For pre-dawn trips, book one of the Portland cab companies listed by the airport ahead of time. From the Willamette Valley, Groome's shared shuttle says it runs all day and night.",
+  "listings": [
+    {
+      "name": "TriMet MAX Red Line",
+      "website": "https://www.flypdx.com/GroundTransportation/TriMet",
+      "locationNote": "PDX station at the south end of the terminal, reached from the ticket lobby or baggage claim level",
+      "facts": [
+        {
+          "label": "Frequency",
+          "value": "Trains depart every 15 minutes (per FlyPDX)"
+        },
+        {
+          "label": "First train",
+          "value": "Not on the airport page. Check TriMet's Red Line schedule for the first trip from your stop"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FlyPDX TriMet page",
+          "url": "https://www.flypdx.com/GroundTransportation/TriMet"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Groome Transportation (Oregon Express Shuttle)",
+      "website": "https://groometransportation.com/portland/",
+      "phone": "877-693-3785",
+      "locationNote": "Shared-ride shuttle between PDX and Woodburn, Salem and Albany/Corvallis",
+      "hours": "Says its shuttles run to and from PDX \"all day and night\"",
+      "facts": [
+        {
+          "label": "Fares",
+          "value": "Online adult fares from $45 (Woodburn), $49 (Salem), $59 (Albany/Corvallis); $2 per passenger fuel surcharge since May 5, 2026 (as listed December 15, 2026)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Groome Transportation Portland page",
+          "url": "https://groometransportation.com/portland/"
+        },
+        {
+          "label": "FlyPDX shuttles page",
+          "url": "https://www.flypdx.com/GroundTransportation/Shuttles"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Caravan Airport Transportation",
+      "website": "https://www.caravanairporttransportation.com/",
+      "phone": "541-994-9645",
+      "locationNote": "Scheduled bus/van service to PDX (listed by FlyPDX)",
+      "facts": [
+        {
+          "label": "Email",
+          "value": "admin@CaravanAirportTransportation.com"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FlyPDX shuttles page",
+          "url": "https://www.flypdx.com/GroundTransportation/Shuttles"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Central Oregon Breeze",
+      "website": "https://www.flypdx.com/GroundTransportation/Shuttles",
+      "phone": "800-847-0157",
+      "locationNote": "Scheduled bus/van service to PDX (listed by FlyPDX)",
+      "facts": [
+        {
+          "label": "Email",
+          "value": "info@cobreeze.com"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FlyPDX shuttles page",
+          "url": "https://www.flypdx.com/GroundTransportation/Shuttles"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Radio Cab",
+      "website": "https://www.radiocab.net/",
+      "phone": "503-227-1212",
+      "locationNote": "Portland taxi company listed by FlyPDX",
+      "facts": [
+        {
+          "label": "At PDX",
+          "value": "Taxis pick up inside Level 1 of the Short-Term Parking garage (\"Transportation Plaza\", taxi pillar). For a pre-dawn trip to PDX, call ahead to book."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FlyPDX taxis page",
+          "url": "https://www.flypdx.com/GroundTransportation/Taxis"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Broadway Cab",
+      "website": "https://www.broadwaycab.com/",
+      "phone": "503-333-3333",
+      "locationNote": "Portland taxi company listed by FlyPDX",
+      "facts": [
+        {
+          "label": "At PDX",
+          "value": "Taxis pick up inside Level 1 of the Short-Term Parking garage (\"Transportation Plaza\", taxi pillar). For a pre-dawn trip to PDX, call ahead to book."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FlyPDX taxis page",
+          "url": "https://www.flypdx.com/GroundTransportation/Taxis"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Flat Cab",
+      "website": "https://flattrans.com/",
+      "phone": "503-970-0033",
+      "locationNote": "Portland taxi company listed by FlyPDX",
+      "facts": [
+        {
+          "label": "At PDX",
+          "value": "Taxis pick up inside Level 1 of the Short-Term Parking garage (\"Transportation Plaza\", taxi pillar). For a pre-dawn trip to PDX, call ahead to book."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FlyPDX taxis page",
+          "url": "https://www.flypdx.com/GroundTransportation/Taxis"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "PDX Yellow Cab",
+      "website": "https://www.flypdx.com/GroundTransportation/Taxis",
+      "phone": "503-841-6328",
+      "locationNote": "Portland taxi company listed by FlyPDX",
+      "facts": [
+        {
+          "label": "At PDX",
+          "value": "Taxis pick up inside Level 1 of the Short-Term Parking garage (\"Transportation Plaza\", taxi pillar). For a pre-dawn trip to PDX, call ahead to book."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FlyPDX taxis page",
+          "url": "https://www.flypdx.com/GroundTransportation/Taxis"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    }
+  ],
+  "tips": [
+    "Look up the first MAX Red Line trip from your stop on TriMet's schedule the night before. The airport page gives frequency, not first-train times.",
+    "Coming from Salem, Woodburn or Corvallis: Groome lists online adult fares from $45 to $59, plus a $2 fuel surcharge (December 15, 2026). Reserve ahead for early departures."
+  ],
+  "faqs": [
+    {
+      "q": "How do I get to PDX at 4 a.m.?",
+      "a": "Book a taxi the night before with a company FlyPDX lists (Radio Cab 503-227-1212, Broadway Cab 503-333-3333, Flat Cab 503-970-0033, PDX Yellow Cab 503-841-6328). Or check TriMet's schedule for the first MAX Red Line train from your stop."
+    },
+    {
+      "q": "Is there a shuttle from Salem to PDX early in the morning?",
+      "a": "Groome Transportation runs shared shuttles between PDX and Woodburn, Salem and Albany/Corvallis and says it runs all day and night. Online adult fares start at $49 from Salem (December 15, 2026)."
+    }
+  ]
+}

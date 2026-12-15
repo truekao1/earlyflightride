@@ -1,0 +1,173 @@
+{
+  "city": "Seattle",
+  "state": "WA",
+  "stateName": "Washington",
+  "citySlug": "seattle",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Getting to SEA airport for an early flight: Link light rail first trains from 4:07 a.m., the 597 night bus, Metro Route 124, shuttles you can book ahead, and SEA taxi rules.",
+  "intro": "Seattle's Link 1 Line starts early. The first weekday southbound trip leaves Beacon Hill at 4:07 a.m., and trains from Northgate start at 4:40. Before that, the ST Express 597 night bus and Metro Route 124 serve the airport overnight. Shuttles from downtown hotels and from Bellingham or Yakima take reservations.",
+  "listings": [
+    {
+      "name": "Sound Transit Link light rail — 1 Line (SeaTac/Airport station)",
+      "website": "https://www.soundtransit.org/ride-with-us/routes-schedules/1-line",
+      "locationNote": "SeaTac/Airport Station, reached from the 4th floor of the airport parking garage (north end)",
+      "hours": "Weekday first southbound trips: 4:07 a.m. from Beacon Hill, 4:40 a.m. from Northgate, 5:00 a.m. from Lynnwood. Saturday: 4:13, 4:40, 5:00 a.m. Sunday: 5:19, 5:38, 5:58 a.m. (as published December 15, 2026)",
+      "facts": [
+        {
+          "label": "Best for",
+          "value": "Downtown Seattle, Capitol Hill, the U District and north to Lynnwood on weekdays and Saturdays; Sunday first trains start later"
+        },
+        {
+          "label": "Northbound",
+          "value": "First trip from SeaTac/Airport is 4:51 a.m. on weekdays and 4:48 a.m. on Saturday"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sound Transit 1 Line schedule",
+          "url": "https://www.soundtransit.org/ride-with-us/routes-schedules/1-line"
+        },
+        {
+          "label": "Port of Seattle public transit page",
+          "url": "https://www.portseattle.org/sea/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "ST Express 597 night bus",
+      "website": "https://www.soundtransit.org/ride-with-us/routes-schedules/597",
+      "locationNote": "Stops only at International Boulevard & S 176th St, below the SeaTac/Airport light rail station",
+      "hours": "Weekday and Saturday trips toward Lakewood 12:50–4:50 a.m.; toward downtown Seattle 11:30 p.m.–3:30 a.m. Sunday first trip toward Lakewood 5:20 a.m. (as published December 15, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$3 adult (as listed December 15, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Overnight hours when Link light rail is shut down, between downtown Seattle and Lakewood"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sound Transit 597 schedule",
+          "url": "https://www.soundtransit.org/ride-with-us/routes-schedules/597"
+        },
+        {
+          "label": "Port of Seattle public transit page",
+          "url": "https://www.portseattle.org/sea/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "King County Metro Route 124 (overnight on airport drives)",
+      "website": "https://www.portseattle.org/sea/ground-transportation/public-transit",
+      "locationNote": "Operates on the airport drives between 1 am and 5 am; daytime Metro stops (RapidRide A Line, 156, 161) are on International Boulevard",
+      "hours": "On the airport drives between 1 am and 5 am (per the Port of Seattle); departure times are posted at the stop",
+      "facts": [
+        {
+          "label": "Timetables",
+          "value": "Printed timetables at the Ground Transportation Information Booth, baggage claim level near door 16"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Port of Seattle public transit page",
+          "url": "https://www.portseattle.org/sea/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Premier Airport Shuttle by Capital Aeroporter",
+      "website": "https://www.portseattle.org/sea/ground-transportation/doortodoor",
+      "locationNote": "SEA: check in at the Premier counter, Floor 3 Ground Transportation Plaza of the parking garage",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Prearranged shared door-to-door van, private van, and a scheduled shared shuttle every 30 minutes between SEA and downtown Seattle"
+        },
+        {
+          "label": "Area",
+          "value": "Homes, hotels and businesses throughout the Greater Puget Sound and Western Washington"
+        },
+        {
+          "label": "Booking",
+          "value": "Reservations through the Premier Airport Shuttle website (linked from the Port page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Port of Seattle door-to-door shuttle page",
+          "url": "https://www.portseattle.org/sea/ground-transportation/doortodoor"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Airporter Shuttle / Bellair Charters",
+      "website": "https://www.airporter.com/",
+      "phone": "(866) 235-5247",
+      "locationNote": "SEA pickup on the Arrivals Drive near Door 02 (south end, baggage claim level); check-in counter near Door 00",
+      "facts": [
+        {
+          "label": "North service",
+          "value": "Anacortes/San Juan Ferry, Bellingham, Birch Bay, Blaine, Burlington, Ferndale, Lynden, LaConner, Marysville, Paine Field, Seattle, Stanwood"
+        },
+        {
+          "label": "East service",
+          "value": "Cle Elum, Ellensburg, North Bend, Yakima"
+        }
+      ],
+      "notes": "Schedules and fares are on airporter.com. Check the first departure from your town against your flight time.",
+      "sources": [
+        {
+          "label": "Port of Seattle Airporter Shuttle/Bellair page",
+          "url": "https://www.portseattle.org/transportation/airporter-shuttlebellair-charters"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "SEA airport taxis",
+      "website": "https://www.portseattle.org/sea/ground-transportation/taxis",
+      "phone": "(206) 708-6504 (SP Plus taxi curbside management)",
+      "locationNote": "Level 3 of the SEA parking garage, north and south curb",
+      "hours": "24 hours a day, 7 days a week",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Metered; $20 minimum fare for trips from SEA, plus up to $1 surcharge for on-demand taxis (King County Ordinance 19700)"
+        },
+        {
+          "label": "Note",
+          "value": "The stand serves trips from the airport. For a pre-dawn trip to SEA, book a cab company in advance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Port of Seattle taxis page",
+          "url": "https://www.portseattle.org/sea/ground-transportation/taxis"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    }
+  ],
+  "tips": [
+    "Sunday is the hard day: the first southbound Link trips start at 5:19 a.m. (Beacon Hill), so a 6 a.m. Sunday flight usually needs a pre-booked ride or the 597.",
+    "From the north end (Northgate, Lynnwood), weekday first trains leave at 4:40 and 5:00 a.m. Check the ride time to SeaTac/Airport on Sound Transit's schedule.",
+    "The Port's Ground Transportation Information Booth is at (206) 787-5906."
+  ],
+  "faqs": [
+    {
+      "q": "What time does light rail start to SEA airport?",
+      "a": "On weekdays the first southbound 1 Line trips leave Beacon Hill at 4:07 a.m., Northgate at 4:40 and Lynnwood at 5:00. Saturday is 4:13, 4:40 and 5:00, and Sunday is 5:19, 5:38 and 5:58 (Sound Transit, December 15, 2026)."
+    },
+    {
+      "q": "Is there a bus to SEA at 3 or 4 a.m.?",
+      "a": "Yes. The ST Express 597 night bus runs toward Lakewood from 12:50 to 4:50 a.m. on weekdays and Saturdays, stopping at International Blvd & S 176th St. Metro Route 124 serves the airport drives between 1 am and 5 am."
+    }
+  ]
+}
