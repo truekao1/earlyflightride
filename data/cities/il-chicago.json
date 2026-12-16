@@ -1,0 +1,259 @@
+{
+  "city": "Chicago",
+  "state": "IL",
+  "stateName": "Illinois",
+  "citySlug": "chicago",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Getting to O'Hare (ORD) for an early flight: the 24-hour CTA Blue Line, Pace Route 330 from 4:24 a.m., Metra's first North Central train, regional buses from Wisconsin, Peoria and Purdue, and O'Hare taxi rules.",
+  "intro": "Chicago is one of the easiest cities for a pre-dawn flight because the CTA Blue Line runs to O'Hare 24 hours a day. On weekdays the 3:00 a.m. train from Forest Park reaches O'Hare at 4:23 a.m., with trains every 15 minutes until about 5 a.m. Pace Route 330 reaches the Multi-Modal Facility at 4:55 a.m. on weekdays and Saturdays, and scheduled regional buses run from Wisconsin, central Illinois and Purdue.",
+  "listings": [
+    {
+      "name": "CTA Blue Line 'L' (O'Hare station)",
+      "website": "https://www.transitchicago.com/blueline/",
+      "locationNote": "O'Hare station, lower level of the parking garage; from Terminals 1, 2 and 3 follow \"Trains to City\" signs through the basement-level tunnels (Terminal 5: ride the ATS to Terminal 2 or 3 first)",
+      "hours": "24 hours, every day. Weekday early-morning trains toward O'Hare leave Forest Park every 15 minutes (3:00, 3:15, 3:30 a.m. ...); the 3:00 a.m. trip leaves Clark/Lake at 3:41 and Logan Square at 3:55 and arrives at O'Hare at 4:23 a.m. From about 5 a.m., every 7 to 10 minutes (weekday timetable effective Nov. 15, 2026, as published December 15, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$2.50 regular 'L' fare to the airport; $5 when boarding at O'Hare (as listed December 15, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown (the Loop), Logan Square, Jefferson Park and the West Side, at any hour"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CTA Blue Line page",
+          "url": "https://www.transitchicago.com/blueline/"
+        },
+        {
+          "label": "CTA Blue Line weekday timetable (PDF)",
+          "url": "https://www.transitchicago.com/assets/1/6/rail-tt_blue.pdf"
+        },
+        {
+          "label": "CTA fares",
+          "url": "https://www.transitchicago.com/fares/"
+        },
+        {
+          "label": "O'Hare public transit page",
+          "url": "https://www.flychicago.com/ohare/tofrom/publictransit/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Pace Route 330 Mannheim–LaGrange Roads",
+      "website": "https://www.pacebus.com/route/330",
+      "locationNote": "Ends at the Multi-Modal Facility (MMF), 10255 W. Zemke Blvd, bus bays 8 and 9; ride the Airport Transit System (ATS) to the terminals",
+      "hours": "Weekday first northbound trip leaves Mannheim/Lake at 4:24 a.m., Rosemont CTA station 4:44, and arrives at the MMF at 4:55 a.m. (next arrival 5:17). Saturday: Mannheim/Lake 4:23, MMF 4:55 a.m. Sunday: Mannheim/Lake 5:23, MMF 5:55 a.m. (schedule effective May 31, 2026, as published December 15, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$2.00 with Ventra, $2.25 cash (as listed December 15, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Stops along Mannheim Road (Cermak, Roosevelt, Lake, Grand, Irving Park), the Rosemont CTA station, and LaGrange Road south to Archer/Harlem, weekdays and Saturdays; Sunday service starts later"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pace Route 330 page",
+          "url": "https://www.pacebus.com/route/330"
+        },
+        {
+          "label": "Pace Route 330 schedule (PDF)",
+          "url": "https://www.pacebus.com/sites/default/files/2026-05/PaceRt330_20260531_RTA.pdf"
+        },
+        {
+          "label": "O'Hare public transit page",
+          "url": "https://www.flychicago.com/ohare/tofrom/publictransit/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Metra North Central Service (O'Hare Transfer)",
+      "website": "https://metra.com/schedules?line=NCS",
+      "locationNote": "O'Hare Transfer station, behind the Multi-Modal Facility (northeast corner of the building); ride the ATS from the terminals",
+      "hours": "Weekdays only. First inbound train leaves Antioch at 5:12 a.m. and reaches O'Hare Transfer at 6:13 a.m. First outbound train leaves Union Station at 7:10 a.m. and reaches O'Hare Transfer at 7:44 a.m. (as published December 15, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Zone-based; tickets can be bought from the conductor on the train"
+        },
+        {
+          "label": "Best for",
+          "value": "North and northwest suburbs on the Antioch line (Buffalo Grove, Wheeling, Vernon Hills, Grayslake) on weekdays; too late for most pre-7 a.m. flights"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metra North Central Service schedule (PDF)",
+          "url": "https://schedules.metrarail.com/pdf/NCS.pdf"
+        },
+        {
+          "label": "O'Hare public transit page",
+          "url": "https://www.flychicago.com/ohare/tofrom/publictransit/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Coach USA / Van Galder",
+      "website": "https://www.coachusa.com/van-galder-bus-company",
+      "phone": "1-800-747-0994",
+      "locationNote": "Scheduled regional buses use the Multi-Modal Facility (MMF), 10255 W. Zemke Blvd; ride the ATS to and from the terminals",
+      "facts": [
+        {
+          "label": "Serves",
+          "value": "Madison and Janesville, WI; South Beloit and Rockford, IL (also Midway and downtown Chicago)"
+        },
+        {
+          "label": "Schedule",
+          "value": "Runs the same schedule 365 days a year; departure times and tickets through the Coach USA booking search"
+        }
+      ],
+      "notes": "Check the first departure from your town against your flight time before booking.",
+      "sources": [
+        {
+          "label": "Van Galder Bus Company page",
+          "url": "https://www.coachusa.com/van-galder-bus-company"
+        },
+        {
+          "label": "O'Hare shuttles and buses page",
+          "url": "https://www.flychicago.com/ohare/ToFrom/shuttles/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Peoria Charter Coach",
+      "website": "https://peoriacharter.com/",
+      "phone": "(800) 448-0572",
+      "locationNote": "All O'Hare pickups are at the Multi-Modal Facility (MMF); drop-offs are listed as O'Hare Terminal 2 Departures",
+      "facts": [
+        {
+          "label": "Serves",
+          "value": "Peoria (Bradley, City Link), Bloomington-Normal (Illinois State, Illinois Wesleyan, Uptown Station, Bloomington/Normal Airport), Champaign-Urbana (University of Illinois, Illinois Terminal), plus Chicago suburban stops and Midway"
+        },
+        {
+          "label": "Schedule",
+          "value": "Times and fares through the schedule search on peoriacharter.com"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Peoria Charter home page",
+          "url": "https://peoriacharter.com/"
+        },
+        {
+          "label": "O'Hare shuttles and buses page",
+          "url": "https://www.flychicago.com/ohare/ToFrom/shuttles/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Lafayette Limo — Purdue/West Lafayette shuttle",
+      "website": "https://www.lafayettelimo.com/services/ohare-airport-shuttle-service",
+      "phone": "(765) 497-3828",
+      "locationNote": "Pickups in West Lafayette (Lafayette Limo office, State St. south of PMU, Purdue West, Home2 Suites) and Jasper County Airport; arrives at O'Hare",
+      "hours": "Earliest scheduled run leaves the Lafayette Limo office at 4:15 a.m. Eastern and arrives at O'Hare at 6:40 a.m. Central; later runs at 10:15 a.m. and 3:15 p.m. (as published December 15, 2026). Extra departures during Purdue breaks",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$55 one way, $110 round trip online; $60 cash to the driver for last-minute seats, if available (as listed December 15, 2026)"
+        },
+        {
+          "label": "Booking",
+          "value": "Paid reservations at least 24 hours ahead; buses run only if reservations are made"
+        }
+      ],
+      "notes": "The company recommends arriving at O'Hare at least 2 hours before domestic and 3 hours before international flights.",
+      "sources": [
+        {
+          "label": "Lafayette Limo O'Hare shuttle page",
+          "url": "https://www.lafayettelimo.com/services/ohare-airport-shuttle-service"
+        },
+        {
+          "label": "O'Hare shuttles and buses page",
+          "url": "https://www.flychicago.com/ohare/ToFrom/shuttles/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Reindeer Shuttle — Purdue to O'Hare",
+      "website": "https://www.reindeershuttle.com/",
+      "phone": "765-637-5124",
+      "locationNote": "Northbound pickups at Quality Inn, Co-Rec Circle Drive and PMU in West Lafayette; O'Hare drop-offs go to Terminal 5, and O'Hare pickups are at the Multi-Modal Facility",
+      "hours": "First northbound run leaves Quality Inn at 6:00 a.m. Eastern (Co-Rec 6:15, PMU 6:30) and reaches O'Hare 8:30–8:45 a.m. Central; later runs at 10:00 a.m. and 2:00 p.m. Eastern (general schedule, subject to change, as published December 15, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "O'Hare one way $70 general public, $65 students and Purdue Alumni Association, paid online; walk-up $75 cash; fares include a fuel surcharge (as listed December 15, 2026)"
+        },
+        {
+          "label": "Booking",
+          "value": "Tickets must be bought online at least 24 hours ahead"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reindeer Shuttle schedule and pricing",
+          "url": "https://www.reindeershuttle.com/"
+        },
+        {
+          "label": "O'Hare shuttles and buses page",
+          "url": "https://www.flychicago.com/ohare/ToFrom/shuttles/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "O'Hare taxis",
+      "website": "https://www.flychicago.com/ohare/tofrom/taxi/pages/default.aspx",
+      "phone": "1-888-928-2227 (wheelchair-accessible taxis)",
+      "locationNote": "Taxi stands at the lower-level curb outside baggage claim at each terminal",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Metered by time and mileage; the airport lists an average fare of $50 from O'Hare to downtown Chicago (as listed December 15, 2026). City taxi fare rates changed July 1, 2026"
+        },
+        {
+          "label": "Note",
+          "value": "The stands serve trips from the airport. Suburban taxis must be pre-arranged with a suburban taxi company. For a pre-dawn trip to O'Hare, book a cab company in advance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "O'Hare taxi, limo and rideshare page",
+          "url": "https://www.flychicago.com/ohare/tofrom/taxi/pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    }
+  ],
+  "tips": [
+    "Blue Line from downtown: on weekdays the early trains leave Clark/Lake at 3:41, 3:56 and 4:11 a.m. and arrive at O'Hare at 4:23, 4:38 and 4:53 a.m. (CTA timetable, December 15, 2026).",
+    "Regional buses and Pace use the Multi-Modal Facility (MMF), not the terminals. Allow time for the Airport Transit System (ATS) ride to your terminal.",
+    "Terminal 5 has no direct Blue Line tunnel: ride the ATS from Terminal 2 or 3.",
+    "Metra's North Central Service runs weekdays only, and its first train reaches O'Hare Transfer at 6:13 a.m., too late for most 6 a.m. departures."
+  ],
+  "faqs": [
+    {
+      "q": "Does the Blue Line run all night to O'Hare?",
+      "a": "Yes. The CTA says the Blue Line provides 24-hour service between O'Hare and Forest Park. On weekdays the early-morning trains from Forest Park run every 15 minutes, and the 3:00 a.m. trip arrives at O'Hare at 4:23 a.m. (December 15, 2026)."
+    },
+    {
+      "q": "How much is the Blue Line to O'Hare?",
+      "a": "The regular 'L' fare is $2.50. Boarding at O'Hare costs $5 (CTA fares page, December 15, 2026)."
+    },
+    {
+      "q": "Is there a bus to O'Hare before 5 a.m.?",
+      "a": "Pace Route 330 arrives at the Multi-Modal Facility at 4:55 a.m. on weekdays and Saturdays, starting from Mannheim/Lake at 4:24 or 4:23 a.m. On Sundays the first trip arrives at 5:55 a.m. (schedule effective May 31, 2026)."
+    }
+  ]
+}
