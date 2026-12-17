@@ -1,0 +1,341 @@
+{
+  "city": "Denver",
+  "state": "CO",
+  "stateName": "Colorado",
+  "citySlug": "denver",
+  "lastUpdated": "2026-12-16",
+  "metaDescription": "Getting to Denver International Airport (DEN) for an early flight: the A Line's first 3:00 a.m. train from Union Station, SkyRide buses from Boulder and Aurora before 4 a.m., Groome and Landline shuttles from Colorado Springs and Fort Collins, and DEN taxi flat rates.",
+  "intro": "Denver's first A Line train leaves Union Station at 3:00 a.m. and reaches the airport at 3:37 a.m., then runs every 30 minutes in the early morning. RTD's airport buses start even earlier: SkyRide AT from Aurora arrives at 3:45 a.m. and AB1 from Boulder at about 4:10 a.m. Groome shuttles from Colorado Springs and Fort Collins arrive at DEN at 4:25 and 4:05 a.m.",
+  "listings": [
+    {
+      "name": "RTD A Line train (Union Station to Denver Airport)",
+      "website": "https://app.rtd-denver.com/en-US/route/A/schedule",
+      "locationNote": "Denver Airport Station at the DEN Transit Center, Level 1, at the south end of Jeppesen Terminal beneath the Westin hotel; the train ride from Union Station takes 37 minutes",
+      "hours": "First train leaves Union Station at 3:00 a.m. (38th & Blake 3:04, 40th & Colorado 3:09, Central Park 3:13, Peoria 3:16, 40th & Airport–Gateway Park 3:22, 61st & Peña 3:25) and arrives at the airport at 3:37 a.m.; then every 30 minutes (3:30, 4:00, 4:30 a.m. ...) in the early morning, every day. Last train from Union Station 12:30 a.m. (as published December 16, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Airport fare: $10 Airport Day Pass (standard); discount fares include the airport; youth 19 and under ride free (as listed December 16, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown Denver, Union Station, RiNo, Central Park and Aurora stations along the line"
+        }
+      ],
+      "notes": "DEN's overview page describes the A Line as running 24/7, but RTD's published schedule shows no trains leaving Union Station between 12:30 a.m. and 3:00 a.m.",
+      "sources": [
+        {
+          "label": "RTD Route A schedule",
+          "url": "https://app.rtd-denver.com/en-US/route/A/schedule"
+        },
+        {
+          "label": "RTD GTFS schedule data (feed valid Sept. 27, 2026–Mar. 27, 2027)",
+          "url": "https://www.rtd-denver.com/files/gtfs/google_transit.zip"
+        },
+        {
+          "label": "RTD fares",
+          "url": "https://www.rtd-denver.com/fares-passes/fares"
+        },
+        {
+          "label": "DEN getting to and from page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "RTD SkyRide AB1 (Boulder / Denver Airport)",
+      "website": "https://app.rtd-denver.com/en-US/route/AB1/schedule",
+      "locationNote": "Starts at Downtown Boulder Station (Gate 2), with stops on Broadway near CU Boulder and at US 36 & Flatiron Station; ends at Denver Airport Station at the DEN Transit Center, Level 1, at the south end of Jeppesen Terminal beneath the Westin hotel",
+      "hours": "Weekdays: first bus leaves Downtown Boulder Station at 2:57 a.m. (Broadway & University 3:03, US 36 & Flatiron Station 3:33) and arrives at DEN at 4:10 a.m.; next leaves 4:27, arriving 5:40. Saturday: 3:04 a.m., arriving 4:17. Sunday: 3:03 a.m., arriving 4:14 (schedule in effect December 16, 2026). From January 3, 2027 the weekday first trip is listed at 2:45 a.m., arriving 4:07",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Airport fare: $10 Airport Day Pass (standard); discount fares include the airport; youth 19 and under ride free (as listed December 16, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Boulder, CU Boulder and Broomfield (Flatiron) on the US 36 corridor"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RTD Route AB1 schedule",
+          "url": "https://app.rtd-denver.com/en-US/route/AB1/schedule"
+        },
+        {
+          "label": "RTD GTFS schedule data (feed valid Sept. 27, 2026–Mar. 27, 2027)",
+          "url": "https://www.rtd-denver.com/files/gtfs/google_transit.zip"
+        },
+        {
+          "label": "RTD fares",
+          "url": "https://www.rtd-denver.com/fares-passes/fares"
+        },
+        {
+          "label": "DEN public bus or train page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/public-bus-or-train-rtd/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "RTD SkyRide AT (Arapahoe County / Denver Airport)",
+      "website": "https://app.rtd-denver.com/en-US/route/AT/schedule",
+      "locationNote": "Early trips start at Nine Mile Station (Gate H) in Aurora; later trips start at Arapahoe at Village Center Station (Gate A); ends at Denver Airport Station at the DEN Transit Center, Level 1, at the south end of Jeppesen Terminal beneath the Westin hotel",
+      "hours": "Weekdays: first bus leaves Nine Mile Station at 3:19 a.m. and arrives at DEN at 3:45 a.m.; then 3:49 (arr. 4:15) and 4:12 (arr. 4:38). First trip from Arapahoe at Village Center Station 4:05 a.m., arriving 4:45. Saturday and Sunday: Nine Mile 3:17 a.m., arriving 3:45 (schedule in effect December 16, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Airport fare: $10 Airport Day Pass (standard); discount fares include the airport; youth 19 and under ride free (as listed December 16, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Aurora (Nine Mile Station on the R Line) and the Denver Tech Center area (Arapahoe at Village Center)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RTD Route AT schedule",
+          "url": "https://app.rtd-denver.com/en-US/route/AT/schedule"
+        },
+        {
+          "label": "RTD GTFS schedule data (feed valid Sept. 27, 2026–Mar. 27, 2027)",
+          "url": "https://www.rtd-denver.com/files/gtfs/google_transit.zip"
+        },
+        {
+          "label": "RTD fares",
+          "url": "https://www.rtd-denver.com/fares-passes/fares"
+        },
+        {
+          "label": "DEN public bus or train page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/public-bus-or-train-rtd/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "RTD Route 104L (Wagon Road / Denver Airport Limited)",
+      "website": "https://app.rtd-denver.com/en-US/route/104L/schedule",
+      "locationNote": "Starts at Wagon Road Park-n-Ride (Gate B) and runs along 104th Avenue; ends at Denver Airport Station at the DEN Transit Center, Level 1, at the south end of Jeppesen Terminal beneath the Westin hotel",
+      "hours": "Weekdays: first bus leaves Wagon Road Park-n-Ride at 3:50 a.m. (104th & Washington 3:57, 104th & Reunion Pkwy 4:24) and arrives at DEN at 4:40 a.m.; then hourly (4:50, arriving 5:40). Saturday: 3:52 a.m., arriving 4:37. Sunday: 3:53 a.m., arriving 4:38 (schedule in effect December 16, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Airport fare: $10 Airport Day Pass (standard); discount fares include the airport; youth 19 and under ride free (as listed December 16, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Wagon Road Park-n-Ride and stops along 104th Avenue, including 104th & Washington and Reunion"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RTD Route 104L schedule",
+          "url": "https://app.rtd-denver.com/en-US/route/104L/schedule"
+        },
+        {
+          "label": "RTD GTFS schedule data (feed valid Sept. 27, 2026–Mar. 27, 2027)",
+          "url": "https://www.rtd-denver.com/files/gtfs/google_transit.zip"
+        },
+        {
+          "label": "RTD fares",
+          "url": "https://www.rtd-denver.com/fares-passes/fares"
+        },
+        {
+          "label": "DEN public bus or train page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/public-bus-or-train-rtd/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "RTD Route 145X (Brighton / Denver Airport)",
+      "website": "https://app.rtd-denver.com/en-US/route/145X/schedule",
+      "locationNote": "Starts at US 85 & Bridge St Park-n-Ride in Brighton, with stops on S 4th Ave and Sable Blvd; ends at Denver Airport Station at the DEN Transit Center, Level 1, at the south end of Jeppesen Terminal beneath the Westin hotel",
+      "hours": "Every day: first bus leaves US 85 & Bridge St Park-n-Ride at 3:51 a.m. and arrives at DEN at 4:20 a.m.; the second trip leaves at 5:01 a.m., arriving 5:30. Only two airport-bound trips are scheduled in the early morning (schedule in effect December 16, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Airport fare: $10 Airport Day Pass (standard); discount fares include the airport; youth 19 and under ride free (as listed December 16, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Brighton and the Sable Blvd / 120th Ave corridor"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RTD Route 145X schedule",
+          "url": "https://app.rtd-denver.com/en-US/route/145X/schedule"
+        },
+        {
+          "label": "RTD GTFS schedule data (feed valid Sept. 27, 2026–Mar. 27, 2027)",
+          "url": "https://www.rtd-denver.com/files/gtfs/google_transit.zip"
+        },
+        {
+          "label": "RTD fares",
+          "url": "https://www.rtd-denver.com/fares-passes/fares"
+        },
+        {
+          "label": "DEN public bus or train page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/public-bus-or-train-rtd/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "RTD Route 169L (Buckley / Tower DIA Limited)",
+      "website": "https://app.rtd-denver.com/en-US/route/169L/schedule",
+      "locationNote": "Starts at Smoky Hill Rd & Pheasant Run Pkwy in southeast Aurora, runs up Buckley Rd and Tower Rd (hotel area at 63rd–71st Ave); ends at Denver Airport Station at the DEN Transit Center, Level 1, at the south end of Jeppesen Terminal beneath the Westin hotel",
+      "hours": "Weekdays and Saturday: first bus leaves Smoky Hill Rd & Pheasant Run Pkwy at 3:53 a.m. (Tower Rd & 63rd Ave about 4:32) and arrives at DEN at 4:44 a.m.; next arrives 5:44. Sunday: 3:55 a.m., arriving 4:44 (schedule in effect December 16, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Airport fare: $10 Airport Day Pass (standard); discount fares include the airport; youth 19 and under ride free (as listed December 16, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Southeast Aurora along Buckley Road and the Tower Road hotels"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RTD Route 169L schedule",
+          "url": "https://app.rtd-denver.com/en-US/route/169L/schedule"
+        },
+        {
+          "label": "RTD GTFS schedule data (feed valid Sept. 27, 2026–Mar. 27, 2027)",
+          "url": "https://www.rtd-denver.com/files/gtfs/google_transit.zip"
+        },
+        {
+          "label": "RTD fares",
+          "url": "https://www.rtd-denver.com/fares-passes/fares"
+        },
+        {
+          "label": "DEN public bus or train page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/public-bus-or-train-rtd/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Groome Transportation — Colorado Springs, Monument, Castle Rock",
+      "website": "https://groometransportation.com/colorado-springs/",
+      "phone": "719-687-3456",
+      "locationNote": "Pickups by reservation at the Groome Park & Ride (3003 Willamette Pl, Colorado Springs, free parking up to 30 days), DoubleTree, The Antlers, The Academy Hotel, Monument Park-n-Ride and Castle Rock Days Inn; at DEN the shuttle uses the east side of baggage claim, door 505, Island 5",
+      "hours": "First run leaves the Colorado Springs Park & Ride at 2:05 a.m. (DoubleTree 2:15, The Antlers 2:30, Academy Hotel 2:50, Monument 3:10, Castle Rock 3:35) and arrives at DEN at 4:25 a.m.; next run leaves 3:35 a.m., arriving 5:55 (as published December 16, 2026; schedules subject to change)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Adult from $55 online / $60 (Groome Park & Ride), $59 / $64 (Colorado Springs hotels), $45 / $50 (Monument or Castle Rock); plus a $2.00 per passenger fuel surcharge (starting prices, as listed December 16, 2026)"
+        },
+        {
+          "label": "Booking",
+          "value": "Advance reservations encouraged, at least 24 hours ahead; all stops by reservation only"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Groome Colorado Springs shuttle page",
+          "url": "https://groometransportation.com/colorado-springs/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Groome Transportation — Fort Collins and Loveland",
+      "website": "https://groometransportation.com/fort-collins-loveland/",
+      "locationNote": "Home or hotel pickup in Fort Collins, Loveland, Windsor and Timnath, or scheduled stops at Colorado State University, Harmony Transfer Center (Fort Collins) and Northern Colorado Regional Airport (Loveland); at DEN, shuttle pickups are on the East (Blue) side at Door 515",
+      "hours": "First run: home/hotel or CSU pickup 2:05 a.m., Harmony Transfer Center 2:35, Northern Colorado Regional Airport 2:55, arriving at DEN at 4:05 a.m.; then hourly (3:05 a.m. from CSU, arriving 5:05) (as published December 16, 2026). The company warns I-25 construction may add 10–15 minutes",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Adult from $29 at Harmony Transfer Center, CSU or Northern Colorado Regional Airport; home/hotel service in Fort Collins, Loveland, Windsor and Timnath from $55 (starting prices, as listed December 16, 2026)"
+        },
+        {
+          "label": "Booking",
+          "value": "Advance reservations encouraged, at least 24 hours ahead"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Groome Fort Collins & Loveland shuttle page",
+          "url": "https://groometransportation.com/fort-collins-loveland/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Landline — Fort Collins / Loveland / Cheyenne to DEN",
+      "website": "https://landline.com/fort-collins",
+      "phone": "(888) 428-1149",
+      "locationNote": "Stops at CSU Transit Center (North Drive), Harmony Transfer Center (east covered shelter), Hilton Fort Collins and the Landline lot at Northern Colorado Regional Airport (4900 Earhart Rd, Loveland; free parking up to 3 weeks), plus Cheyenne and F.E. Warren AFB with a change in Fort Collins. At DEN: Terminal West, Level 5, outside Doors 502 to 506",
+      "facts": [
+        {
+          "label": "Schedule",
+          "value": "Up to 20 departures a day to DEN; times through the booking search on landline.com (as listed December 16, 2026)"
+        },
+        {
+          "label": "Fare",
+          "value": "From $29 one-way (as listed December 16, 2026)"
+        }
+      ],
+      "notes": "December 14–17, 2026: CSU pickups move to Moby Drive, on the south side of the Moby Arena parking lot, at CSU's request.",
+      "sources": [
+        {
+          "label": "Landline Fort Collins to DEN page",
+          "url": "https://landline.com/fort-collins"
+        },
+        {
+          "label": "Landline home page",
+          "url": "https://landline.com/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "DEN taxis",
+      "website": "https://www.flydenver.com/parking-and-transportation/to-and-from/taxi/",
+      "locationNote": "Taxis serve Jeppesen Terminal, Level 5, Island 1 (Doors 505, 507 and 511 East; 506, 510 and 512 West). Companies listed by the airport include Metro Taxi/Taxi Fiesta (303) 333-3333, Union Taxi Cooperative (303) 922-2222, Green Taxi Cooperative (303) 806-8888 and All Cities Taxi (720) 440-7000",
+      "hours": "The airport says taxi service is available 24 hours a day, 7 days a week",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Flat rates from DEN (airport access fee included): Downtown Denver (Zone A) $72.04, Denver Tech Center (Zone B) $80.04, Boulder (Zone C) $115.04, Tower Road (Zone D) $37.04; other trips are metered plus a $6.04 airport access fee (as listed December 16, 2026)"
+        },
+        {
+          "label": "Note",
+          "value": "For a pre-dawn ride to the airport, call one of the cab companies ahead of time; the airport stands serve trips from DEN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DEN taxi page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/taxi/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    }
+  ],
+  "tips": [
+    "A Line overnight gap: RTD's schedule shows the last train from Union Station at 12:30 a.m. and the first at 3:00 a.m. (arriving 3:37 a.m.). DEN's own page calls the line 24/7, so check the RTD schedule for your date.",
+    "All RTD trains and buses stop at Denver Airport Station on Level 1 of the Transit Center, below the Westin. From there it is an escalator ride up to the Jeppesen Terminal.",
+    "Trips to or from DEN need an airport fare: the $10 Airport Day Pass covers the whole RTD system for the day. Youth 19 and under ride free (RTD fares page, December 16, 2026).",
+    "RTD's newest airport route, SkyRide AL from Longmont, starts later: the first bus arrives at DEN at 7:14 a.m., too late for most early flights.",
+    "From January 3, 2027, RTD's schedule data moves the first weekday AB1 from Boulder to 2:45 a.m., arriving 4:07 a.m."
+  ],
+  "faqs": [
+    {
+      "q": "What time does the first A Line train leave for Denver airport?",
+      "a": "RTD's schedule shows the first A Line train leaving Union Station at 3:00 a.m. and arriving at Denver Airport Station at 3:37 a.m. every day, then every 30 minutes in the early morning (December 16, 2026)."
+    },
+    {
+      "q": "How much is the train to Denver airport?",
+      "a": "Trips to or from the airport need an airport fare product. RTD lists the Airport Day Pass at $10 for standard fares; discount fares include the airport, and youth 19 and under ride free (as listed December 16, 2026)."
+    },
+    {
+      "q": "How much is a taxi from Denver airport to downtown?",
+      "a": "DEN lists a flat rate of $72.04 from the airport to Downtown Denver (Zone A), including the airport access fee. Flat rates also apply to the Denver Tech Center ($80.04), Boulder ($115.04) and Tower Road ($37.04) (as listed December 16, 2026)."
+    }
+  ]
+}
