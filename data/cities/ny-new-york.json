@@ -1,0 +1,263 @@
+{
+  "city": "New York",
+  "state": "NY",
+  "stateName": "New York",
+  "citySlug": "new-york",
+  "lastUpdated": "2026-12-17",
+  "metaDescription": "Getting to JFK, LaGuardia (LGA) and Newark (EWR) for an early flight from New York City: 24/7 subway + AirTrain JFK, LIRR, free Q70 LaGuardia Link and M60 SBS buses, 24/7 PATH + NJ Transit Bus 62 to EWR, NJ Transit rail, Newark Airport Express, GO Airlink NYC and NYC yellow taxi airport fares.",
+  "intro": "New York City has 24/7 public transit to all three major airports, though the pre-dawn routes differ from daytime trips. For JFK, the subway (E, J, Z to Jamaica or Far Rockaway-bound A to Howard Beach) connects to 24/7 AirTrain JFK ($11.75 combined), while LIRR offers a faster ride from Penn Station, Grand Central or Atlantic Terminal. For LaGuardia, the free Q70 LaGuardia Link bus and M60 Select Bus Service serve the terminals around the clock. For Newark Liberty (EWR), NJ Transit trains only run between about 5 a.m. and 1 a.m. — for earlier flights, take the 24/7 PATH train from World Trade Center to Newark Penn Station and transfer to NJ Transit Bus 62 ($4.90 combined).",
+  "listings": [
+    {
+      "name": "MTA Subway (E, J or Z) + AirTrain JFK via Jamaica Station",
+      "website": "https://www.mta.info/guides/airports/jfk",
+      "locationNote": "Take a Jamaica Center-bound E, J or Z subway train to Sutphin Blvd–Archer Av–JFK Airport, exit the subway turnstiles and take the elevator, escalator or stairs to Jamaica Station for AirTrain JFK to all airport terminals",
+      "hours": "Subway and AirTrain JFK operate 24/7; AirTrain runs every 5–15 minutes between terminals. Note that E and J trains run local overnight, so allow extra time before dawn (as listed December 17, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$11.75 total for most riders ($3.00 subway + $8.75 AirTrain JFK via contactless/OMNY; children under 5 ride AirTrain free; AirTrain group fare caps up to 5 riders at $26.75 when tapping the same card within 5 minutes, as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Midtown Manhattan, Queens and Brooklyn riders heading to JFK on a budget at any hour"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MTA guide to JFK Airport",
+          "url": "https://www.mta.info/guides/airports/jfk"
+        },
+        {
+          "label": "Port Authority AirTrain JFK page",
+          "url": "https://www.jfkairport.com/transportation/airtrain"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "MTA Subway (A train) + AirTrain JFK via Howard Beach",
+      "website": "https://www.mta.info/guides/airports/jfk",
+      "locationNote": "Take a Far Rockaway-bound A train (not Lefferts Blvd-bound) to Howard Beach–JFK Airport Station and transfer directly to AirTrain JFK for all terminals",
+      "hours": "Subway and AirTrain JFK operate 24/7; the A train runs local overnight, so budget extra travel time for pre-dawn departures (as listed December 17, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$11.75 total for most riders ($3.00 subway + $8.75 AirTrain JFK via contactless/OMNY; unlimited passes are not accepted on AirTrain, as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Lower Manhattan, West Side Manhattan and Brooklyn riders on the A line heading to JFK"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MTA guide to JFK Airport",
+          "url": "https://www.mta.info/guides/airports/jfk"
+        },
+        {
+          "label": "Port Authority AirTrain JFK page",
+          "url": "https://www.jfkairport.com/transportation/airtrain"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Long Island Rail Road (LIRR) + AirTrain JFK via Jamaica",
+      "website": "https://www.mta.info/guides/airports/jfk",
+      "locationNote": "Board LIRR at Penn Station, Grand Central Madison or Atlantic Terminal (Downtown Brooklyn) to Jamaica Station (all branches except Port Washington pass through Jamaica; verify the train stops there), then take AirTrain JFK on the upper level to all terminals",
+      "hours": "Frequent service from early morning through late night; check the MTA TrainTime app for exact pre-dawn departures from Penn Station, Grand Central or Atlantic Terminal",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$14.00 off-peak or $16.00 peak total from Manhattan or Brooklyn ($5.25 off-peak / $7.25 peak LIRR ticket to Jamaica + $8.75 AirTrain JFK, as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Fastest public-transit trip to JFK from Midtown Manhattan or Downtown Brooklyn"
+        }
+      ],
+      "notes": "MTA advises sitting near the front of an eastbound LIRR train to be closer to the AirTrain transfer at Jamaica.",
+      "sources": [
+        {
+          "label": "MTA guide to JFK Airport",
+          "url": "https://www.mta.info/guides/airports/jfk"
+        },
+        {
+          "label": "Port Authority AirTrain JFK page",
+          "url": "https://www.jfkairport.com/transportation/airtrain"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "MTA Q70 LaGuardia Link bus (LGA)",
+      "website": "https://www.mta.info/guides/airports/laguardia",
+      "locationNote": "Nonstop bus connecting Jackson Heights–Roosevelt Ave / 74 St–Broadway (E, F, M, R, 7 subway) and Woodside (LIRR, 7 subway) to LaGuardia Airport Terminals B and C; connect via free airport shuttle from Terminal B to Terminal A",
+      "hours": "Operates 24/7 (check MTA schedules for overnight headways)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Q70 bus is free; connecting subway fare is $3.00 or LIRR to Woodside is $5.25 off-peak / $7.25 peak (as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Midtown Manhattan, Queens and LIRR riders heading to LaGuardia Airport"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MTA guide to LaGuardia Airport",
+          "url": "https://www.mta.info/guides/airports/laguardia"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "MTA M60 Select Bus Service (Uptown Manhattan to LGA)",
+      "website": "https://www.mta.info/guides/airports/laguardia",
+      "locationNote": "Boards in Uptown Manhattan along Broadway (106th, 116th, 120th St) and across 125th Street (near subway connections), then runs through Astoria and stops at every LaGuardia Airport terminal",
+      "hours": "Operates 24/7 (allow up to an hour or more depending on traffic)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$3.00 for most riders; free transfer from the subway within two hours (as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Upper West Side, Morningside Heights, Harlem and Astoria riders heading to LaGuardia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MTA guide to LaGuardia Airport",
+          "url": "https://www.mta.info/guides/airports/laguardia"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "PATH Train + NJ Transit Bus 62 (24/7 Lower Manhattan to EWR)",
+      "website": "https://www.mta.info/guides/airports/newark-ewr",
+      "locationNote": "Take the PATH train from World Trade Center Station in Lower Manhattan to Newark Penn Station, then follow signs to the bus lanes for NJ Transit Bus 62 to Newark Liberty International Airport (EWR) terminals",
+      "hours": "24-hour service; Bus 62 runs every 15 minutes or better on weekdays and Saturdays, and every 30 minutes or better on Sundays and overnight (as listed December 17, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$4.90 total ($3.00 PATH via contactless/TAPP + $1.90 NJ Transit Bus 62 via vending machine, NJ Transit app or exact change onboard, as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Pre-5 a.m. flights from EWR (when NJ Transit rail is not running) and lowest-cost transit from Lower Manhattan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MTA guide to Newark Airport",
+          "url": "https://www.mta.info/guides/airports/newark-ewr"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "NJ Transit Rail (NEC / NJCL) + AirTrain Newark (EWR)",
+      "website": "https://www.mta.info/guides/airports/newark-ewr",
+      "locationNote": "Board an airport-stopping Northeast Corridor or North Jersey Coast Line train (look for the airplane icon or 'EWR') at New York Penn Station or Newark Penn Station to Newark Liberty International Airport Station, then transfer to AirTrain Newark (allow 15–20 minutes from rail station to terminal)",
+      "hours": "Not 24/7: NJ Transit rail runs between about 5:00 a.m. and 1:00 a.m. (for overnight/pre-5 a.m. trips, use PATH + Bus 62). Note: weekday AirTrain service between the rail station and terminals is replaced by shuttle buses from 5:00 a.m. to 3:00 p.m. (as listed December 17, 2026)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "$16.80 from New York Penn Station, or $14.95 via PATH ($3.00) + NJ Transit from Newark Penn ($11.95); NJ Transit airport rail tickets include the $8.50 AirTrain fare — keep your ticket to scan at AirTrain (as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Midtown Manhattan riders catching morning flights after 5 a.m. from Newark Liberty"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MTA guide to Newark Airport",
+          "url": "https://www.mta.info/guides/airports/newark-ewr"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Newark Airport Express bus (Coach USA — Midtown Manhattan to EWR)",
+      "website": "https://www.coachusa.com/airport-transportation/newark-airport",
+      "locationNote": "Boards in Midtown Manhattan at Grand Central Station (41st St between Lexington & Park), Bryant Park (42nd St & 5th Ave) and Port Authority Bus Terminal (41st St between 8th & 9th Ave), with drop-off at EWR Terminals A, B and C",
+      "hours": "All-day scheduled service; check Coach USA's current timetable before booking for exact first-bus departure times from Midtown",
+      "facts": [
+        {
+          "label": "Ticket rules",
+          "value": "A Newark Airport Express ticket is valid for any scheduled departure time; Coach USA recommends arriving 2 hours early for domestic flights (Terminals A/C) and 3 hours early for international flights (Terminal B)"
+        },
+        {
+          "label": "Best for",
+          "value": "Direct one-seat bus ride with luggage from Midtown Manhattan to Newark Airport terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Coach USA Newark Airport Express page",
+          "url": "https://www.coachusa.com/airport-transportation/newark-airport"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "NYC Yellow Taxi (TLC-regulated — JFK, LGA and EWR)",
+      "website": "https://www.nyc.gov/site/tlc/passengers/taxi-fare.page",
+      "locationNote": "24/7 street hail across NYC or E-hail with upfront pricing via TLC-licensed apps (Curb, Arro, Myle) for drop-off at JFK, LGA and EWR terminals",
+      "hours": "24/7 (overnight $1.00 surcharge applies 8:00 p.m.–6:00 a.m. on metered trips)",
+      "facts": [
+        {
+          "label": "JFK fare (Manhattan)",
+          "value": "$70.00 flat fare (Rate #02) + $0.50 MTA surcharge + $1.00 improvement surcharge + $2.50 NYS congestion surcharge (south of 96th St) + $0.75 MTA congestion pricing toll (south of 60th St) + tolls and tip ($5.00 weekday 4–8 p.m. rush surcharge; no extra fee for bags or credit cards, as listed December 17, 2026)"
+        },
+        {
+          "label": "LGA & EWR fares",
+          "value": "LGA: standard meter ($3.00 initial + $0.70 per 1/5 mi or 60 sec) + $5.00 LGA surcharge + applicable surcharges/tolls. EWR: standard meter + $20.00 Newark surcharge + tolls both ways (Rate #03, as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Door-to-door pre-dawn rides from Manhattan or outer boroughs without transfers"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NYC TLC Taxi Fare page",
+          "url": "https://www.nyc.gov/site/tlc/passengers/taxi-fare.page"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "GO Airlink NYC (shared shuttle and private car — JFK, LGA, EWR)",
+      "website": "https://www.goairlinkshuttle.com/",
+      "locationNote": "Port Authority-authorized door-to-door shared airport shuttles, Grand Central Express Shuttle and private sedans/SUVs/vans serving all five NYC boroughs and the Tri-State area for JFK, LaGuardia and Newark",
+      "phone": "(212) 812-9000",
+      "hours": "Pre-booked reservations dispatched to your confirmed pickup time (private service desk: 212-434-0400)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Grand Central Express Shuttle from $21 to/from LGA or $25 to/from JFK; shared-ride and private vehicle rates quoted online by pickup address and airport (as listed December 17, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Pre-booked shared shuttle or private SUV/van for early-morning hotel pickups and groups with luggage"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GO Airlink NYC home page",
+          "url": "https://www.goairlinkshuttle.com/"
+        },
+        {
+          "label": "JFK Airport inter-airport transportation page (lists Airlink New York)",
+          "url": "https://www.jfkairport.com/flights/connections-guide/travel-between-airports"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    }
+  ]
+}
