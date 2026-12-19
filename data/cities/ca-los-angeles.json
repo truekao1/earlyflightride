@@ -1,0 +1,351 @@
+{
+  "city": "Los Angeles",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "los-angeles",
+  "lastUpdated": "2026-12-18",
+  "metaDescription": "Getting to LAX for an early flight from Los Angeles: FlyAway buses from Union Station (first 3:00 a.m.) and Van Nuys (hourly overnight), Metro K and C Line trains, Metro 111 bus, Big Blue Bus Route 3, pre-booked shuttles and taxi flat rates.",
+  "intro": "LAX has a few options that run through the night. The FlyAway bus leaves Van Nuys every hour overnight, and the first FlyAway from Union Station leaves at 3:00 a.m. Metro's K Line reaches the LAX/Metro Transit Center at about 4:01 a.m. on weekdays and the C Line at about 4:34 a.m., with a free shuttle on to the terminals. For door-to-door pre-dawn trips, shuttle companies and taxi companies take advance reservations.",
+  "listings": [
+    {
+      "name": "LAX FlyAway — Union Station to LAX",
+      "website": "https://www.flylax.com/flyaway-bus/union-station",
+      "locationNote": "Departs Bus Stop 1 at the Patsaouras Transit Plaza, Union Station East (ticket kiosk at the south end of the plaza near Bus Bay 1); drops off on the Upper/Departures Level of each LAX terminal",
+      "phone": "1-866-435-9529 (24-hour FlyAway customer service)",
+      "hours": "Everyday schedule, Union Station to LAX: 3:00, 4:00, 5:00 a.m., then every 30 minutes from 5:00 a.m. (5:30, 6:00 ...) through 11:30 p.m. (as published December 18, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "3:00 a.m. from Patsaouras Transit Plaza, every day"
+        },
+        {
+          "label": "Fare",
+          "value": "$15 one-way; the FlyAway page says the one-way fare increased to $15 effective November 19, 2026 (as listed December 18, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown LA and travelers connecting at Union Station by Metro Rail, Metrolink or Amtrak"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LAX FlyAway Union Station schedule",
+          "url": "https://www.flylax.com/flyaway-bus/union-station"
+        },
+        {
+          "label": "LAX FlyAway bus page (fare notice)",
+          "url": "https://www.flylax.com/flyaway-bus"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "LAX FlyAway — Van Nuys to LAX",
+      "website": "https://www.flylax.com/flyaway-bus/van-nuys",
+      "locationNote": "Van Nuys FlyAway Bus Terminal, 7610 Woodley Avenue, Van Nuys; drops off on the Upper/Departures Level of each LAX terminal",
+      "phone": "1-866-435-9529 (24-hour FlyAway customer service)",
+      "hours": "Everyday schedule, Van Nuys to LAX: 12:00, 1:00, 2:00, 3:00 a.m., then every 30 minutes (3:30, 4:00, 4:30, 5:00 a.m.), then every 20 minutes from 5:00 a.m. (as published December 18, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Runs overnight: departures at 12:00, 1:00, 2:00 and 3:00 a.m., every day"
+        },
+        {
+          "label": "Fare",
+          "value": "$15 one-way; the FlyAway page says the one-way fare increased to $15 effective November 19, 2026 (as listed December 18, 2026)"
+        },
+        {
+          "label": "Parking",
+          "value": "Public parking at the Van Nuys terminal for FlyAway patrons: $2 per hour up to $6 maximum per day, 30-day limit"
+        },
+        {
+          "label": "Best for",
+          "value": "San Fernando Valley travelers and the only scheduled FlyAway option between midnight and 3 a.m."
+        }
+      ],
+      "sources": [
+        {
+          "label": "LAX FlyAway Van Nuys schedule",
+          "url": "https://www.flylax.com/flyaway-bus/van-nuys"
+        },
+        {
+          "label": "LAX FlyAway bus page (fare notice)",
+          "url": "https://www.flylax.com/flyaway-bus"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Metro K Line to LAX/Metro Transit Center",
+      "website": "https://www.metro.net/riding/go-metro-to-lax/",
+      "locationNote": "LAX/Metro Transit Center; from Bus Bays 1 and 2 take the free, frequent LAX shuttle to all terminals",
+      "hours": "Weekday first trains at LAX/Metro Transit Center: 4:01 a.m. northbound (from Redondo Beach 3:49 a.m.) and 4:32 a.m. southbound (from Expo/Crenshaw 4:13 a.m.). Saturday and Sunday: 4:08 a.m. northbound (from Redondo Beach 3:56 a.m.) and 4:27 a.m. southbound (from Expo/Crenshaw 4:08 a.m.) (Metro schedule data, as published December 18, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Earliest arrival at LAX/Metro Transit Center about 4:01 a.m. weekdays and 4:08 a.m. weekends, on northbound trains from Redondo Beach"
+        },
+        {
+          "label": "Fare",
+          "value": "Regular Metro fare $1.75, transfers free within two hours when you tap to ride (as listed December 18, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "South Bay (Redondo Beach, El Segundo) and Crenshaw/Inglewood riders"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro Go Metro to LAX page",
+          "url": "https://www.metro.net/riding/go-metro-to-lax/"
+        },
+        {
+          "label": "Metro rail schedule data (GTFS, December 2026 service)",
+          "url": "https://gitlab.com/LACMTA/gtfs_rail"
+        },
+        {
+          "label": "LAWA transit page",
+          "url": "https://www.lawa.org/commutelax/transit"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Metro C Line to LAX/Metro Transit Center",
+      "website": "https://www.metro.net/riding/go-metro-to-lax/",
+      "locationNote": "Westbound C Line trains end at LAX/Metro Transit Center; from Bus Bays 1 and 2 take the free, frequent LAX shuttle to all terminals",
+      "hours": "First westbound train from Norwalk: 4:04 a.m. weekdays, arriving LAX/Metro Transit Center 4:34 a.m.; 3:48 a.m. Saturday and Sunday, arriving 4:18 a.m. (Metro schedule data, as published December 18, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First westbound departure from Norwalk 4:04 a.m. weekdays and 3:48 a.m. weekends"
+        },
+        {
+          "label": "Fare",
+          "value": "Regular Metro fare $1.75, transfers free within two hours when you tap to ride (as listed December 18, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Norwalk, Downey, Lynwood, Willowbrook and Hawthorne riders along the C Line"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro Go Metro to LAX page",
+          "url": "https://www.metro.net/riding/go-metro-to-lax/"
+        },
+        {
+          "label": "Metro rail schedule data (GTFS, December 2026 service)",
+          "url": "https://gitlab.com/LACMTA/gtfs_rail"
+        },
+        {
+          "label": "LAWA transit page",
+          "url": "https://www.lawa.org/commutelax/transit"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Metro Bus 111 (Norwalk Station – LAX/Metro Transit Center via Florence Av)",
+      "website": "https://www.metro.net/riding/go-metro-to-lax/",
+      "locationNote": "Westbound buses run along Florence Avenue through Huntington Park and Inglewood to LAX/Metro Transit Center; connect there to the free LAX shuttle to the terminals",
+      "hours": "First westbound trip starts at Pacific/Florence at 3:17 a.m. and reaches LAX/Metro Transit Center at 3:58 a.m. on weekdays and Saturdays, 3:59 a.m. on Sundays (Metro schedule data, as published December 18, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Arrives LAX/Metro Transit Center about 3:58 a.m. (weekdays and Saturdays) or 3:59 a.m. (Sundays)"
+        },
+        {
+          "label": "Fare",
+          "value": "Regular Metro fare $1.75, transfers free within two hours when you tap to ride (as listed December 18, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Florence Avenue corridor riders; the earliest Metro bus arrival at the transit center among lines 102, 111, 117, 120 and 232"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro bus schedule data (GTFS, December 2026 service)",
+          "url": "https://gitlab.com/LACMTA/gtfs_bus"
+        },
+        {
+          "label": "LAWA transit page",
+          "url": "https://www.lawa.org/commutelax/transit"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Santa Monica Big Blue Bus Route 3 (Lincoln Blvd)",
+      "website": "https://www.bigbluebus.com/Routes-and-Schedules/Route-3.aspx",
+      "locationNote": "Southbound trips from downtown Santa Monica end at LAX/Metro Transit Center (Bays 4 & 5), where the free LAX shuttle runs to the terminals",
+      "phone": "(310) 451-5444 (customer service)",
+      "hours": "Weekdays: first southbound trip leaves downtown Santa Monica at 4:50 a.m. and reaches LAX/Metro Transit Center at 5:25 a.m. Weekends: 5:35 a.m., arriving 6:13 a.m. (schedule effective December 13, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Arrives LAX/Metro Transit Center 5:25 a.m. weekdays and 6:13 a.m. weekends"
+        },
+        {
+          "label": "Fare",
+          "value": "LAWA's transit page lists Big Blue Bus at $1.10 with TAP/mobile ticket or $1.25 cash (as listed December 18, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Santa Monica, Venice and Marina del Rey riders along Lincoln Blvd"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Big Blue Bus Route 3 page",
+          "url": "https://www.bigbluebus.com/Routes-and-Schedules/Route-3.aspx"
+        },
+        {
+          "label": "Big Blue Bus Route 3 timetable (PDF)",
+          "url": "https://www.bigbluebus.com/Routes-and-Schedules/PdfHandler.ashx/3/little-blue-book.pdf"
+        },
+        {
+          "label": "LAWA transit page",
+          "url": "https://www.lawa.org/commutelax/transit"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Prime Time Shuttle (shared ride, express and private car)",
+      "website": "https://www.primetimeshuttle.com/airports/lax-airport-shuttle/",
+      "locationNote": "Pre-booked shared-ride, Express, sedan, SUV and private van service to and from LAX",
+      "phone": "1-800-733-8267",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Shared Ride, Express (3 passengers, 3 bags), Express SUV, Executive Sedan and Private Van (7 passengers, 9 bags)"
+        },
+        {
+          "label": "Fare",
+          "value": "Quoted online by pickup address and service (as listed December 18, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Pre-booked door-to-terminal pickups before transit starts"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Prime Time Shuttle LAX page",
+          "url": "https://www.primetimeshuttle.com/airports/lax-airport-shuttle/"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "SuperShuttle Los Angeles (LAX)",
+      "website": "https://www.supershuttle.com/locations/losangeles-lax/",
+      "locationNote": "Advance-reservation airport rides serving Los Angeles International Airport (LAX)",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Economy direct service, shared ride, luxury sedan and SUV, private van, luxury Sprinter, minibus and motorcoach"
+        },
+        {
+          "label": "Booking",
+          "value": "Advance reservations to and from the airport"
+        },
+        {
+          "label": "Best for",
+          "value": "Pre-booked early-morning hotel or home pickups and groups with luggage"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SuperShuttle LAX location page",
+          "url": "https://www.supershuttle.com/locations/losangeles-lax/"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Karmel Shuttle",
+      "website": "https://www.karmel.com/shuttle",
+      "locationNote": "Pre-booked shared-ride and private shuttle service for LAX, John Wayne (SNA) and Long Beach (LGB) airports",
+      "phone": "714-670-3480",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Shared-ride shuttle (at most one additional stop for residential and business service, up to three for hotel transfers), private van, private car, mini bus and motorcoach"
+        },
+        {
+          "label": "Pricing",
+          "value": "Fixed pricing so you know the rate in advance; confirmation text 48 hours in advance (as listed December 18, 2026)"
+        },
+        {
+          "label": "Best for",
+          "value": "Los Angeles, Orange County and Long Beach residents booking ahead"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Karmel Connect Airport Shuttle page",
+          "url": "https://www.karmel.com/shuttle"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Los Angeles taxis (Bell Cab, LA Yellow Cab and other LADOT-listed companies)",
+      "website": "https://www.labellcab.com/rates",
+      "locationNote": "For a pre-dawn ride to LAX, book a cab company ahead. LADOT's taxi company contact list includes Bell Cab, Yellow Cab, United Independent Taxi, Beverly Hills Cab, L.A. Checker Cab, City Cab and others",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Bell Cab flat rates to LAX: Downtown Los Angeles $51.15, Santa Monica $32.00 (south of the 10) or $38.00 (north of the 10), West Hollywood $45.00, Beverly Hills $47.00, Culver City $24.00, Marina del Rey $21.00; LA Yellow Cab lists the same $51.15 flat rate between LAX and Downtown LA (as listed December 18, 2026)"
+        },
+        {
+          "label": "Phones",
+          "value": "Bell Cab (800) 999-9977; Yellow Cab (213) 808-1000; United Independent Taxi (323) 653-5050 (LADOT contact list)"
+        },
+        {
+          "label": "Best for",
+          "value": "Door-to-door pre-dawn rides booked the night before"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bell Cab rates page",
+          "url": "https://www.labellcab.com/rates"
+        },
+        {
+          "label": "LA Yellow Cab rates page",
+          "url": "https://www.layellowcab.com/rates.html"
+        },
+        {
+          "label": "LADOT taxi company contact list",
+          "url": "https://ladot.lacity.gov/docs/taxi-company-contact-list"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    }
+  ],
+  "tips": [
+    "Between midnight and 3 a.m., the Van Nuys FlyAway is the only scheduled FlyAway option: it leaves Van Nuys at 12:00, 1:00, 2:00 and 3:00 a.m. The first Union Station FlyAway leaves at 3:00 a.m.",
+    "The FlyAway page says the one-way fare increased to $15 effective November 19, 2026. LAWA's transit summary page still shows the older $12.75 fare.",
+    "Metro trains and buses stop at LAX/Metro Transit Center, not the terminals. Metro says a free, frequent shuttle connects Bus Bays 1 and 2 there to all LAX terminals.",
+    "Other Metro buses reach the transit center later: the first weekday arrivals are about 5:07 a.m. (232), 5:09 a.m. (117), 6:13 a.m. (120) and 6:26 a.m. (102), per Metro schedule data.",
+    "Holiday schedules: Metro's December 2026 rail schedule data runs Sunday service on December 25 and January 1."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first FlyAway bus to LAX?",
+      "a": "From Union Station the first FlyAway leaves at 3:00 a.m., then 4:00 and 5:00 a.m., every day. From Van Nuys, buses leave every hour overnight at 12:00, 1:00, 2:00 and 3:00 a.m. (FlyAway schedules, December 18, 2026)."
+    },
+    {
+      "q": "What time does Metro start running to LAX?",
+      "a": "On weekdays the first K Line train reaches LAX/Metro Transit Center at about 4:01 a.m. and the first westbound C Line train at about 4:34 a.m. On weekends those arrivals are about 4:08 and 4:18 a.m. (Metro schedule data, December 18, 2026)."
+    },
+    {
+      "q": "How much is a taxi from downtown LA to LAX?",
+      "a": "Bell Cab and LA Yellow Cab both list a $51.15 flat rate between Downtown LA and LAX, with a $4.00 airport surcharge on trips starting at LAX (as listed December 18, 2026)."
+    }
+  ]
+}
