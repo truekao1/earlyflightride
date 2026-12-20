@@ -1,0 +1,337 @@
+{
+  "city": "Dallas",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "dallas",
+  "lastUpdated": "2026-12-19",
+  "metaDescription": "Getting to DFW Airport and Dallas Love Field for an early flight from Dallas: DART Orange Line trains reaching DFW Terminal A from about 4:04 a.m., Silver Line to Terminal B, TEXRail, TRE plus TRE Link, the Love Link bus, pre-booked rides and taxi flat rates.",
+  "intro": "Dallas has two airports, DFW and Love Field, and rail reaches both before dawn. The first DART Orange Line trains toward DFW leave downtown Dallas at about 3:05 a.m. and reach DFW Airport Terminal A at about 4:04 a.m., and the Silver Line reaches DFW Terminal B at about 4:18 a.m. on weekdays. Love Field is served by DART's Route 5 Love Link bus from Inwood/Love Field Station, with the first bus leaving at 4:14 a.m. For door-to-door pre-dawn trips, pre-booked rides and taxis are available.",
+  "listings": [
+    {
+      "name": "DART Orange Line to DFW Airport Terminal A",
+      "website": "https://www.dart.org/guide/transit-and-use/rail/dart-to-dfw-airport",
+      "locationNote": "Orange Line trains toward DFW end at DFW Airport Terminal A Station, reached by the walkway on the lower level near Entry A10; ride trains with a destination sign of \"DFW\" to the end of the line",
+      "phone": "214-979-1111 (DART customer care)",
+      "hours": "Toward DFW: weekday trains leave Pearl/Arts District in downtown Dallas at 3:05, 3:45, 4:15, 4:45 and 5:15 a.m.; the first trains reach DFW Airport Station Terminal A at 4:04, 4:34 and 4:44 a.m. Weekend trains also leave Pearl/Arts District at 3:05 a.m. and reach Terminal A at 4:04 a.m. (DART schedules effective October 19, 2026, as published December 19, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First weekday and weekend departure from Pearl/Arts District toward DFW at 3:05 a.m., arriving DFW Airport Station Terminal A at 4:04 a.m.; from West End 3:11 a.m."
+        },
+        {
+          "label": "Connections",
+          "value": "All Orange Line trains serve downtown Dallas. American Airlines passengers can pass through security at Entry A10; other airlines with bags to check take the free Terminal Link shuttle on the lower level to their departure terminal"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown Dallas, Uptown, Oak Cliff-side transfers, Irving and Las Colinas riders heading to DFW"
+        }
+      ],
+      "notes": "DART's site posts a notice that service changes start Monday, December 21, 2026. The schedule notes weekend service runs on December 25, 2026 and January 1, 2027 instead of weekday service.",
+      "sources": [
+        {
+          "label": "DART to DFW Airport page",
+          "url": "https://www.dart.org/guide/transit-and-use/rail/dart-to-dfw-airport"
+        },
+        {
+          "label": "DART Orange Line weekday schedule toward DFW (PDF)",
+          "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/schedules/rail/worangeso.pdf"
+        },
+        {
+          "label": "DART Orange Line weekend schedule toward DFW (PDF)",
+          "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/schedules/rail/sorangeso.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "DART Silver Line to DFW Airport Terminal B",
+      "website": "https://www.dart.org/guide/transit-and-use/rail/dart-to-dfw-airport",
+      "locationNote": "Silver Line trains toward DFW end at DFW Airport Terminal B Station, reached by the walkway on the lower level near Entry B43; Silver Line trains do not go to downtown Dallas",
+      "phone": "214-979-1111 (DART customer care)",
+      "hours": "Toward DFW, weekdays: leaves Shiloh Road at 3:23 a.m., then 4:23 and 4:53 a.m., arriving DFW Airport Terminal B at 4:18, 5:18 and 5:48 a.m. Weekends: leaves Shiloh Road at 4:23 a.m., then 5:23 a.m., arriving Terminal B at 5:18 and 6:18 a.m. (DART schedules effective October 19, 2026, as published December 19, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first departure from Shiloh Road 3:23 a.m. (Addison 3:46, Downtown Carrollton 3:54, Cypress Waters 4:01 a.m.), arriving Terminal B 4:18 a.m.; weekend first departure 4:23 a.m., arriving 5:18 a.m."
+        },
+        {
+          "label": "Connections",
+          "value": "American Airlines passengers can pass through security at Entry B43; other airlines with bags to check take the free Terminal Link shuttle on the lower level"
+        },
+        {
+          "label": "Best for",
+          "value": "Plano, Richardson, Addison, Carrollton and Cypress Waters riders on the northern route"
+        }
+      ],
+      "notes": "DART's site posts a notice that service changes start Monday, December 21, 2026.",
+      "sources": [
+        {
+          "label": "DART to DFW Airport page",
+          "url": "https://www.dart.org/guide/transit-and-use/rail/dart-to-dfw-airport"
+        },
+        {
+          "label": "DART Silver Line weekday schedule toward DFW (PDF)",
+          "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/schedules/rail/wsilverso.pdf"
+        },
+        {
+          "label": "DART Silver Line weekend schedule toward DFW (PDF)",
+          "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/schedules/rail/ssilverso.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Trinity Metro TEXRail to DFW Airport Terminal B",
+      "website": "https://ridetrinitymetro.org/texrail-schedule/",
+      "locationNote": "Eastbound TEXRail trains end at DFW Airport Terminal B Station, shared with DART's Silver Line",
+      "phone": "817-215-8600 (Trinity Metro customer support)",
+      "hours": "Daily eastbound to DFW: train 800 (starts at Mercantile Center 4:01 a.m.) reaches DFW Airport Terminal B at 4:36 a.m.; train 902 leaves Fort Worth T&P at 4:13 a.m. (Central Station 4:17) and reaches Terminal B at 5:06 a.m., then 5:36 and 6:06 a.m. TEXRail runs the same schedule seven days a week, including holidays (brochure effective March 11, 2026, as published December 19, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First arrival at DFW Airport Terminal B 4:36 a.m. (train 800, which does not start downtown); first train from downtown Fort Worth leaves T&P at 4:13 a.m. and arrives Terminal B at 5:06 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "Local single-ride ticket (Bus, TEXRail, TRE) $2; local 1-day $4; regional 1-day $9 (as listed on 2026-12-19)"
+        },
+        {
+          "label": "Best for",
+          "value": "Fort Worth, North Richland Hills and Grapevine riders heading to DFW"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Trinity Metro TEXRail schedule page",
+          "url": "https://ridetrinitymetro.org/texrail-schedule/"
+        },
+        {
+          "label": "TEXRail brochure with daily schedules (PDF, effective March 11, 2026)",
+          "url": "https://ridetrinitymetro.org/wp-content/uploads/2026/03/TM_WEB_TEXRail_Brochure_0326.pdf"
+        },
+        {
+          "label": "Trinity Metro DFW Airport Terminal B Station page",
+          "url": "https://ridetrinitymetro.org/stations/dfw-airport-b-station/"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Trinity Railway Express (TRE) + TRE Link shuttle to DFW",
+      "website": "https://trinityrailwayexpress.org/stations/",
+      "locationNote": "Ride the TRE to CentrePort/DFW Airport Station, then board the TRE Link shuttle at Bus Bay A; the shuttle drops off at the lower level of DFW Terminal B (the shuttle schedule PDF says to board at the lower level of Terminal B)",
+      "hours": "TRE westbound from EBJ Union Station in downtown Dallas: first weekday departure 5:12 a.m., first Saturday departure 6:15 a.m. (TRE stations page schedule, as published December 19, 2026). TRE Link from CentrePort Station to DFW Terminal B: weekdays 5:32, 6:02, 6:32 a.m., then every 30 minutes; Saturday 5:32, 6:32, 7:32 a.m., then every 60 minutes; no service Sunday and major holidays (TRE Link schedule effective August 3, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First weekday TRE from EBJ Union Station 5:12 a.m. (West Irving 5:37 a.m.); TRE Link shuttle from CentrePort reaches DFW Terminal B about 22 minutes after leaving CentrePort"
+        },
+        {
+          "label": "Fare",
+          "value": "TRE regional one-day ticket $9 (as listed on 2026-12-19)"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown Dallas riders on weekdays and Saturdays; DART notes the TRE and TRE Link do not operate on Sundays"
+        }
+      ],
+      "notes": "DART's DFW page says TRE Link riders from DFW board on the upper level outside Gate D22 in Terminal D, while the TRE Link schedule PDF says to board at the lower level of Terminal B; check signs or ask staff on the day.",
+      "sources": [
+        {
+          "label": "TRE stations and schedules page",
+          "url": "https://trinityrailwayexpress.org/stations/"
+        },
+        {
+          "label": "TRE Link schedule (PDF, effective August 3, 2026)",
+          "url": "https://trinityrailwayexpress.org/wp-content/uploads/2026/07/TRE_LINK_Web_Schedule_080326.pdf"
+        },
+        {
+          "label": "TRE regional fare updates",
+          "url": "https://trinityrailwayexpress.org/fareupdates/"
+        },
+        {
+          "label": "DART to DFW Airport page (TRE Link section)",
+          "url": "https://www.dart.org/guide/transit-and-use/rail/dart-to-dfw-airport"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "DART Route 5 Love Link (Inwood/Love Field Station to Dallas Love Field)",
+      "website": "https://www.dart.org/guide/transit-and-use/bus-routes/bus-route-detail/bus-route-55-love-link",
+      "locationNote": "Love Field Shuttle bus between Inwood/Love Field rail station (DART Green and Orange lines) and Love Field Airport baggage claims",
+      "hours": "Toward Love Field, weekdays and weekends: leaves Inwood/Love Field at 4:14 and 4:43 a.m. (arriving Love Field 4:22 and 4:51 a.m.), then 5:18 a.m., then about every 15 minutes (DART Route 5 schedule effective September 14, 2026, as published December 19, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First bus leaves Inwood/Love Field at 4:14 a.m. and reaches Love Field at 4:22 a.m., every day"
+        },
+        {
+          "label": "Connection from downtown",
+          "value": "Orange Line trains toward DFW pass Inwood/Love Field at 3:22, 4:02 and 4:32 a.m. on weekdays and weekends"
+        },
+        {
+          "label": "Fare",
+          "value": "Love Field's page says a single ride from Inwood/Love Field to Dallas Love Field is $2.50, and the ride from Love Field to Inwood/Love Field is free for airport passengers (as listed on 2026-12-19)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DART Route 5 Love Link weekday schedule (PDF)",
+          "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/schedules/bus/w005.pdf"
+        },
+        {
+          "label": "DART Route 5 Love Link weekend schedule (PDF)",
+          "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/schedules/bus/s005.pdf"
+        },
+        {
+          "label": "Dallas Love Field DART Love Link page",
+          "url": "https://www.dallas-lovefield.com/passenger-services/ground-transportation/public-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "DFW Terminal Link shuttle (between terminals)",
+      "website": "https://www.dfwairport.com/shuttles/terminal-link/",
+      "locationNote": "Orange Terminal Link shuttles connect DFW terminals; stops are on the upper level of all terminals except Terminal D",
+      "phone": "972-574-5465 (Terminal Link dispatch)",
+      "hours": "Shuttles arrive every 8–10 minutes after 5 a.m.; before 5 a.m., and for after-hours service between 1:00 and 5:00 a.m., call 972-574-5465 (as published December 19, 2026)",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Connects terminals before security for passengers who need to check bags or check in at another terminal"
+        },
+        {
+          "label": "Best for",
+          "value": "Rail riders arriving at Terminal A or B who fly from another terminal and have bags to check"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DFW Terminal Link shuttle page",
+          "url": "https://www.dfwairport.com/shuttles/terminal-link/"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "SuperShuttle DFW (pre-booked airport rides)",
+      "website": "https://www.supershuttle.com/locations/dallas-dfw-dal/",
+      "locationNote": "Advance-reservation airport rides serving Dallas/Fort Worth International Airport (DFW) and Dallas Love Field (DAL)",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Pre-booked, upfront-priced transportation to and from DFW with black car, SUV, private van and Sprinter options through SuperShuttle and ExecuCar"
+        },
+        {
+          "label": "Hours",
+          "value": "The page says SuperShuttle and ExecuCar operate around the clock at DFW and can be booked for a pre-dawn departure"
+        },
+        {
+          "label": "Fare",
+          "value": "Upfront price shown when booking; no fare published on the page"
+        },
+        {
+          "label": "Best for",
+          "value": "Pre-booked early-morning hotel or home pickups and groups with luggage"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SuperShuttle Dallas DFW DAL location page",
+          "url": "https://www.supershuttle.com/locations/dallas-dfw-dal/"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "DFW Airport taxis",
+      "website": "https://www.dfwairport.com/explore/transportation/transportation/",
+      "locationNote": "For a pre-dawn ride to DFW, book a taxi company ahead. DFW lists 19 taxi companies, including Yellow Cab, zTrip, Alamo Cab Company, Interstate Cab Company and others; taxi stands are on the lower level of Terminals A, B, C, D and E",
+      "phone": "+1-972-973-4061 (DFW taxi request line for after midnight)",
+      "hours": "DFW says a Guest Assistant is at taxi stands between 8:00 AM and 12 AM (midnight); for a special taxi request after midnight, call +1-972-973-4061",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "zTrip and Interstate Cab list a $55 flat rate between DFW and the Dallas Central Business District, and $47 between DFW and the Dallas Market Center; Alamo Cab lists $40 between DFW and the Dallas Central Business District (as listed on 2026-12-19)"
+        },
+        {
+          "label": "Best for",
+          "value": "Door-to-door pre-dawn rides booked the night before"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DFW ground transportation page (taxis)",
+          "url": "https://www.dfwairport.com/explore/transportation/transportation/"
+        },
+        {
+          "label": "zTrip Dallas/Fort Worth meter rates",
+          "url": "https://www.ztrip.com/dallas-ftworth-meter-rates/"
+        },
+        {
+          "label": "Interstate Cab Co. rates",
+          "url": "https://interstatecabco.com/rates"
+        },
+        {
+          "label": "Alamo Cab Company rates",
+          "url": "https://www.alamocabs.com/rates"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Dallas Love Field taxis",
+      "website": "https://www.ztrip.com/dallas-ftworth-meter-rates/",
+      "locationNote": "Taxi companies serving Dallas Love Field, including zTrip/Yellow Cab, Interstate Cab Company and Alamo Cab Company; book ahead for a pre-dawn pickup",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Between Love Field and the Dallas Central Business District: zTrip lists $26.00 + $2.00 per passenger, Interstate Cab lists $26, and Alamo Cab lists $18.00 (as listed on 2026-12-19)"
+        },
+        {
+          "label": "Best for",
+          "value": "Door-to-door pre-dawn rides to Love Field"
+        }
+      ],
+      "sources": [
+        {
+          "label": "zTrip Dallas/Fort Worth meter rates",
+          "url": "https://www.ztrip.com/dallas-ftworth-meter-rates/"
+        },
+        {
+          "label": "Interstate Cab Co. rates",
+          "url": "https://interstatecabco.com/rates"
+        },
+        {
+          "label": "Alamo Cab Company rates",
+          "url": "https://www.alamocabs.com/rates"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    }
+  ],
+  "tips": [
+    "Earliest rail to DFW: Orange Line trains toward DFW leave Pearl/Arts District at 3:05 a.m. and reach Terminal A at about 4:04 a.m. On weekdays the Silver Line's first train reaches Terminal B at about 4:18 a.m.; on weekends its first arrival is about 5:18 a.m.",
+    "DART's site posts a notice that service changes start Monday, December 21, 2026, so check DART before an early trip that week. Weekend schedules run on December 25, 2026 and January 1, 2027.",
+    "Love Field: the first Route 5 Love Link bus leaves Inwood/Love Field Station at 4:14 a.m. Orange Line trains toward DFW pass Inwood/Love Field at 3:22, 4:02 and 4:32 a.m.",
+    "Sundays: DART says the TRE and TRE Link do not operate on Sundays; the Orange Line, Silver Line, TEXRail and Love Link run on weekends.",
+    "Before 5 a.m., DFW's Terminal Link shuttle between terminals runs on request: call 972-574-5465."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first DART train to DFW Airport?",
+      "a": "On the Orange Line, the first trains toward DFW leave Pearl/Arts District in downtown Dallas at 3:05 a.m. and reach DFW Airport Station Terminal A at about 4:04 a.m., on weekdays and weekends. On the Silver Line, the first weekday train reaches Terminal B at about 4:18 a.m. and the first weekend train at about 5:18 a.m. (DART schedules, December 19, 2026)."
+    },
+    {
+      "q": "How do I get to Dallas Love Field early in the morning by transit?",
+      "a": "Take DART rail to Inwood/Love Field Station, then DART Route 5 Love Link. The first Love Link bus leaves Inwood/Love Field at 4:14 a.m. and reaches Love Field at 4:22 a.m. (DART Route 5 schedule, December 19, 2026)."
+    },
+    {
+      "q": "How much is a taxi from downtown Dallas to DFW?",
+      "a": "zTrip and Interstate Cab list a $55 flat rate between DFW and the Dallas Central Business District, while Alamo Cab lists $40 (as listed on 2026-12-19). For Love Field, listed flat rates to the Dallas Central Business District range from $18.00 to $26 plus per-passenger charges."
+    }
+  ]
+}
