@@ -1,0 +1,301 @@
+{
+  "city": "Atlanta",
+  "state": "GA",
+  "stateName": "Georgia",
+  "citySlug": "atlanta",
+  "lastUpdated": "2026-12-20",
+  "metaDescription": "Getting to Hartsfield-Jackson Atlanta International Airport for an early flight: MARTA Red Line trains reaching Airport Station from 5:24 a.m. and Gold Line trains from 5:31 a.m. on weekdays, plus taxis, shared-ride shuttles, pre-booked rides and Groome regional shuttles.",
+  "intro": "MARTA's Red and Gold lines both end at Airport Station inside the Domestic Terminal of Hartsfield-Jackson Atlanta International Airport. On weekdays the first Red Line train reaches the Airport at 5:24 a.m. and the first Gold Line train at 5:31 a.m.; on Saturdays and Sundays the first arrivals are 6:45 a.m. and 6:37 a.m. For earlier trips, taxis, pre-booked rides and regional shuttles are available.",
+  "listings": [
+    {
+      "name": "MARTA Red Line to Airport Station",
+      "website": "https://itsmarta.com/Red-Line.aspx",
+      "locationNote": "Southbound Red Line trains from North Springs end at Airport Station, inside the Domestic Terminal between the North and South baggage claims",
+      "phone": "404-848-5000 (MARTA customer service)",
+      "hours": "Southbound to the Airport, weekdays: leaves North Springs at 4:41 a.m. (Buckhead 4:52, Midtown 5:02, Five Points 5:07 a.m.) and reaches Airport Station at 5:24 a.m.; the next trains reach the Airport at 5:41, 5:59 and 6:09 a.m. Saturday and Sunday: leaves North Springs at 5:59 a.m. (Buckhead 6:11, Midtown 6:20, Five Points 6:27 a.m.) and reaches the Airport at 6:45 a.m.; next arrivals 7:00, 7:15 and 7:30 a.m. (MARTA Red Line schedules, as published December 20, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first arrival at Airport Station 5:24 a.m. (leaves North Springs 4:41 a.m.); Saturday and Sunday first arrival 6:45 a.m. (leaves North Springs 5:59 a.m.)"
+        },
+        {
+          "label": "Fare",
+          "value": "Single trip $2.50 (MARTA Breeze how-to sheet, as listed on 2026-12-20)"
+        },
+        {
+          "label": "Best for",
+          "value": "North Springs, Sandy Springs, Dunwoody, Medical Center and Buckhead riders, plus downtown and Midtown riders on the shared trunk"
+        }
+      ],
+      "notes": "MARTA's 2026 holiday schedule lists Sunday rail schedules on December 24 and 25, 2026, and modified Sunday rail schedules on December 31, 2026 and January 1, 2027.",
+      "sources": [
+        {
+          "label": "MARTA Red Line schedules",
+          "url": "https://itsmarta.com/Red-Line.aspx"
+        },
+        {
+          "label": "MARTA getting to and from the airport page",
+          "url": "https://itsmarta.com/getting-to-airport.aspx"
+        },
+        {
+          "label": "MARTA Breeze how-to sheet (PDF)",
+          "url": "https://itsmarta.com/uploadedFiles/More/MARTA_Capital_Projects/State-of-Good-Repair_Projects/Better_Breeze/Breeze%20-%20How%20To%20Sheet%208.5x11%20-%202026%20-%20v8.pdf"
+        },
+        {
+          "label": "MARTA holiday operating schedule",
+          "url": "https://itsmarta.com/holiday-operating-schedule.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "MARTA Gold Line to Airport Station",
+      "website": "https://itsmarta.com/Gold-Line.aspx",
+      "locationNote": "Southbound Gold Line trains from Doraville end at Airport Station, inside the Domestic Terminal between the North and South baggage claims",
+      "phone": "404-848-5000 (MARTA customer service)",
+      "hours": "Southbound to the Airport, weekdays: leaves Doraville at 4:50 a.m. (Lindbergh Center 5:03, Midtown 5:09, Five Points 5:14 a.m.) and reaches Airport Station at 5:31 a.m.; the next trains reach the Airport at 5:52, 6:12 and 6:32 a.m. Saturday and Sunday: leaves Doraville at 5:54 a.m. (Lindbergh Center 6:07, Midtown 6:12, Five Points 6:19 a.m.) and reaches the Airport at 6:37 a.m.; next arrivals 6:52, 7:07 and 7:22 a.m. (MARTA Gold Line schedules, as published December 20, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first arrival at Airport Station 5:31 a.m. (leaves Doraville 4:50 a.m.); Saturday and Sunday first arrival 6:37 a.m. (leaves Doraville 5:54 a.m.)"
+        },
+        {
+          "label": "Fare",
+          "value": "Single trip $2.50 (MARTA Breeze how-to sheet, as listed on 2026-12-20)"
+        },
+        {
+          "label": "Best for",
+          "value": "Doraville, Chamblee, Brookhaven and Lenox riders, plus downtown and Midtown riders on the shared trunk"
+        }
+      ],
+      "notes": "MARTA's 2026 holiday schedule lists Sunday rail schedules on December 24 and 25, 2026, and modified Sunday rail schedules on December 31, 2026 and January 1, 2027. MARTA lists Airport Station Elevator 1 (platform to concourse) out of service for renovation, with Elevator 2 as the alternative.",
+      "sources": [
+        {
+          "label": "MARTA Gold Line schedules",
+          "url": "https://itsmarta.com/Gold-Line.aspx"
+        },
+        {
+          "label": "MARTA getting to and from the airport page",
+          "url": "https://itsmarta.com/getting-to-airport.aspx"
+        },
+        {
+          "label": "MARTA holiday operating schedule",
+          "url": "https://itsmarta.com/holiday-operating-schedule.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "Hartsfield-Jackson taxis",
+      "website": "https://www.atl.com/passenger-guide/ground-transportation/",
+      "locationNote": "Taxis at the Domestic Terminal are in Aisle A (stalls A3–A10) of the Ground Transportation Center on the west end of the Domestic Terminal; at the International Terminal, taxis are on the arrival level outside the A-1 door. For a pre-dawn ride to the airport, book a taxi ahead",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Flat fares to and from the airport, one person, including the $1.50 surcharge: Downtown (Zone 1) $37.50, Midtown (Zone 3) $39.50, Buckhead (Zone 2) $49.50; $2.00 for each additional person. A fuel surcharge of $2.00 or $3.00 per trip applies when regular unleaded averages certain price levels (as listed on 2026-12-20)"
+        },
+        {
+          "label": "Metered fares",
+          "value": "$3.50 for the first 1/8 mile, $0.30 each additional 1/8 mile, $1.50 vehicle trip fee, $24.00 per hour wait time (as listed on 2026-12-20)"
+        },
+        {
+          "label": "Best for",
+          "value": "Door-to-door pre-dawn rides booked the night before"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ATL ground transportation page (taxis)",
+          "url": "https://www.atl.com/passenger-guide/ground-transportation/"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "ATL shared-ride shuttles (Downtown, Midtown and Buckhead)",
+      "website": "https://www.atl.com/passenger-guide/ground-transportation/",
+      "locationNote": "Shared-ride shuttles pick up at the Domestic Terminal on Shared-Ride Shuttle Aisle B of the Ground Transportation Center; local providers are between B3 and B8. The airport says shared-ride shuttle service from the International Terminal is limited, so contact the company in advance",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Maximum trip fee per person: Downtown $16.50, Midtown $18.50, Buckhead $30 (as listed on 2026-12-20)"
+        },
+        {
+          "label": "Service",
+          "value": "Local shared-ride shuttles serve cities in Clayton, Cobb, DeKalb, Fulton and Gwinnett counties; contact the companies directly to ask questions or make reservations"
+        },
+        {
+          "label": "Best for",
+          "value": "Shared rides between the airport and Downtown, Midtown or Buckhead"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ATL ground transportation page (shared-ride shuttles)",
+          "url": "https://www.atl.com/passenger-guide/ground-transportation/"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "SuperShuttle Atlanta (pre-booked airport rides)",
+      "website": "https://www.supershuttle.com/locations/atlanta-atl/",
+      "locationNote": "Advance-reservation airport rides serving Hartsfield-Jackson Atlanta International Airport (ATL), operated by Greene Worldwide Transportation and Rosedale Livery",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Express direct service, ExecuCar black car, shared ride for large pre-booked groups, and HOV vehicles"
+        },
+        {
+          "label": "Booking",
+          "value": "Advance reservations; the page recommends booking at least 24 hours prior to pickup to ensure availability"
+        },
+        {
+          "label": "Fare",
+          "value": "Upfront pricing; fare estimates on the page are general averages, and an exact quote needs your pickup and dropoff address"
+        },
+        {
+          "label": "Best for",
+          "value": "Pre-booked early-morning hotel or home pickups and groups with luggage"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SuperShuttle Atlanta location page",
+          "url": "https://www.supershuttle.com/locations/atlanta-atl/"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "Groome Transportation — Gainesville and Buford to ATL",
+      "website": "https://groometransportation.com/gainesville/",
+      "locationNote": "Scheduled shuttle from Gainesville hotel stops, the Groome Office (1810 Browns Bridge Rd, Gainesville), Oakwood Rideshare Parking and Buford Rest Haven to ATL; at ATL, Groome shuttles use spaces B9–B10",
+      "phone": "(470) 252-7887 (Gainesville Groome office)",
+      "hours": "Toward ATL, first run: leaves Gainesville TownPlace/Fairfield/Hilton Garden at 1:25 a.m., Groome Office 2:00 a.m., Buford Rest Haven 2:35 a.m., arriving ATL Domestic Terminal 3:45 a.m. and International Terminal 3:55 a.m.; next run leaves the first Gainesville stop at 2:25 a.m., arriving Domestic 4:45 a.m. (as published December 20, 2026; schedules subject to change)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First run leaves Gainesville at 1:25 a.m. and reaches ATL Domestic Terminal at 3:45 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "Introductory pricing starting at $39 online / $45 call-in from the Gainesville Groome Office or Gainesville hotels, and starting at $39 from Oakwood or Buford; plus a $2.00 per passenger fuel surcharge (as listed on 2026-12-20)"
+        },
+        {
+          "label": "Booking",
+          "value": "Advance reservations encouraged, at least 24 hours' notice; stops marked by reservation only"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Groome Gainesville and Buford shuttle page",
+          "url": "https://groometransportation.com/gainesville/"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "Groome Transportation — Athens, UGA and Bethlehem to ATL",
+      "website": "https://groometransportation.com/athens/",
+      "locationNote": "Scheduled shuttle from Athens stops (Springhill Suites, UGA Georgia Center, Classic Center, Foundry Park Hotels/Hotel Indigo and the Groome Office, 3190 Atlanta Hwy) and Bethlehem Texaco to ATL",
+      "phone": "(706) 612-1155 (phone agents available 24/7)",
+      "hours": "Toward ATL, first run: leaves Athens Springhill Suites at 1:45 a.m., Groome Office 2:30 a.m., Bethlehem Texaco 3:00 a.m., arriving ATL Domestic Terminal 4:20 a.m. and International Terminal 4:35 a.m.; next run leaves Springhill Suites at 2:45 a.m., arriving Domestic 5:20 a.m. (as published December 20, 2026; schedules subject to change)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First run leaves Athens at 1:45 a.m. and reaches ATL Domestic Terminal at 4:20 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "Online discount, adults: starting at $55 from Athens, $65 from UGA, $39 from Bethlehem; plus a $2.00 per passenger fuel surcharge (as listed on 2026-12-20)"
+        },
+        {
+          "label": "Booking",
+          "value": "Advance reservations encouraged, at least 24 hours' notice; stops marked by reservation only"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Groome Athens shuttle page",
+          "url": "https://groometransportation.com/athens/"
+        },
+        {
+          "label": "Groome Atlanta airport routes page",
+          "url": "https://groometransportation.com/atlanta-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "ATL SkyTrain (Gateway Center hotels and Rental Car Center)",
+      "website": "https://www.atl.com/passenger-guide/ground-transportation/",
+      "locationNote": "Free automated people mover connecting the Domestic Terminal area with the Rental Car Center, ATL West Parking Deck, Georgia International Convention Center, Gateway Center Arena, Atlanta Airport Marriott Gateway, AC Hotel by Marriott Atlanta Airport Gateway, SpringHill Suites Atlanta Airport Gateway and Renaissance Atlanta Airport Gateway Hotel",
+      "hours": "Operates 24 hours a day, seven days a week (as published December 20, 2026)",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Complimentary connection between the airport and the Gateway Center hotels, convention center and Rental Car Center"
+        },
+        {
+          "label": "Best for",
+          "value": "Travelers staying at a SkyTrain-connected Gateway hotel before an early flight"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ATL ground transportation page (SkyTrain)",
+          "url": "https://www.atl.com/passenger-guide/ground-transportation/"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "ATL terminal-to-terminal shuttle (Domestic and International terminals)",
+      "website": "https://www.atl.com/passenger-guide/ground-transportation/",
+      "locationNote": "Complimentary shuttle between the Domestic Terminal and International Terminal, and between the International Terminal and Rental Car Center; Domestic Terminal pickups are in the Ground Transportation Center/West Curb outside doors W-1 or W-2, and International Terminal pickups are on the Arrivals level between doors A1 and A2",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Runs approximately every 15 minutes; MARTA says the International Terminal shuttles operate 24/7 with about 15 minutes' travel time between terminals"
+        },
+        {
+          "label": "Best for",
+          "value": "MARTA riders (Airport Station is inside the Domestic Terminal) flying from the International Terminal who cannot check in at the Domestic Terminal"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ATL ground transportation page (terminal shuttles)",
+          "url": "https://www.atl.com/passenger-guide/ground-transportation/"
+        },
+        {
+          "label": "MARTA getting to and from the airport page",
+          "url": "https://itsmarta.com/getting-to-airport.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-20"
+    }
+  ],
+  "tips": [
+    "Earliest rail: on weekdays the first Red Line train reaches Airport Station at 5:24 a.m. and the first Gold Line train at 5:31 a.m. On Saturdays and Sundays the first arrivals are 6:45 a.m. (Red) and 6:37 a.m. (Gold).",
+    "Holidays: MARTA's 2026 holiday schedule lists Sunday rail schedules on December 24 and 25, 2026, and modified Sunday rail schedules on December 31, 2026 and January 1, 2027, so weekend first-train times apply around those dates.",
+    "Before MARTA starts, taxis have flat fares to and from the airport of $37.50 (Downtown), $39.50 (Midtown) and $49.50 (Buckhead) for one person, plus $2.00 per additional person (as listed on 2026-12-20); book ahead for a pre-dawn pickup.",
+    "International Terminal: MARTA's Airport Station is inside the Domestic Terminal. The free terminal shuttle runs 24/7, and some airlines let international passengers check in at the Domestic Terminal and ride the Plane Train.",
+    "Regional shuttles: Groome's first Gainesville run reaches ATL Domestic Terminal at 3:45 a.m., and its first Athens run at 4:20 a.m. (as published December 20, 2026)."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first MARTA train to Atlanta Airport?",
+      "a": "On weekdays, the first southbound Red Line train leaves North Springs at 4:41 a.m. and reaches Airport Station at 5:24 a.m., and the first southbound Gold Line train leaves Doraville at 4:50 a.m. and reaches the Airport at 5:31 a.m. On Saturdays and Sundays, the first Red Line arrival is 6:45 a.m. and the first Gold Line arrival is 6:37 a.m. (MARTA schedules, December 20, 2026)."
+    },
+    {
+      "q": "How much is a taxi from downtown Atlanta to the airport?",
+      "a": "ATL lists a flat fare of $37.50 for one person between the airport and Downtown (Zone 1), including the $1.50 surcharge, plus $2.00 for each additional person; Midtown is $39.50 and Buckhead $49.50 (as listed on 2026-12-20)."
+    },
+    {
+      "q": "How much is MARTA to the airport?",
+      "a": "MARTA lists a single trip fare of $2.50 (MARTA Breeze how-to sheet, as listed on 2026-12-20)."
+    }
+  ]
+}
