@@ -1,0 +1,347 @@
+{
+  "city": "Houston",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "houston",
+  "lastUpdated": "2026-12-21",
+  "metaDescription": "Getting to George Bush Intercontinental (IAH) and William P. Hobby (HOU) for an early flight from Houston: METRO 102 Bush IAH buses from downtown from 4:55 a.m. on weekdays, the 500 Downtown Direct, local buses to Hobby, taxis with early-morning surcharges and pre-booked rides.",
+  "intro": "Houston has two airports, George Bush Intercontinental (IAH) to the north and William P. Hobby (HOU) to the south. METRO's 102 Bush IAH bus is the earliest transit option to IAH: on weekdays the first outbound bus leaves St. Joseph Pkwy & San Jacinto downtown at 4:55 a.m. and reaches IAH Terminal C at 5:43 a.m. The 500 Downtown Direct starts later, and local buses reach Hobby from about 5:45 a.m. For earlier trips, taxis and pre-booked rides are available.",
+  "listings": [
+    {
+      "name": "METRO 102 Bush IAH (Downtown Transit Center to IAH Terminal C)",
+      "website": "https://www.ridemetro.org/riding-metro/transit-services/local-bus/route-details/102-bush-iah",
+      "locationNote": "Local bus between downtown Houston (Downtown Transit Center area, St. Joseph Pkwy & San Jacinto) and IAH Terminal C, with stops including Greenspoint Transit Center; at IAH, pick up and drop off is at the METRO bus stop on the Baggage Claim level, south side of Terminal C",
+      "phone": "713-635-4000 (METRO customer contact center, call or text)",
+      "hours": "Outbound toward IAH, weekdays: leaves St. Joseph Pkwy & San Jacinto at 4:55 a.m. (Rusk & Travis 5:02, Greenspoint Transit Center 5:22 a.m.) and reaches IAH Terminal C at 5:43 a.m.; next downtown departures 5:30 and 6:00 a.m. Saturday and Sunday: leaves St. Joseph Pkwy & San Jacinto at 5:05 a.m. (Rusk & Travis 5:12) and reaches Terminal C at 5:54 a.m. Earlier outbound trips start at Greenspoint Transit Center (weekdays 4:30 a.m., weekends 4:25 a.m.) (METRO Route 102 schedule, as published December 21, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first downtown departure toward IAH 4:55 a.m., arriving IAH Terminal C 5:43 a.m.; Saturday and Sunday first downtown departure 5:05 a.m., arriving 5:54 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$1.25 local fare (as listed on 2026-12-21); IAH's public bus page says the 102 fare is $1.25, cash only, and the driver does not make change"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown, Greenspoint and north Houston riders heading to IAH before the 500 Downtown Direct starts"
+        }
+      ],
+      "notes": "IAH's public bus page says transit time to downtown runs 50 to 90 minutes, and luggage can be stowed in the baggage compartment accessed from outside the bus (drivers do not assist with luggage). METRO's holiday schedule lists Sunday schedules for local bus on December 25, 2026 and January 1, 2027, and regular schedules on December 24 and 31.",
+      "sources": [
+        {
+          "label": "METRO Route 102 Bush IAH route details",
+          "url": "https://www.ridemetro.org/riding-metro/transit-services/local-bus/route-details/102-bush-iah"
+        },
+        {
+          "label": "METRO 102 Bush IAH schedule (PDF)",
+          "url": "https://assets-cdn-prod.azureedge.us/assets/docs/default-source/bus-route-schedules/102-bush-iah-bus-route-schedule.pdf"
+        },
+        {
+          "label": "IAH public bus transportation page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/shuttles-and-buses/public-bus-transportation/"
+        },
+        {
+          "label": "METRO holiday schedules",
+          "url": "https://www.ridemetro.org/alerts/holiday-schedules"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "METRO 500 Downtown Direct to IAH Terminal E",
+      "website": "https://www.ridemetro.org/airport-express-bus",
+      "locationNote": "Nonstop-style express motorcoach between downtown Houston (stops include St. Joseph/Main and the George R. Brown Convention Center) and IAH Terminal E; at IAH the bus picks up and drops off at Terminal E, Level 2, just outside door E201",
+      "phone": "713-635-4000 (METRO customer contact center, call or text)",
+      "hours": "Northbound toward IAH, weekdays: leaves Monroe Park & Ride near Hobby at 4:49 a.m. and Hobby Airport TC at 5:00 a.m., then St. Joseph/Main at 5:26 a.m. and GRB Convention Center at 5:36 a.m., reaching IAH Terminal E at 6:10 a.m.; next downtown departures from St. Joseph/Main 5:56 and 6:26 a.m. Weekends: same first times, reaching IAH Terminal E at 6:09 a.m. (METRO 500 schedule dated June 2026, as published December 21, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First northbound bus leaves St. Joseph/Main downtown at 5:26 a.m. and GRB Convention Center at 5:36 a.m., reaching IAH Terminal E at 6:10 a.m. on weekdays (6:09 a.m. on weekends)"
+        },
+        {
+          "label": "Fare",
+          "value": "$4.50 one way (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown hotel guests with luggage; METRO says travel time between IAH and downtown is approximately 45 minutes"
+        }
+      ],
+      "notes": "IAH's Downtown Direct page says the route operates seven days a week from 5:30 a.m. to 8 p.m., and METRO's Airport Express page says daily from about 5 a.m. to 8 p.m.; the schedule PDF shows the first northbound trips leaving the Hobby end at 4:49–5:00 a.m. METRO's holiday schedule says the 500 Downtown Direct operates on a Sunday schedule on December 25, 2026 and January 1, 2027.",
+      "sources": [
+        {
+          "label": "METRO Airport Express bus page",
+          "url": "https://www.ridemetro.org/airport-express-bus"
+        },
+        {
+          "label": "METRO 500 Downtown Direct schedule (PDF)",
+          "url": "https://assets-cdn-prod.azureedge.us/assets/docs/default-source/bus-route-schedules/500-downtown-direct-route-schedule.pdf"
+        },
+        {
+          "label": "IAH METRO Downtown Direct page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/metro-downtown-direct/"
+        },
+        {
+          "label": "METRO holiday schedules",
+          "url": "https://www.ridemetro.org/alerts/holiday-schedules"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "METRO 500 Downtown Direct to Hobby Airport",
+      "website": "https://www.ridemetro.org/airport-express-bus",
+      "locationNote": "Express motorcoach between downtown Houston (GRB Convention Center and St. Joseph/Travis) and Hobby Airport; at Hobby the bus picks up and drops off at Curb Zone 3, outside baggage claim",
+      "phone": "713-635-4000 (METRO customer contact center, call or text)",
+      "hours": "Southbound toward Hobby, weekdays: leaves the north end (Colonial/Wright/Fischer) at 4:51 a.m. and IAH Terminal E at 5:00 a.m., then GRB Convention Center at 5:34 a.m. and St. Joseph/Travis at 5:46 a.m., reaching Hobby Airport TC at 6:12 a.m. Weekends: leaves IAH Terminal E at 5:00 a.m., GRB at 5:30 a.m. and St. Joseph/Travis at 5:42 a.m., reaching Hobby at 6:08 a.m. (METRO 500 schedule dated June 2026, as published December 21, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first southbound bus leaves GRB Convention Center at 5:34 a.m. and reaches Hobby Airport TC at 6:12 a.m.; weekend first southbound bus leaves GRB at 5:30 a.m. and reaches Hobby at 6:08 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$4.50 one way (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown hotel guests heading to Hobby; METRO says travel time between HOU and downtown is approximately 35 minutes"
+        }
+      ],
+      "notes": "Hobby's pages say the route operates seven days a week, every 30 minutes, from 5:30 a.m. to 8 p.m.",
+      "sources": [
+        {
+          "label": "METRO Airport Express bus page",
+          "url": "https://www.ridemetro.org/airport-express-bus"
+        },
+        {
+          "label": "METRO 500 Downtown Direct schedule (PDF)",
+          "url": "https://assets-cdn-prod.azureedge.us/assets/docs/default-source/bus-route-schedules/500-downtown-direct-route-schedule.pdf"
+        },
+        {
+          "label": "Hobby METRO Downtown Direct page",
+          "url": "https://www.fly2houston.com/hou/ground-transportation/metro-downtown-direct/"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "METRO 40 Telephone / Heights to Hobby Airport",
+      "website": "https://www.ridemetro.org/riding-metro/transit-services/local-bus/route-details/40-telephone-heights",
+      "locationNote": "Local bus from the North Shepherd Park & Ride through the Heights and downtown Houston (Waugh & Dallas, McKinney & Main/Dallas area) and Eastwood Transit Center to Hobby Airport",
+      "phone": "713-635-4000 (METRO customer contact center, call or text)",
+      "hours": "Southbound toward Hobby, weekdays: leaves N. Shepherd Park & Ride at 4:12 a.m., downtown (Waugh & Dallas 4:44, McKinney 4:54 a.m.) and Eastwood Transit Center at 5:04 a.m., reaching Hobby Airport at 5:45 a.m.; next Hobby arrivals 6:15 and 6:45 a.m. Weekends: leaves N. Shepherd Park & Ride at 5:29 a.m. and McKinney downtown at 6:12 a.m., reaching Hobby at 7:04 a.m. (METRO Route 40 schedule, as published December 21, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first arrival at Hobby 5:45 a.m. (leaves downtown McKinney 4:54 a.m.); weekend first arrival at Hobby 7:04 a.m. (leaves McKinney 6:12 a.m.)"
+        },
+        {
+          "label": "Fare",
+          "value": "$1.25 local fare (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Best for",
+          "value": "Heights, downtown and East End riders heading to Hobby on weekday mornings"
+        }
+      ],
+      "notes": "Hobby's shuttles page says METRO Bus 40 provides local service to downtown Houston and the George R. Brown Convention Center, and transit time to downtown can run one hour.",
+      "sources": [
+        {
+          "label": "METRO Route 40 Telephone / Heights route details",
+          "url": "https://www.ridemetro.org/riding-metro/transit-services/local-bus/route-details/40-telephone-heights"
+        },
+        {
+          "label": "METRO 40 Telephone / Heights schedule (PDF)",
+          "url": "https://assets-cdn-prod.azureedge.us/assets/docs/default-source/bus-route-schedules/40-telephone-heights-bus-route-schedule.pdf"
+        },
+        {
+          "label": "Hobby shuttles and buses page",
+          "url": "https://www.fly2houston.com/hou/ground-transportation/shuttles/"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "METRO 50 Broadway to Hobby Airport",
+      "website": "https://www.ridemetro.org/riding-metro/transit-services/local-bus/route-details/50-broadway",
+      "locationNote": "Local bus between Eastwood Transit Center and Hobby Airport Transit Center via the Polk Garage and Magnolia Transit Center; METRO lists it among the routes stopping at the Hobby Transit Center",
+      "phone": "713-635-4000 (METRO customer contact center, call or text)",
+      "hours": "Southbound toward Hobby, weekdays: leaves Eastwood Transit Center at 5:10 a.m. (Polk Garage 5:16, Magnolia Transit Center 5:19 a.m.) and reaches Hobby Airport Transit Center at 5:45 a.m.; next departures from Eastwood 5:25 and 5:40 a.m. Saturday and Sunday: leaves Eastwood Transit Center at 5:11 a.m. and reaches Hobby at 5:45 a.m. (METRO Route 50 schedule, as published December 21, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First southbound departure from Eastwood Transit Center 5:10 a.m. on weekdays and 5:11 a.m. on Saturday and Sunday, reaching Hobby Airport Transit Center at 5:45 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$1.25 local fare (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Best for",
+          "value": "East End and Eastwood Transit Center riders heading to Hobby, including on weekends"
+        }
+      ],
+      "sources": [
+        {
+          "label": "METRO Route 50 Broadway route details",
+          "url": "https://www.ridemetro.org/riding-metro/transit-services/local-bus/route-details/50-broadway"
+        },
+        {
+          "label": "METRO 50 Broadway schedule (PDF)",
+          "url": "https://assets-cdn-prod.azureedge.us/assets/docs/default-source/bus-route-schedules/50-broadway-bus-route-schedule.pdf"
+        },
+        {
+          "label": "METRO Hobby Airport page",
+          "url": "https://www.ridemetro.org/riding-metro/houston-attractions/william-p-hobby-airport"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "METRO 73 Bellfort to Hobby Airport",
+      "website": "https://www.ridemetro.org/riding-metro/transit-services/local-bus/route-details/73-bellfort",
+      "locationNote": "Local bus from the Fannin South Park & Ride along Bellfort to the Hobby Airport Transit Center; METRO lists it among the routes stopping at the Hobby Transit Center",
+      "phone": "713-635-4000 (METRO customer contact center, call or text)",
+      "hours": "Eastbound toward Hobby, weekdays: leaves Fannin South Park & Ride at 5:27 a.m. and reaches Hobby Airport Transit Center at 6:00 a.m.; next departures 5:39 and 5:51 a.m. (METRO Route 73 schedule, as published December 21, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first eastbound departure from Fannin South Park & Ride 5:27 a.m., arriving Hobby Airport Transit Center 6:00 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$1.25 local fare (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Best for",
+          "value": "Riders near Fannin South and along Bellfort heading to Hobby"
+        }
+      ],
+      "sources": [
+        {
+          "label": "METRO Route 73 Bellfort route details",
+          "url": "https://www.ridemetro.org/riding-metro/transit-services/local-bus/route-details/73-bellfort"
+        },
+        {
+          "label": "METRO 73 Bellfort schedule (PDF)",
+          "url": "https://assets-cdn-prod.azureedge.us/assets/docs/default-source/bus-route-schedules/73-bellfort-bus-route-schedule.pdf"
+        },
+        {
+          "label": "METRO Hobby Airport page",
+          "url": "https://www.ridemetro.org/riding-metro/houston-attractions/william-p-hobby-airport"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "IAH airport taxis",
+      "website": "https://www.fly2houston.com/iah/ground-transportation/taxi-and-ride-apps/",
+      "locationNote": "Taxis pick up outside Baggage Claim/Arrivals level: Terminal A south side Door A-115, Terminal C south side Door C-105, Terminal E west side Door E-103. For a pre-dawn ride to the airport, book a taxi ahead",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "City of Houston meter rates: daytime $3.72 for the first 1/11 mile and $2.97 per additional mile; nighttime $4.72 for the first 1/11 mile and $2.97 per additional mile; waiting time $24.00. City of Houston IAH zone rates range from $46.13 to $141.71 daytime and $47.13 to $142.71 nighttime (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Surcharges",
+          "value": "IAH lists a $2.75 departure fee surcharge and an additional $1.00 surcharge for late-night trips between 8:00 p.m. and 6:00 a.m.; senior citizens are eligible for a 10% discount (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Best for",
+          "value": "Door-to-door pre-dawn rides booked the night before"
+        }
+      ],
+      "notes": "IAH says airport personnel are available 24/7 to assist with hailing a cab.",
+      "sources": [
+        {
+          "label": "IAH taxi and ride apps page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/taxi-and-ride-apps/"
+        },
+        {
+          "label": "City of Houston taxicab meter and airport zone rates (PDF)",
+          "url": "https://www.houstontx.gov/sites/default/files/migrated/ara/vfh/vfhdocs/2026-Taxicab-Meter-Rate-Increase.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Hobby airport taxis",
+      "website": "https://www.fly2houston.com/hou/ground-transportation/taxi-and-ride-apps/",
+      "locationNote": "Taxi stands are in Curb Zone 2 outside Baggage Claim/Arrivals level at Hobby. For a pre-dawn ride to the airport, book a taxi ahead",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Approximate fares from HOU, not including gratuity: $29 to downtown, $35 to Medical Center/NRG Park, $41 to NASA Space Center, $59 to Galleria, $76 to George Bush Intercontinental Airport (IAH) (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Surcharges",
+          "value": "A $1.25 departure fee surcharge and an additional $1.00 surcharge for late-night trips between 8:00 p.m. and 6:00 a.m.; senior citizens are eligible for a 10% discount (as listed on 2026-12-21)"
+        },
+        {
+          "label": "Best for",
+          "value": "Door-to-door pre-dawn rides to Hobby"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hobby taxi and ride apps page",
+          "url": "https://www.fly2houston.com/hou/ground-transportation/taxi-and-ride-apps/"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "SuperShuttle Houston (pre-booked airport rides)",
+      "website": "https://www.supershuttle.com/locations/houston-iah-hou/",
+      "locationNote": "Advance-reservation airport rides serving George Bush Intercontinental Airport (IAH) and William P. Hobby Airport (HOU), operated by McCormick Transportation",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "SuperShuttle Express direct service, ExecuCar black car, shared ride for large pre-booked groups, and HOV vehicles"
+        },
+        {
+          "label": "Booking",
+          "value": "Advance reservations; the page recommends booking at least 24 hours prior to pickup to ensure availability"
+        },
+        {
+          "label": "Fare",
+          "value": "Upfront pricing; fare estimates on the page are general averages, and an exact quote needs your pickup and dropoff address"
+        },
+        {
+          "label": "Best for",
+          "value": "Pre-booked early-morning hotel or home pickups and groups with luggage"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SuperShuttle Houston location page",
+          "url": "https://www.supershuttle.com/locations/houston-iah-hou/"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    }
+  ],
+  "tips": [
+    "Earliest bus to IAH: on weekdays the first METRO 102 outbound bus from downtown (St. Joseph Pkwy & San Jacinto) leaves at 4:55 a.m. and reaches IAH Terminal C at 5:43 a.m.; on Saturday and Sunday it leaves at 5:05 a.m. and arrives at 5:54 a.m.",
+    "500 Downtown Direct: the first northbound bus leaves St. Joseph/Main at 5:26 a.m. and reaches IAH Terminal E at 6:10 a.m. on weekdays (6:09 a.m. on weekends). Toward Hobby, the first weekday southbound bus leaves GRB Convention Center at 5:34 a.m. and reaches Hobby at 6:12 a.m.",
+    "Hobby by local bus: routes 40 and 50 both reach Hobby at 5:45 a.m. on weekdays; on weekends route 50 still reaches Hobby at 5:45 a.m., while route 40's first weekend arrival is 7:04 a.m.",
+    "Holidays: METRO lists Sunday schedules for local bus on December 25, 2026 and January 1, 2027, with the 500 Downtown Direct also on a Sunday schedule those days; December 24 and 31 run regular schedules.",
+    "Taxis: IAH adds a $2.75 departure fee and Hobby a $1.25 departure fee, and both add $1.00 for trips between 8:00 p.m. and 6:00 a.m. (as listed on 2026-12-21)."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first METRO bus to Bush Intercontinental Airport (IAH)?",
+      "a": "On weekdays, the first METRO 102 Bush IAH outbound bus leaves St. Joseph Pkwy & San Jacinto downtown at 4:55 a.m. and reaches IAH Terminal C at 5:43 a.m. On Saturday and Sunday, it leaves downtown at 5:05 a.m. and arrives at 5:54 a.m. The 500 Downtown Direct's first northbound bus leaves St. Joseph/Main at 5:26 a.m. and reaches IAH Terminal E at about 6:10 a.m. (METRO schedules, December 21, 2026)."
+    },
+    {
+      "q": "How do I get to Hobby Airport early in the morning by bus?",
+      "a": "METRO routes 40 and 50 reach Hobby at 5:45 a.m. on weekdays, and route 50 also reaches Hobby at 5:45 a.m. on weekends. The 500 Downtown Direct's first weekday southbound bus leaves GRB Convention Center at 5:34 a.m. and reaches Hobby at 6:12 a.m. (METRO schedules, December 21, 2026)."
+    },
+    {
+      "q": "How much is a taxi from downtown Houston to Hobby Airport?",
+      "a": "Hobby's taxi page lists an approximate fare of $29 from HOU to downtown, not including gratuity, plus a $1.25 departure fee surcharge and an additional $1.00 surcharge for trips between 8:00 p.m. and 6:00 a.m. (as listed on 2026-12-21)."
+    }
+  ]
+}
