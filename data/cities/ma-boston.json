@@ -1,0 +1,433 @@
+{
+  "city": "Boston",
+  "state": "MA",
+  "stateName": "Massachusetts",
+  "citySlug": "boston",
+  "lastUpdated": "2026-12-22",
+  "metaDescription": "Getting to Boston Logan (BOS) for an early flight: suburban Logan Express buses from 2:15 a.m., Back Bay Logan Express from 5:00 a.m., the Silver Line SL1 from South Station from 5:25 a.m. on weekdays, the Blue Line, ferries, taxis and pre-booked rides.",
+  "intro": "For pre-dawn flights from Boston Logan International Airport (BOS), the earliest scheduled buses are the suburban Logan Express routes: Braintree (from the Quincy Adams Garage), Woburn and Framingham have early bird trips at 2:15 a.m., and Danvers starts at 3:15 a.m. From downtown, Back Bay Logan Express starts at 5:00 a.m., the Silver Line SL1 leaves South Station at 5:25 a.m. on weekdays, and the Blue Line's first eastbound train leaves Bowdoin at 5:25 a.m. on weekdays. For earlier trips, taxis and pre-booked rides are available.",
+  "listings": [
+    {
+      "name": "MBTA Silver Line SL1 (South Station to Logan terminals)",
+      "website": "https://www.mbta.com/schedules/SL1",
+      "locationNote": "Silver Line bus from South Station through the Seaport (Courthouse, World Trade Center, Silver Line Way) directly to all Logan terminals (A, B, C and E), stopping curbside at each terminal",
+      "phone": "617-222-3200 (MBTA information and support)",
+      "hours": "Toward Logan, weekdays: first bus leaves South Station at 5:25 a.m. (Courthouse 5:27, World Trade Center 5:29, Silver Line Way 5:31 a.m.) and reaches Terminal A at 5:43 a.m.; next South Station departures 5:37 and 5:48 a.m. Saturday: first bus leaves South Station at 5:30 a.m. and reaches Terminal A at 5:40 a.m. Sunday: first bus leaves South Station at 5:30 a.m. and reaches Terminal A at 5:45 a.m. (MBTA schedule data for December 23, 26 and 27, 2026, as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first departure from South Station toward Logan 5:25 a.m., arriving Terminal A 5:43 a.m.; Saturday and Sunday first departure 5:30 a.m., arriving Terminal A 5:40 a.m. (Saturday) or 5:45 a.m. (Sunday)"
+        },
+        {
+          "label": "Fare",
+          "value": "$2.40 one way to Logan (SL1 is priced as a subway fare); free from Logan to South Station (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Best for",
+          "value": "South Station, Seaport and downtown riders heading to Logan terminals without a transfer"
+        }
+      ],
+      "notes": "MBTA holiday schedules: subway, bus and The RIDE run a Sunday schedule on December 25, 2026 and January 1, 2027, and a regular weekday schedule on December 24. On those Sunday-schedule days the first SL1 departure from South Station toward Logan is 5:30 a.m.",
+      "sources": [
+        {
+          "label": "MBTA SL1 schedule page",
+          "url": "https://www.mbta.com/schedules/SL1"
+        },
+        {
+          "label": "MBTA Logan Airport destination page",
+          "url": "https://www.mbta.com/destinations/logan-airport"
+        },
+        {
+          "label": "Massport public transportation page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/public-transportation"
+        },
+        {
+          "label": "MBTA bus fares",
+          "url": "https://www.mbta.com/fares/bus-fares"
+        },
+        {
+          "label": "MBTA holiday schedules",
+          "url": "https://www.mbta.com/holidays"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "MBTA Blue Line to Airport Station + free Massport shuttle",
+      "website": "https://www.mbta.com/destinations/logan-airport",
+      "locationNote": "Blue Line subway from downtown Boston (Bowdoin, Government Center, State, Aquarium) to Airport station; from Airport station, free Massport on-airport shuttle buses run to all Logan terminals (Route 88 runs 24 hours; Route 55 covers early morning and late evening off-peak hours)",
+      "phone": "617-222-3200 (MBTA information and support)",
+      "hours": "Eastbound toward Airport, weekdays: first train leaves Bowdoin at 5:25 a.m. (Government Center 5:26, State 5:27, Aquarium 5:28 a.m.) and reaches Airport at 5:33 a.m. Saturday: leaves Bowdoin at 5:37 a.m. and reaches Airport at 5:45 a.m. Sunday: leaves Bowdoin at 6:25 a.m. and reaches Airport at 6:33 a.m. (MBTA schedule data for December 23, 26 and 27, 2026, as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first eastbound train from Bowdoin 5:25 a.m., arriving Airport 5:33 a.m.; Saturday 5:37 a.m., arriving 5:45 a.m.; Sunday 6:25 a.m., arriving 6:33 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$2.40 one-way subway fare (as listed on 2026-12-22); Massport on-airport shuttle buses are free"
+        },
+        {
+          "label": "Best for",
+          "value": "Downtown, North End and East Boston riders who can transfer to the free airport shuttle"
+        }
+      ],
+      "notes": "On December 25, 2026 and January 1, 2027 the MBTA runs a Sunday schedule, so the first eastbound Blue Line train from Bowdoin leaves at 6:25 a.m. and reaches Airport at 6:33 a.m.",
+      "sources": [
+        {
+          "label": "MBTA Logan Airport destination page",
+          "url": "https://www.mbta.com/destinations/logan-airport"
+        },
+        {
+          "label": "Massport public transportation page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/public-transportation"
+        },
+        {
+          "label": "Massport on-airport shuttle page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/on-airport-shuttle"
+        },
+        {
+          "label": "MBTA subway fares",
+          "url": "https://www.mbta.com/fares/subway-fares"
+        },
+        {
+          "label": "MBTA holiday schedules",
+          "url": "https://www.mbta.com/holidays"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "Logan Express Braintree (from MBTA Quincy Adams Garage)",
+      "website": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/braintree",
+      "address": {
+        "street": "Thomas E. Burgin Parkway & Centre Street",
+        "locality": "Quincy",
+        "region": "MA",
+        "postalCode": "02169"
+      },
+      "phone": "781-843-0283",
+      "hours": "Trips leaving Braintree/Quincy Adams toward Logan: Monday–Friday early bird trips at 2:15, 3:00, 3:15, 3:30 and 3:45 a.m., then every half hour 4:00 a.m.–11:00 p.m.; Saturday–Sunday early bird trip at 2:15 a.m., then every half hour 3:00 a.m.–11:00 p.m. (Massport schedule, as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First trip toward Logan 2:15 a.m. every day"
+        },
+        {
+          "label": "Fare",
+          "value": "$9 each way when bought online from suburban Logan Express locations (limited-time offer); kids ride free with a ticketed family member (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Best for",
+          "value": "Early flights from the suburbs, with trips leaving well before dawn"
+        }
+      ],
+      "notes": "Braintree Logan Express has temporarily relocated to the MBTA Quincy Adams Garage while construction is underway; the facility is open 24 hours and parking there is reservation only.",
+      "sources": [
+        {
+          "label": "Massport Logan Express Braintree page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/braintree"
+        },
+        {
+          "label": "Massport Logan Express overview",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "Logan Express Woburn (Anderson Regional Transportation Center)",
+      "website": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/woburn",
+      "address": {
+        "street": "100 Atlantic Avenue",
+        "locality": "Woburn",
+        "region": "MA",
+        "postalCode": "01801"
+      },
+      "phone": "781-721-0373",
+      "hours": "Trips leaving Woburn toward Logan: Monday–Friday early bird trip at 2:15 a.m., then every half hour 3:00 a.m.–11:00 p.m.; Saturday–Sunday early bird trip at 2:15 a.m., then every half hour 3:00–6:00 a.m., every hour 6:00 a.m.–noon, and every half hour noon–11:00 p.m. (Massport schedule, as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First trip toward Logan 2:15 a.m. every day"
+        },
+        {
+          "label": "Fare",
+          "value": "$9 each way when bought online from suburban Logan Express locations (limited-time offer); kids ride free with a ticketed family member (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Best for",
+          "value": "Early flights from the suburbs, with trips leaving well before dawn"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Massport Logan Express Woburn page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/woburn"
+        },
+        {
+          "label": "Massport Logan Express overview",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "Logan Express Framingham",
+      "website": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/framingham",
+      "address": {
+        "street": "11 Burr Street",
+        "locality": "Framingham",
+        "region": "MA",
+        "postalCode": "01701"
+      },
+      "phone": "508-872-8521",
+      "hours": "Trips leaving Framingham toward Logan: early bird trip at 2:15 a.m., then every half hour 3:00 a.m.–11:00 p.m. (Massport schedule, as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First trip toward Logan 2:15 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$9 each way when bought online from suburban Logan Express locations (limited-time offer); kids ride free with a ticketed family member (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Best for",
+          "value": "Early flights from the suburbs, with trips leaving well before dawn"
+        }
+      ],
+      "notes": "The facility is open 24 hours. The separate Logan Airport Remote Terminal at 19 Flutie Pass is a different service.",
+      "sources": [
+        {
+          "label": "Massport Logan Express Framingham page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/framingham"
+        },
+        {
+          "label": "Massport Logan Express overview",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "Logan Express Danvers (Liberty Tree Mall)",
+      "website": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/danvers",
+      "address": {
+        "street": "300 Commonwealth Ave",
+        "locality": "Danvers",
+        "region": "MA",
+        "postalCode": "01923"
+      },
+      "phone": "978-896-3665",
+      "hours": "Trips leaving Danvers toward Logan: every hour at quarter past the hour, 3:15 a.m.–10:15 p.m. (Massport schedule, as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First trip toward Logan 3:15 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$9 each way when bought online from suburban Logan Express locations (limited-time offer); kids ride free with a ticketed family member (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Best for",
+          "value": "Early flights from the suburbs, with trips leaving well before dawn"
+        }
+      ],
+      "notes": "Peabody Logan Express has moved to the Liberty Tree Mall in Danvers.",
+      "sources": [
+        {
+          "label": "Massport Logan Express Danvers page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/danvers"
+        },
+        {
+          "label": "Massport Logan Express overview",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "Logan Express Back Bay",
+      "website": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/back-bay",
+      "locationNote": "Logan Express bus from Back Bay to all Logan terminals: pickup at 800 Boylston Street (near the Prudential Center) on the hour and half hour, then in front of the Dartmouth Street entrance to Copley Place, across from Back Bay Station, a few minutes later",
+      "hours": "Service runs 7 days a week, every half hour. Trips leaving Back Bay toward Logan: 5:00 a.m.–9:00 p.m. (Massport schedule, as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First trip leaving Back Bay toward Logan 5:00 a.m., every day"
+        },
+        {
+          "label": "Fare",
+          "value": "$3 to the airport from Back Bay, with a free ride back (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Best for",
+          "value": "Back Bay hotel guests with flights from about 6:30 a.m. onward; earlier flights need a taxi, ride app or pre-booked car"
+        }
+      ],
+      "notes": "Massport says riders can ask the driver for a \"Ticket to Skip\" to skip to the front of the security line after checking in.",
+      "sources": [
+        {
+          "label": "Massport Logan Express Back Bay page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/back-bay"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "Logan Airport Remote Terminal at Framingham (Straight to Gate)",
+      "website": "https://www.massport.com/logan-airport/getting-here/remote-terminal",
+      "address": {
+        "street": "19 Flutie Pass",
+        "locality": "Framingham",
+        "region": "MA",
+        "postalCode": "01701"
+      },
+      "hours": "Facility hours 3:00 a.m. to 11:00 a.m.; trips leaving the Framingham Remote Terminal every hour 4:00 a.m.–11:00 a.m. (Massport schedule, as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "First trip leaving the Framingham Remote Terminal 4:00 a.m."
+        },
+        {
+          "label": "Service",
+          "value": "Eligible Delta and JetBlue passengers with flights departing between 5:30 a.m. and 4 p.m. check in and clear TSA in Framingham, then ride a secure Logan Express bus and are dropped off post-security at the terminal"
+        },
+        {
+          "label": "Fare",
+          "value": "$9 to Boston Logan; kids under 18 ride free with a ticketed family member (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Booking",
+          "value": "Book online up to 90 days to 90 minutes before departure; availability is limited"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Massport Logan Airport Remote Terminal page",
+          "url": "https://www.massport.com/logan-airport/getting-here/remote-terminal"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "MBTA ferry to Logan Airport Ferry Terminal",
+      "website": "https://www.massport.com/logan-airport/getting-to-logan/water-transportation",
+      "locationNote": "Ferries to the Logan Airport Water Transportation Dock from downtown Boston (Harbor Loop via Lovejoy Wharf/North Station, Central Wharf and the Seaport) and from Long Wharf, Hingham and Hull; from the dock, the free Route 66 on-airport shuttle (5:00 a.m. to 11:00 p.m. daily) runs to all terminals",
+      "hours": "Weekday first arrivals at the Logan Airport Ferry Terminal: Harbor Loop ferry at 6:45 a.m. (leaves Lovejoy Wharf 6:10 a.m., Central Wharf 6:25 a.m., Seaport 6:35 a.m.); Hingham/Hull ferry at 6:40 a.m. (leaves Long Wharf 6:30 a.m.). No weekend Harbor Loop or Hingham/Hull trips to Logan appeared in MBTA schedule data for December 26–27, 2026 (as published December 22, 2026)",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Weekday first arrival at Logan 6:40 a.m. (Hingham/Hull ferry from Long Wharf) and 6:45 a.m. (Harbor Loop ferry)"
+        },
+        {
+          "label": "Fare",
+          "value": "MBTA inter-harbor ferry fares (downtown Boston to the airport) are $2.40; children 11 and under ride free (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Best for",
+          "value": "Later morning flights; ferries start too late for most pre-dawn departures"
+        }
+      ],
+      "notes": "MBTA lists no ferry service on Christmas Day, December 25, 2026.",
+      "sources": [
+        {
+          "label": "Massport water transportation page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/water-transportation"
+        },
+        {
+          "label": "Massport on-airport shuttle page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/on-airport-shuttle"
+        },
+        {
+          "label": "MBTA holiday schedules",
+          "url": "https://www.mbta.com/holidays"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "Boston taxis to Logan Airport",
+      "website": "https://www.massport.com/logan-airport/getting-to-logan/taxi-limos",
+      "locationNote": "Metered Boston taxis for door-to-door trips to Logan; at Logan, taxis use stands on the Arrivals level at Terminals A, B, C and E",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Boston Police Department meter rates: first 1/7 mile $2.60, each 1/7 mile thereafter $0.40, plus tolls; idling/waiting time $28.00 per hour (as listed on 2026-12-22)"
+        },
+        {
+          "label": "Tolls",
+          "value": "Passenger pays a $2.75 toll for trips from Boston proper to Logan Airport (Boston Police Department taxi rates, as listed on 2026-12-22)"
+        },
+        {
+          "label": "Best for",
+          "value": "Door-to-door trips before the first SL1, Blue Line or Back Bay Logan Express departures"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Massport taxis and limos page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/taxi-limos"
+        },
+        {
+          "label": "Boston Police Department taxi rates",
+          "url": "https://police.boston.gov/taxi-rates/"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "SuperShuttle Boston (pre-booked airport rides)",
+      "website": "https://www.supershuttle.com/locations/boston-bos/",
+      "locationNote": "Advance-reservation airport rides serving Boston Logan Airport (BOS), operated by GO Boston Transportation",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "SuperShuttle Express direct service, ExecuCar black car, shared rides for large pre-booked groups, and high-occupancy vehicles"
+        },
+        {
+          "label": "Booking",
+          "value": "Advance reservations; the page recommends booking at least 24 hours prior to pickup to ensure availability"
+        },
+        {
+          "label": "Fare",
+          "value": "Upfront pricing; fare estimates on the page are general averages, and an exact quote needs your pickup and dropoff address"
+        },
+        {
+          "label": "Best for",
+          "value": "Pre-booked early-morning hotel or home pickups and groups with luggage"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SuperShuttle Boston location page",
+          "url": "https://www.supershuttle.com/locations/boston-bos/"
+        }
+      ],
+      "lastChecked": "2026-12-22"
+    }
+  ],
+  "tips": [
+    "Earliest scheduled buses: Logan Express early bird trips leave Braintree/Quincy Adams, Woburn and Framingham at 2:15 a.m., and Danvers Logan Express starts at 3:15 a.m. The Remote Terminal at Framingham starts at 4:00 a.m. for eligible Delta and JetBlue passengers (Massport schedules, December 22, 2026).",
+    "Downtown: Back Bay Logan Express leaves Back Bay every half hour from 5:00 a.m. On weekdays the first SL1 leaves South Station at 5:25 a.m. and reaches Terminal A at 5:43 a.m., and the first eastbound Blue Line train leaves Bowdoin at 5:25 a.m. and reaches Airport at 5:33 a.m., where a free Massport shuttle continues to the terminals.",
+    "Weekends: the first SL1 leaves South Station at 5:30 a.m. on Saturday and Sunday. The Blue Line starts later, with the first eastbound train from Bowdoin at 5:37 a.m. on Saturday and 6:25 a.m. on Sunday.",
+    "Holidays: the MBTA runs a Sunday schedule on December 25, 2026 and January 1, 2027, and lists no ferry service on December 25.",
+    "Fares: Logan Express is $9 each way from suburban locations when bought online and $3 from Back Bay to the airport; the SL1 and Blue Line are $2.40 one way to Logan (as listed on 2026-12-22)."
+  ],
+  "faqs": [
+    {
+      "q": "What is the earliest bus to Logan Airport?",
+      "a": "Logan Express early bird trips leave Braintree (from the MBTA Quincy Adams Garage), Woburn and Framingham at 2:15 a.m., and Danvers Logan Express starts at 3:15 a.m. From Back Bay, the first Logan Express trip toward Logan leaves at 5:00 a.m. (Massport schedules, December 22, 2026)."
+    },
+    {
+      "q": "What time is the first Silver Line SL1 bus to Logan Airport?",
+      "a": "On weekdays, the first SL1 toward Logan leaves South Station at 5:25 a.m. and reaches Terminal A at 5:43 a.m. On Saturday and Sunday, the first bus leaves South Station at 5:30 a.m. (MBTA schedule data, December 22, 2026)."
+    },
+    {
+      "q": "How much is a taxi to Logan Airport from Boston?",
+      "a": "Boston Police Department meter rates are $2.60 for the first 1/7 mile and $0.40 for each 1/7 mile thereafter, plus tolls; passengers pay a $2.75 toll for trips from Boston proper to Logan Airport (as listed on 2026-12-22)."
+    }
+  ]
+}
