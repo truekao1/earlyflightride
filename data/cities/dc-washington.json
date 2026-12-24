@@ -1,0 +1,353 @@
+{
+ "city": "Washington",
+ "state": "DC",
+ "stateName": "District of Columbia",
+ "citySlug": "washington",
+ "lastUpdated": "2026-12-23",
+ "metaDescription": "Getting to DCA, Dulles or BWI from Washington, DC for an early flight: first Metro trains to Reagan National and Dulles, the first MARC train to BWI, Baltimore light rail, Washington Flyer taxis, DC taxi fares and app rides.",
+ "intro": "Washington, DC is served by three airports: Reagan National (DCA) on the Metro Blue and Yellow Lines, Dulles (IAD) on the Silver Line, and BWI, reached from Union Station by the MARC Penn Line. On Monday-Thursday the first Metro trains toward DCA leave Foggy Bottom-GWU at 5:24 a.m. (Blue) and Gallery Place at 5:28 a.m. (Yellow), and the first Silver Line train toward Dulles leaves Metro Center at 5:30 a.m. The first weekday MARC train toward BWI leaves Union Station at 5:40 a.m. Weekend first trains start about an hour later, and on Christmas Day, Friday, December 25, 2026, Metro runs 6 a.m. to midnight. For earlier trips, pre-booked taxis and app rides are the options listed here.",
+ "listings": [
+  {
+   "name": "Metrorail Blue and Yellow Lines to Ronald Reagan Washington National Airport (DCA)",
+   "website": "https://www.flyreagan.com/metro",
+   "locationNote": "Elevated Metrorail station connected by enclosed pedestrian bridges to the concourse level of Terminal 2 at DCA; from Terminal 1, board any \"Airport Shuttle\" bus and use the bridge at the Terminal 2 or North/South Parking stops",
+   "phone": "(202) 637-7000 (Metrorail information, per flyreagan.com)",
+   "hours": "Metrorail system hours: Monday-Thursday 5 am-midnight, Friday 5 am-2 am, Saturday 6 am-2 am, Sunday 6 am-midnight. First trains toward DCA from downtown, Monday-Thursday: Blue Line toward Franconia-Springfield leaves Foggy Bottom-GWU at 5:24 a.m.; Yellow Line toward Huntington leaves Gallery Place at 5:28 a.m. Saturday and Sunday: 6:26 a.m. and 6:29 a.m. Friday, December 25, 2026 (Christmas Day): 6:26 a.m. and 6:30 a.m. (WMATA Rider Tools station pages, as published December 23, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Monday-Thursday first Blue Line train toward Franconia-Springfield from Foggy Bottom-GWU 5:24 a.m. and first Yellow Line train toward Huntington from Gallery Place 5:28 a.m.; Saturday and Sunday 6:26 a.m. and 6:29 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Fares vary by distance and time of day: $2.25 to $6.75 during the day, and $2.25 to $2.50 after 9:30 p.m. and on weekends (flyreagan.com, as listed on 2026-12-23)"
+    },
+    {
+     "label": "Holiday service",
+     "value": "On Christmas Day, Friday, December 25, 2026, Metrorail runs 6 am to midnight; the Yellow Line runs Huntington to Mt Vernon Sq only and the Blue Line runs Franconia-Springfield to Foggy Bottom-GWU only, so DCA is still on both lines (WMATA)"
+    },
+    {
+     "label": "Best for",
+     "value": "Downtown DC, Arlington and Alexandria riders heading to DCA without a car"
+    }
+   ],
+   "notes": "WMATA's weekday service page for December 21-24 lists winter construction changes: Yellow Line Huntington to Mt Vernon Sq only, and Blue Line Franconia-Springfield to Foggy Bottom-GWU only.",
+   "sources": [
+    {
+     "label": "flyreagan.com Metrorail Station page",
+     "url": "https://www.flyreagan.com/metro"
+    },
+    {
+     "label": "WMATA Rider Tools: Foggy Bottom-GWU station",
+     "url": "https://www.wmata.com/ridertools/us-en/station/foggy-bottom-gwu"
+    },
+    {
+     "label": "WMATA Rider Tools: Gallery Place station",
+     "url": "https://www.wmata.com/ridertools/us-en/station/gallery-place"
+    },
+    {
+     "label": "WMATA Christmas Day 2026",
+     "url": "https://www.wmata.com/events/christmas-day-2026.html"
+    },
+    {
+     "label": "WMATA Metro Rail weekday service, Dec. 21-25",
+     "url": "https://www.wmata.com/ride/alerts-and-advisories/weekday.html"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Metrorail Silver Line to Washington Dulles International Airport (IAD)",
+   "website": "https://www.flydulles.com/parking-transportation/silver-line-metrorail/silver-line-faqs",
+   "locationNote": "Dulles Airport Metrorail station, linked to the Main Terminal by an indoor pedestrian walkway of approximately 600 feet (about a 5 minute walk)",
+   "hours": "Dulles says Metro opens Monday through Thursday from 5 a.m. to midnight, Friday from 5 a.m. until 2 a.m., Saturday from 6 a.m. to 2 a.m., and Sunday from 6 a.m. to midnight, and notes that first and last trains serving Dulles differ from the open and close times. First Silver Line trains toward Ashburn from downtown, Monday-Thursday: Metro Center 5:30 a.m., Federal Triangle 5:29 a.m., Smithsonian 5:28 a.m. Saturday and Sunday: 6:31 a.m., 6:30 a.m. and 6:28 a.m. Friday, December 25, 2026 (Christmas Day): 6:31 a.m., 6:30 a.m. and 6:28 a.m. (WMATA Rider Tools station pages, as published December 23, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Monday-Thursday first Silver Line train toward Ashburn leaves Metro Center at 5:30 a.m. (Federal Triangle 5:29 a.m., Smithsonian 5:28 a.m.); weekends and Christmas Day about an hour later, around 6:28-6:31 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Fares range from $2.25 to $6.75 on weekdays; a trip to Metro Center in downtown DC is $6.75. Fares drop to $2.25-$2.50 after 9:30 p.m. on weekdays and all day on weekends (flydulles.com, as listed on 2026-12-23)"
+    },
+    {
+     "label": "Holiday service",
+     "value": "On Christmas Day, Friday, December 25, 2026, Silver Line trains run between Ashburn and Downtown Largo only, with single tracking between McPherson Sq and Smithsonian and trains about every 20 minutes (WMATA)"
+    },
+    {
+     "label": "Best for",
+     "value": "Downtown DC and Northern Virginia riders going to Dulles; Dulles notes the trip from Rosslyn takes a transfer to reach DCA"
+    }
+   ],
+   "notes": "WMATA's weekday service page for December 21-24 lists Silver Line trains running between Ashburn and Downtown Largo only, with single tracking between McPherson Sq and Smithsonian, about every 20 minutes (every 10 minutes during rush).",
+   "sources": [
+    {
+     "label": "flydulles.com Silver Line FAQs",
+     "url": "https://www.flydulles.com/parking-transportation/silver-line-metrorail/silver-line-faqs"
+    },
+    {
+     "label": "WMATA Rider Tools: Metro Center station",
+     "url": "https://www.wmata.com/ridertools/us-en/station/metro-center"
+    },
+    {
+     "label": "WMATA Rider Tools: Federal Triangle station",
+     "url": "https://www.wmata.com/ridertools/us-en/station/federal-triangle"
+    },
+    {
+     "label": "WMATA Rider Tools: Smithsonian station",
+     "url": "https://www.wmata.com/ridertools/us-en/station/smithsonian"
+    },
+    {
+     "label": "WMATA Christmas Day 2026",
+     "url": "https://www.wmata.com/events/christmas-day-2026.html"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "MARC Penn Line from Washington Union Station to BWI Rail Station",
+   "website": "https://bwiairport.com/to-from-bwi/transportation/transit/mta-marc-train/",
+   "locationNote": "Board at Washington Union Station, 50 Massachusetts Avenue NE; get off at BWI Rail Station (7 Amtrak Way), then take the free BWI shuttle between the MARC/Amtrak station and the terminal",
+   "phone": "1-800-325-RAIL (1-800-325-7245) (MARC schedules, per BWI)",
+   "hours": "Northbound toward BWI on the Wednesday, December 23, 2026 timetable: first train leaves Union Station at 5:40 a.m. (Train 400) and reaches BWI Rail Station at 6:15 a.m.; next trains leave Union Station at 6:12 a.m. (arrives 6:47 a.m.) and 6:47 a.m. Thursday, December 24, 2026 timetable: first train leaves Union Station at 6:12 a.m. and reaches BWI Rail Station at 6:47 a.m. Friday, December 25, 2026 timetable: \"No trains were found for the filters applied.\" Saturday, December 26, 2026 timetable: first train leaves Union Station at 8:55 a.m. and reaches BWI Rail Station at 9:28 a.m. Sunday, December 27, 2026 timetable: first train leaves Union Station at 10:25 a.m. and reaches BWI Rail Station at 10:58 a.m. (MTA MARC Penn Line timetable, as published December 23, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "December 23, 2026 first northbound departure from Union Station 5:40 a.m., arriving BWI Rail Station 6:15 a.m.; December 24 first departure 6:12 a.m., arriving 6:47 a.m.; Saturday, December 26 first departure 8:55 a.m., arriving 9:28 a.m.; Sunday, December 27 first departure 10:25 a.m., arriving 10:58 a.m."
+    },
+    {
+     "label": "Airport shuttle",
+     "value": "BWI offers free shuttle service between the MARC/Amtrak station and the terminal, 24 hours a day, 365 days a year; at the rail station, shuttles stop adjacent to the rail station garage, directly across from the rail station"
+    },
+    {
+     "label": "Holiday service",
+     "value": "The December 24, 2026 northbound timetable starts later than December 23 (first Union Station departure 6:12 a.m.). The December 25, 2026 timetable page says \"No trains were found for the filters applied.\""
+    },
+    {
+     "label": "Best for",
+     "value": "Union Station riders heading to BWI; weekend first trains are much later, and the December 25, 2026 timetable listed no trains"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Marshall Airport MTA MARC Train page",
+     "url": "https://bwiairport.com/to-from-bwi/transportation/transit/mta-marc-train/"
+    },
+    {
+     "label": "MTA MARC Penn Line timetable",
+     "url": "https://www.mta.maryland.gov/schedule/timetable/marc-penn"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "MTA Light RailLink to BWI Airport (from Baltimore)",
+   "website": "https://bwiairport.com/to-from-bwi/transportation/transit/mta-light-rail/",
+   "locationNote": "BWI Marshall Airport Light Rail Station, immediately outside the lower level of the terminal building, adjacent to Concourse E (also listed as Door 19 on the Arrivals/Lower Level)",
+   "phone": "410-539-5000 (MTA)",
+   "hours": "Southbound toward BWI on the December 23, 2026 timetable: first arrival at BWI Airport 4:45 a.m., followed by 5:05 a.m. and 5:25 a.m. BWI lists hours: Monday-Friday first arrival 4:45 a.m.; Saturday first arrival 5:05 a.m.; Sunday and holidays first arrival 10:35 a.m. (as published December 23, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekday first southbound arrival at BWI Airport 4:45 a.m.; Saturday first arrival 5:05 a.m.; Sunday and holidays first arrival 10:35 a.m. (per BWI)"
+    },
+    {
+     "label": "Fare",
+     "value": "$2.00 each way (BWI page, as listed on 2026-12-23)"
+    },
+    {
+     "label": "Best for",
+     "value": "Baltimore riders; BWI describes an approximate 30-minute ride between the airport and downtown Baltimore"
+    }
+   ],
+   "notes": "This serves Baltimore rather than downtown DC. From DC, the MARC Penn Line reaches BWI Rail Station.",
+   "sources": [
+    {
+     "label": "BWI Marshall Airport MTA Light Rail page",
+     "url": "https://bwiairport.com/to-from-bwi/transportation/transit/mta-light-rail/"
+    },
+    {
+     "label": "MTA Light RailLink timetable",
+     "url": "https://www.mta.maryland.gov/schedule/timetable/lightrail"
+    },
+    {
+     "label": "BWI Marshall Airport Transit page",
+     "url": "https://bwiairport.com/to-from-bwi/transportation/transit/"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Washington Flyer Taxi (Dulles)",
+   "website": "https://www.flydulles.com/parking-transportation/washington-flyer-taxi-service",
+   "phone": "703-572-TAXI (703-572-8294)",
+   "locationNote": "Washington Flyer Taxicabs serve Dulles exclusively; at Dulles, taxis are on the lower level of the Terminal, down the ramp to Door 1 or Door 7",
+   "hours": "Dulles says Washington Flyer provides 24-hour service to and from the airport, and reservations are accepted at any time",
+   "facts": [
+    {
+     "label": "Booking",
+     "value": "For a trip to Dulles, call 703-572-8294 for a reservation or book a pre-paid reservation online; reservations placed 24 hours in advance are preferred to ensure vehicle availability"
+    },
+    {
+     "label": "Note",
+     "value": "Non-Washington Flyer cab companies are prohibited from soliciting passengers for pick up on airport property; passengers wishing to use another cab must make advance arrangements directly with that company"
+    },
+    {
+     "label": "Payment",
+     "value": "Cash or credit card (American Express, Visa, MasterCard, Discover)"
+    },
+    {
+     "label": "Best for",
+     "value": "Pre-dawn trips to Dulles before the first Silver Line train"
+    }
+   ],
+   "sources": [
+    {
+     "label": "flydulles.com Washington Flyer Taxi Service page",
+     "url": "https://www.flydulles.com/parking-transportation/washington-flyer-taxi-service"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "District of Columbia taxis to DCA, Dulles or BWI",
+   "website": "https://dfhv.dc.gov/page/taxicab-fares",
+   "locationNote": "Metered DC taxicabs hailed on the street, from a taxi line, or by telephone dispatch, for door-to-door trips from DC to the airports",
+   "facts": [
+    {
+     "label": "Fare",
+     "value": "DC taxi rates: first 1/8 mile $4.00, each additional mile $2.56, plus $0.50 passenger surcharge and $1.00 emergency fuel surcharge; wait time $25 per hour; telephone dispatch $2.00; each additional passenger $1.00; airport surcharge or toll, if any, paid by the passenger (DFHV, rates effective August 2, 2024, as listed on 2026-12-23)"
+    },
+    {
+     "label": "Apps",
+     "value": "Approved taxi-booking apps set their own fares"
+    },
+    {
+     "label": "Best for",
+     "value": "Door-to-door trips before the first Metro or MARC departures"
+    }
+   ],
+   "sources": [
+    {
+     "label": "DC Department of For-Hire Vehicles taxicab fares",
+     "url": "https://dfhv.dc.gov/page/taxicab-fares"
+    },
+    {
+     "label": "flyreagan.com Taxi Service page",
+     "url": "https://www.flyreagan.com/parking-transportation/taxi-service"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Reagan National Airport taxis",
+   "website": "https://www.flyreagan.com/parking-transportation/taxi-service",
+   "phone": "(703) 417-4333",
+   "locationNote": "Terminal 1: out the exit doors at baggage claim and turn right, on the curb closest to the terminal. Terminal 2: baggage claim lower level, out Doors 5 or 6 to the curbside taxi dispatch location",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "First-come, first-served; a DCA Taxi Dispatcher is at designated taxi stands. All taxicabs dispatched at DCA must have and use taxi meters"
+    },
+    {
+     "label": "Accessible taxis",
+     "value": "Passengers with disabilities are encouraged to contact the taxicab dispatch office 24 hours in advance at 703-417-4333"
+    },
+    {
+     "label": "Note",
+     "value": "The stand serves trips from the airport; DCA says to consult your taxicab operator regarding fares for taxi trips to the airport. For a pre-dawn trip to DCA, arrange a pickup in advance"
+    }
+   ],
+   "sources": [
+    {
+     "label": "flyreagan.com Taxi Service page",
+     "url": "https://www.flyreagan.com/parking-transportation/taxi-service"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "BWI Airport Taxi",
+   "website": "https://web.archive.org/web/20260204112802/http://www.bwiairporttaxi.com/",
+   "phone": "410-859-1100",
+   "locationNote": "Taxicabs queued on the lower level at terminal exits Nos. 5, 13 and 14 at BWI",
+   "hours": "BWI Airport Taxi says it has taxicabs stationed at the airport 24 hours a day",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Exclusive supplier of taxi transportation at BWI; no reservations needed for standard service"
+    },
+    {
+     "label": "Fare",
+     "value": "Metered: $2.90 for the first 1/10 mile, then 25 cents for each 1/10 mile ($2.50 per mile); approximate fares listed include Downtown Washington DC $90.00 (as listed on 2026-12-23)"
+    },
+    {
+     "label": "Note",
+     "value": "BWI Airport Taxi says local regulations limit its cabs to pickups only at the BWI terminal, and that return-trip rates are governed by the local provider where the trip starts"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Airport Taxi website (archived copy, February 4, 2026)",
+     "url": "https://web.archive.org/web/20260204112802/http://www.bwiairporttaxi.com/"
+    },
+    {
+     "label": "BWI Marshall Airport Transportation page",
+     "url": "https://bwiairport.com/to-from-bwi/transportation/"
+    }
+   ],
+   "lastChecked": "2026-12-23",
+   "notes": "The operator's site did not load over HTTPS on December 23, 2026, so the source link is an archived copy dated February 4, 2026. BWI's own transportation page confirms the airport taxi stand."
+  },
+  {
+   "name": "Uber and Lyft at Reagan National and BWI",
+   "website": "https://www.flyreagan.com/parking-transportation/ground-transportation",
+   "locationNote": "DCA: Terminal 1 third (outer) curb; Terminal 2 outer curb on the Baggage Claim level, Zones 1 through 4. BWI: outer curb on the Departures/Ticketing Level",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "DCA says Uber and Lyft serve passengers arriving to and departing from Reagan National; riders select the pick zone in the app and coordinate with the driver"
+    },
+    {
+     "label": "Best for",
+     "value": "App-booked rides at any hour, subject to driver availability and app pricing"
+    }
+   ],
+   "sources": [
+    {
+     "label": "flyreagan.com Ground Transportation page",
+     "url": "https://www.flyreagan.com/parking-transportation/ground-transportation"
+    },
+    {
+     "label": "BWI Marshall Airport Transportation page",
+     "url": "https://bwiairport.com/to-from-bwi/transportation/"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  }
+ ],
+ "tips": [
+  "Weekday first trains: toward DCA, Blue Line from Foggy Bottom-GWU 5:24 a.m. and Yellow Line from Gallery Place 5:28 a.m.; toward Dulles, Silver Line from Metro Center 5:30 a.m.; toward BWI, MARC from Union Station 5:40 a.m., arriving BWI Rail Station 6:15 a.m. (WMATA and MTA, December 23, 2026).",
+  "Weekends: first Metro trains toward DCA leave at 6:26 a.m. (Blue, Foggy Bottom-GWU) and 6:29 a.m. (Yellow, Gallery Place), and the first Silver Line train toward Dulles leaves Metro Center at 6:31 a.m. The first Saturday MARC train toward BWI leaves Union Station at 8:55 a.m.",
+  "Holidays: on Christmas Day, Friday, December 25, 2026, Metrorail runs 6 a.m. to midnight with construction changes, and the first trains match the weekend times. The MARC Penn Line timetable for December 25, 2026 says \"No trains were found for the filters applied,\" and the December 24 timetable's first northbound train leaves Union Station at 6:12 a.m.",
+  "Before the first trains: Washington Flyer takes Dulles reservations at 703-572-8294 and prefers 24 hours' notice. DC taxi meter rates start at $4.00 for the first 1/8 mile plus $2.56 for each additional mile and surcharges (as listed on 2026-12-23)."
+ ],
+ "faqs": [
+  {
+   "q": "What time does Metro start to Reagan National Airport?",
+   "a": "On Monday-Thursday, the first Blue Line train toward Franconia-Springfield leaves Foggy Bottom-GWU at 5:24 a.m., and the first Yellow Line train toward Huntington leaves Gallery Place at 5:28 a.m. On Saturday and Sunday the first trains leave at 6:26 a.m. and 6:29 a.m. (WMATA Rider Tools, December 23, 2026)."
+  },
+  {
+   "q": "What time is the first Silver Line train to Dulles from downtown DC?",
+   "a": "On Monday-Thursday, the first Silver Line train toward Ashburn leaves Metro Center at 5:30 a.m. On Saturday, Sunday and Christmas Day 2026, the first train leaves at 6:31 a.m. (WMATA Rider Tools, December 23, 2026)."
+  },
+  {
+   "q": "What is the earliest MARC train from DC to BWI?",
+   "a": "On the weekday timetable, the first northbound MARC Penn Line train leaves Union Station at 5:40 a.m. and reaches BWI Rail Station at 6:15 a.m., where a free BWI shuttle runs to the terminal 24 hours a day. On the Saturday timetable, the first train leaves Union Station at 8:55 a.m. (MTA, December 23, 2026)."
+  },
+  {
+   "q": "How do I get to Dulles before the first Metro train?",
+   "a": "Washington Flyer Taxicabs serve Dulles 24 hours a day; call 703-572-8294 for a reservation to the airport, with reservations 24 hours in advance preferred. DC taxis and app rides are other options."
+  }
+ ]
+}
