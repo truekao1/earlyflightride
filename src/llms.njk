@@ -1,0 +1,29 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+City pages list what runs to the airport before dawn: first train times, overnight buses, 24-hour taxi stands, and shuttles you can book ahead. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/earlyflightride/): overview and the full list of cities covered
+- [Getting to the airport before 5 a.m.: what actually runs](https://truekao1.github.io/earlyflightride/guides/getting-to-the-airport-before-5am/)
+- [About {{site.name | safe}}](https://truekao1.github.io/earlyflightride/about/): how listings are chosen and checked
+
+## Cities
+
+{% for c in cities %}- [{{c.city | safe}}, {{c.state | safe}}](https://truekao1.github.io/earlyflightride/{{ c.state | lower }}/{{ c.citySlug }}/){% if c.lastUpdated %} - updated {{c.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [OverflowParking](https://truekao1.github.io/overflowparking/): airport parking when the official lot is full
+- [RentalCarSoldOut](https://truekao1.github.io/rentalcarsoldout/): airport rental counters, late hours, and backups when cars are gone
+- [LuggageLater](https://truekao1.github.io/luggagelater/): where to leave bags between checkout and a flight or train
+- [BabyGearOnArrival](https://truekao1.github.io/babygearonarrival/): renting cribs, car seats, and strollers at your destination
