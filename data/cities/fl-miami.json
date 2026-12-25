@@ -1,0 +1,419 @@
+{
+ "city": "Miami",
+ "state": "FL",
+ "stateName": "Florida",
+ "citySlug": "miami",
+ "lastUpdated": "2026-12-24",
+ "metaDescription": "Getting to Miami International Airport (MIA) before dawn: first Metrorail Orange Line trains, MIA Mover, early Metrobus routes from Miami Beach, Hialeah and South Miami, Tri-Rail, taxis and ride apps.",
+ "intro": "Miami International Airport (MIA) is linked to the Miami Intermodal Center by the free MIA Mover, where Metrorail's Orange Line, Tri-Rail and Metrobus routes stop. On weekdays the first Orange Line train to the airport leaves Dadeland South at 5:05 a.m. and Government Center at 5:24 a.m., arriving at 5:40 a.m., and early Metrobus trips from Miami Beach, Hialeah and South Miami reach Airport Station between about 4:48 and 5:36 a.m. The first weekday Tri-Rail train from the north arrives at 5:45 a.m. For earlier trips, taxis and ride apps are the options listed here. Times are from Miami-Dade Transit's schedule data and Tri-Rail's schedule tool, checked December 24, 2026.",
+ "listings": [
+  {
+   "name": "Metrorail Orange Line to Miami International Airport Station",
+   "website": "https://www.miami-airport.com/public-transportation.asp",
+   "locationNote": "Miami International Airport Station at the Miami Intermodal Center; from the station, the free MIA Mover links to the airport terminals. Orange Line trains toward the airport run northbound from Dadeland South through Brickell and Government Center",
+   "hours": "Weekdays: first northbound Orange Line train to the airport leaves Dadeland South at 5:05 a.m., Brickell 5:22 a.m. and Government Center 5:24 a.m., arriving Miami International Airport Station at 5:40 a.m.; next trains leave Dadeland South at 5:28 a.m. and 5:43 a.m. Saturday, Sunday and holidays: a first train leaves Earlington Heights at 5:20 a.m. and reaches the airport station at 5:24 a.m., and the first train from Dadeland South leaves at 5:05 a.m. (Brickell 5:22 a.m., Government Center 5:24 a.m., airport station 5:40 a.m.) (Miami-Dade Transit GTFS feed, as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekdays: first northbound train from Dadeland South 5:05 a.m., Brickell 5:22 a.m., Government Center 5:24 a.m., arriving Miami International Airport Station 5:40 a.m. Weekends: same 5:05 a.m. Dadeland South train, plus a 5:20 a.m. train from Earlington Heights that reaches the airport station at 5:24 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "$2.25 each way (miami-airport.com, as listed on 2026-12-24)"
+    },
+    {
+     "label": "Airport connection",
+     "value": "Metrobus, Metrorail and Tri-Rail airport connections are located in the Miami Intermodal Center / Miami International Airport Station; the free MIA Mover links the station to the terminals"
+    },
+    {
+     "label": "Holiday service",
+     "value": "The GTFS feed lists Sunday service on Christmas Day, Friday, December 25, 2026, and on January 1, 2027"
+    },
+    {
+     "label": "Best for",
+     "value": "Riders along the Orange Line from Dadeland, South Miami, Coral Gables, Coconut Grove, Brickell and downtown Miami"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    },
+    {
+     "label": "Miami-Dade Transit GTFS feed (current schedule, feed dated November 24, 2026)",
+     "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "MIA Mover (Miami International Airport Station to the terminals)",
+   "website": "https://www.miami-airport.com/public-transportation.asp",
+   "locationNote": "Access to the MIA Mover is on the 3rd level of the terminal between the Dolphin and Flamingo garages; it links the terminals with the Miami Intermodal Center / Miami International Airport Station and the Rental Car Center",
+   "hours": "Every day: first departure from Airport Station toward the terminals at 5:04 a.m., arriving Miami International Airport ground level at 5:07 a.m.; last departure from Airport Station at 4:45 a.m. (next day). Departures from the airport toward the station start at 5:00 a.m. (Miami-Dade Transit GTFS feed, as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "First MIA Mover departure from Airport Station toward the terminals 5:04 a.m. every day; runs through the night, with the last departure from Airport Station at 4:45 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Free (miami-airport.com)"
+    },
+    {
+     "label": "Best for",
+     "value": "Connecting Metrorail, Tri-Rail and Metrobus riders at the Miami Intermodal Center with the MIA terminals"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    },
+    {
+     "label": "Miami-Dade Transit GTFS feed (current schedule, feed dated November 24, 2026)",
+     "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Metrobus Route 150 Miami Beach Airport Express",
+   "website": "https://www.miami-airport.com/public-transportation.asp",
+   "locationNote": "Miami Beach (South Pointe, Washington Avenue, Lincoln Road, Collins Avenue and 41st Street) to Airport Station at the Miami Intermodal Center, where the MIA Mover connects to the terminals",
+   "hours": "Weekdays, Saturday and Sunday: first trip toward Airport Station leaves Washington Av & South Pointe Dr at 5:00 a.m. (Lincoln Rd @ James Ave 5:10 a.m., 41 St & Alton Rd 5:23 a.m.) and reaches Airport Station at 5:36 a.m.; next trip leaves South Pointe at 5:30 a.m. and reaches Airport Station at 6:06 a.m. (Miami-Dade Transit GTFS feed, as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Every day: first trip from Washington Av & South Pointe Dr 5:00 a.m., arriving Airport Station 5:36 a.m.; next trip 5:30 a.m., arriving 6:06 a.m."
+    },
+    {
+     "label": "Service span",
+     "value": "MIA says the Miami Beach service runs every 30 minutes from 6 a.m. to 11:40 p.m., seven days a week, between the Miami International Airport Metrorail station and Miami Beach, at $2.25 each way (as listed on 2026-12-24)"
+    },
+    {
+     "label": "Fare",
+     "value": "Miami-Dade Transit fare; MIA says an EASY Card pass is needed to ride public transit, and EASY Card vending machines are in the Miami Intermodal Center"
+    },
+    {
+     "label": "Best for",
+     "value": "Miami Beach riders heading to MIA before dawn"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    },
+    {
+     "label": "Miami-Dade Transit GTFS feed (current schedule, feed dated November 24, 2026)",
+     "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Metrobus Route 20 (Airport Station to Lincoln Road via Alton Road)",
+   "website": "https://www.miami-airport.com/public-transportation.asp",
+   "locationNote": "Miami Beach (Washington Avenue and 17th Street, Alton Road, Lincoln Road) to Airport Station at the Miami Intermodal Center",
+   "hours": "Weekdays: first trip toward Airport Station leaves Washington Av & 17 St at 3:54 a.m. and reaches Airport Station at 4:48 a.m.; next trips leave at 4:24 a.m. (arrives 5:18 a.m.) and 4:53 a.m. (arrives 5:47 a.m.). Saturday: first trip leaves Washington Av & 17 St at 5:10 a.m., arriving 6:04 a.m. Sunday and holidays: first trip leaves at 5:00 a.m., arriving 5:54 a.m. (Miami-Dade Transit GTFS feed, as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekdays: first trip from Washington Av & 17 St 3:54 a.m., arriving Airport Station 4:48 a.m. Saturday: 5:10 a.m., arriving 6:04 a.m. Sunday: 5:00 a.m., arriving 5:54 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Miami-Dade Transit fare; MIA says an EASY Card pass is needed to ride public transit, and EASY Card vending machines are in the Miami Intermodal Center"
+    },
+    {
+     "label": "Best for",
+     "value": "Miami Beach riders who need to reach the airport station before the first Route 150 trip arrives"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    },
+    {
+     "label": "Miami-Dade Transit GTFS feed (current schedule, feed dated November 24, 2026)",
+     "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Metrobus Route 36 (36A Airport Station trips from Miami Beach via 36 Street)",
+   "website": "https://www.miami-airport.com/public-transportation.asp",
+   "locationNote": "Miami Beach (Washington Avenue and Lincoln Road) to Airport Station; the route also serves Doral",
+   "hours": "Weekdays: first 36A trip toward Airport Station leaves Washington Av & Lincoln Rd at 4:00 a.m. and reaches Airport Station at 4:55 a.m.; next trip leaves at 5:00 a.m., arriving 5:55 a.m. Saturday: first trip leaves at 5:00 a.m., arriving 5:52 a.m. Sunday and holidays: first trip leaves at 5:00 a.m., arriving 5:53 a.m. (Miami-Dade Transit GTFS feed, as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekdays: first 36A trip from Washington Av & Lincoln Rd 4:00 a.m., arriving Airport Station 4:55 a.m. Saturday and Sunday: 5:00 a.m., arriving about 5:52-5:53 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Miami-Dade Transit fare; MIA says an EASY Card pass is needed to ride public transit, and EASY Card vending machines are in the Miami Intermodal Center"
+    },
+    {
+     "label": "Best for",
+     "value": "Miami Beach riders looking for an early local bus to the airport station"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    },
+    {
+     "label": "Miami-Dade Transit GTFS feed (current schedule, feed dated November 24, 2026)",
+     "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Metrobus Route 37 (Hialeah–South Miami via Palm/37 Ave)",
+   "website": "https://www.miami-airport.com/public-transportation.asp",
+   "locationNote": "Hialeah (NW 176 St) and South Miami Station to Airport Station at the Miami Intermodal Center",
+   "hours": "Weekdays: first southbound trip toward Airport Station leaves NW 176 St @ NW 58 Av at 3:52 a.m. and reaches Airport Station at 4:48 a.m.; first northbound trip leaves South Miami Sta at 4:00 a.m. and reaches Airport Station at 4:48 a.m. Saturday: first southbound trip leaves NW 176 St at 4:15 a.m. (arrives 5:12 a.m.); first northbound trip leaves South Miami Sta at 5:00 a.m. (arrives 5:40 a.m.). Sunday and holidays: first southbound trip leaves NW 176 St at 5:10 a.m. (arrives 6:00 a.m.); first northbound trip leaves South Miami Sta at 5:43 a.m. (arrives 6:22 a.m.) (Miami-Dade Transit GTFS feed, as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekdays: from NW 176 St @ NW 58 Av 3:52 a.m. and from South Miami Sta 4:00 a.m., both arriving Airport Station 4:48 a.m. Saturday: 4:15 a.m. and 5:00 a.m. Sunday: 5:10 a.m. and 5:43 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Miami-Dade Transit fare; MIA says an EASY Card pass is needed to ride public transit, and EASY Card vending machines are in the Miami Intermodal Center"
+    },
+    {
+     "label": "Best for",
+     "value": "Hialeah and South Miami riders heading to MIA early"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    },
+    {
+     "label": "Miami-Dade Transit GTFS feed (current schedule, feed dated November 24, 2026)",
+     "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Metrobus Route 42 (Douglas Road–Opa-locka Tri-Rail)",
+   "website": "https://www.miami-airport.com/public-transportation.asp",
+   "locationNote": "Opa-locka Tri-Rail Station and Douglas Road Station to Airport Station",
+   "hours": "Weekdays: first trip from Opa-locka Tri-Rail Station toward Airport Station leaves at 6:00 a.m. and reaches Airport Station at 6:42 a.m.; first trip from Douglas Rd Station leaves at 6:00 a.m. and reaches Airport Station at 6:24 a.m. The GTFS feed lists Route 42 trips on weekdays only (as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekdays: first trip from Opa-locka Tri-Rail Station 6:00 a.m., arriving Airport Station 6:42 a.m.; first trip from Douglas Rd Station 6:00 a.m., arriving 6:24 a.m. No weekend trips in the feed."
+    },
+    {
+     "label": "Fare",
+     "value": "Miami-Dade Transit fare; MIA says an EASY Card pass is needed to ride public transit, and EASY Card vending machines are in the Miami Intermodal Center"
+    },
+    {
+     "label": "Best for",
+     "value": "Weekday riders from Opa-locka or Douglas Road; not an option before 6 a.m."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    },
+    {
+     "label": "Miami-Dade Transit GTFS feed (current schedule, feed dated November 24, 2026)",
+     "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Metrobus Route 57 (Airport–Gables–University Station)",
+   "website": "https://www.miami-airport.com/public-transportation.asp",
+   "locationNote": "University Metrorail Station and Coral Gables to Airport Station",
+   "hours": "Weekdays: first trip toward Airport Station leaves University Metrorail Station at 6:00 a.m. and reaches Airport Station at 6:57 a.m. Saturday: first trip leaves University Metrorail Station at 8:00 a.m., arriving 9:04 a.m. The GTFS feed lists no Sunday trips for Route 57 (as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekdays: first trip from University Metrorail Station 6:00 a.m., arriving Airport Station 6:57 a.m. Saturday: 8:00 a.m., arriving 9:04 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Miami-Dade Transit fare; MIA says an EASY Card pass is needed to ride public transit, and EASY Card vending machines are in the Miami Intermodal Center"
+    },
+    {
+     "label": "Best for",
+     "value": "Weekday riders from the University Station and Coral Gables area; not an option before 6 a.m."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    },
+    {
+     "label": "Miami-Dade Transit GTFS feed (current schedule, feed dated November 24, 2026)",
+     "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Tri-Rail to Miami Airport Station",
+   "website": "https://www.tri-rail.com/",
+   "locationNote": "Tri-Rail's Miami Airport station is at the Miami Intermodal Center; take the free MIA Mover to the terminals. Southbound trains run from Mangonia Park, West Palm Beach, Fort Lauderdale and points north",
+   "phone": "1-800-TRI-RAIL (1-800-874-7245)",
+   "hours": "Weekdays, southbound to Miami Airport: first train P601 leaves Mangonia Park at 3:50 a.m., West Palm Beach 3:56 a.m. and Fort Lauderdale 4:55 a.m., arriving Miami Airport at 5:45 a.m.; next train P603 arrives Miami Airport at 6:45 a.m. Weekends/holidays: first train P661 leaves Mangonia Park at 5:20 a.m., West Palm Beach 5:26 a.m. and Fort Lauderdale 6:26 a.m., arriving Miami Airport at 7:16 a.m. (Tri-Rail schedule tool, as published December 24, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekdays: first southbound train P601 arrives Miami Airport at 5:45 a.m. (leaves Mangonia Park 3:50 a.m., Fort Lauderdale 4:55 a.m.). Weekends/holidays: first southbound train P661 arrives Miami Airport at 7:16 a.m. (leaves Mangonia Park 5:20 a.m., Fort Lauderdale 6:26 a.m.)"
+    },
+    {
+     "label": "Fare",
+     "value": "Weekday one-way fares $3.00 (1 zone) to $10.00 (6 zones); weekend and holiday daily pass $5.00 (Tri-Rail, as listed on 2026-12-24)"
+    },
+    {
+     "label": "Airport connection",
+     "value": "From Miami Airport station, the free MIA Mover links to the terminals"
+    },
+    {
+     "label": "Best for",
+     "value": "Travelers coming from Palm Beach and Broward County; weekend first arrivals are later than on weekdays"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Tri-Rail home page and schedule tool",
+     "url": "https://www.tri-rail.com/"
+    },
+    {
+     "label": "Tri-Rail fare information",
+     "url": "https://www.tri-rail.com/pages/view/fare-information-calculating-your-fare"
+    },
+    {
+     "label": "Miami International Airport Public Transportation page",
+     "url": "https://www.miami-airport.com/public-transportation.asp"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Miami International Airport taxis",
+   "website": "https://www.miami-airport.com/taxicabs-shuttles.asp",
+   "locationNote": "Taxicabs are located on the arrivals (ground) level of the airport, outside the baggage claim areas; wheelchair accessible taxis are available upon request",
+   "facts": [
+    {
+     "label": "Fare",
+     "value": "Metered: $2.95 for the first 1/6 mile, $0.85 for each additional 1/6 mile up to one mile, $0.55 for each additional 1/6 mile after, and $0.40 per minute ($24.00 per hour) wait charge; $2.00 airport origination fee; minimum fare $15 for trips originating at MIA; 30 percent surcharge for larger vehicles such as SUVs and vans (as listed on 2026-12-24)"
+    },
+    {
+     "label": "Safety tip",
+     "value": "MIA advises passengers to ignore offers of transportation from solicitors inside the terminal and to use the designated taxi stands at the lower-level curb"
+    },
+    {
+     "label": "Best for",
+     "value": "Trips to MIA before the first trains and buses, at any hour"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Taxis & Ride App page",
+     "url": "https://www.miami-airport.com/taxicabs-shuttles.asp"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Ride apps at Miami International Airport",
+   "website": "https://www.miami-airport.com/taxicabs-shuttles.asp",
+   "locationNote": "Ride app pickups are available on the first level (arrivals) and second level (departures); check your preferred ride app for designated locations and door numbers",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "MIA lists ride app pickup zones on the arrival (ground) level and the departures level"
+    },
+    {
+     "label": "Best for",
+     "value": "App-booked rides at any hour, subject to driver availability and app pricing"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Taxis & Ride App page",
+     "url": "https://www.miami-airport.com/taxicabs-shuttles.asp"
+    },
+    {
+     "label": "Miami International Airport Ground Transportation page",
+     "url": "https://www.miami-airport.com/ground-transportation.asp"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Brightline MIA Airport Connector shuttle",
+   "website": "https://www.miami-airport.com/Hotel_Shuttle_Buses.asp",
+   "locationNote": "MIA Airport Connector stops: Concourse D (Door 6, Level 2), Concourse E (Door 11, Level 2) and Concourse H (Door 22, Level 2), Hotel Shuttle Area. Brightline trains run from MiamiCentral Station",
+   "hours": "Monday–Friday 6 a.m.–11 p.m.; Saturday/Sunday 8 a.m.–12 a.m. (MIA hotel shuttle page)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Connector service starts at 6 a.m. Monday–Friday and 8 a.m. Saturday/Sunday, so it does not cover trips before 6 a.m."
+    },
+    {
+     "label": "Service",
+     "value": "MIA says Brightline offers shuttles to pick up and drop off at MIA, connecting with Brightline trains at MiamiCentral Station"
+    },
+    {
+     "label": "Best for",
+     "value": "Brightline riders traveling after 6 a.m. on weekdays"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Miami International Airport Hotels with Shuttle Service page",
+     "url": "https://www.miami-airport.com/Hotel_Shuttle_Buses.asp"
+    },
+    {
+     "label": "Miami International Airport Ground Transportation page",
+     "url": "https://www.miami-airport.com/ground-transportation.asp"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ],
+ "tips": [
+  "Earliest weekday buses to Airport Station: Route 20 from Washington Av & 17 St at 3:54 a.m. (arrives 4:48 a.m.), Route 37 from NW 176 St at 3:52 a.m. and from South Miami Station at 4:00 a.m. (both arrive 4:48 a.m.), and Route 36A from Lincoln Road at 4:00 a.m. (arrives 4:55 a.m.) (Miami-Dade Transit GTFS, December 24, 2026).",
+  "Metrorail: the first weekday northbound Orange Line train to the airport leaves Dadeland South at 5:05 a.m., Brickell at 5:22 a.m. and Government Center at 5:24 a.m., arriving at 5:40 a.m. The fare is $2.25 each way (as listed on 2026-12-24).",
+  "MIA Mover: the first departure from Airport Station toward the terminals is at 5:04 a.m. every day, and the Mover is free.",
+  "Holidays: Miami-Dade Transit's schedule data lists Sunday service on Christmas Day, Friday, December 25, 2026. On Sundays, the first Route 150 trip leaves South Pointe at 5:00 a.m. and the first Route 20 trip leaves Washington Av & 17 St at 5:00 a.m.",
+  "Before transit starts: MIA taxis are metered with a $15 minimum fare for trips originating at MIA plus a $2.00 airport origination fee, and ride app pickups are available on the arrivals and departures levels (as listed on 2026-12-24)."
+ ],
+ "faqs": [
+  {
+   "q": "What time does the first Metrorail train reach Miami International Airport?",
+   "a": "On weekdays, the first northbound Orange Line train leaves Dadeland South at 5:05 a.m. and reaches Miami International Airport Station at 5:40 a.m. On weekends, a train from Earlington Heights reaches the airport station at 5:24 a.m., and the first train from Dadeland South again arrives at 5:40 a.m. (Miami-Dade Transit GTFS, December 24, 2026)."
+  },
+  {
+   "q": "What is the earliest bus from Miami Beach to MIA?",
+   "a": "On weekdays, Route 20 leaves Washington Av & 17 St at 3:54 a.m. and reaches Airport Station at 4:48 a.m., and Route 36A leaves Lincoln Road at 4:00 a.m. and arrives at 4:55 a.m. The first Route 150 Miami Beach Airport Express leaves South Pointe at 5:00 a.m. and arrives at 5:36 a.m. (Miami-Dade Transit GTFS, December 24, 2026)."
+  },
+  {
+   "q": "How do I get from the Miami Intermodal Center to the MIA terminals?",
+   "a": "Take the free MIA Mover, which links the Miami International Airport Station at the Miami Intermodal Center with the terminals. Its first departure from Airport Station toward the terminals is at 5:04 a.m. every day."
+  },
+  {
+   "q": "How do I get to MIA before the first trains and buses?",
+   "a": "Taxis wait on the arrivals (ground) level outside baggage claim, with a $15 minimum fare for trips originating at MIA plus a $2.00 airport origination fee, and ride app pickups are available on the arrivals and departures levels (as listed on 2026-12-24)."
+  }
+ ]
+}
