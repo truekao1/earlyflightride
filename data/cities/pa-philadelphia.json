@@ -1,0 +1,351 @@
+{
+ "city": "Philadelphia",
+ "state": "PA",
+ "stateName": "Pennsylvania",
+ "citySlug": "philadelphia",
+ "lastUpdated": "2026-12-25",
+ "metaDescription": "Getting to Philadelphia International Airport (PHL) before dawn: SEPTA Airport Line trains reaching Terminal A from 4:47 a.m., overnight SEPTA buses 37 and 108, Route 115, taxis, ride apps, SuperShuttle and regional shuttles.",
+ "intro": "SEPTA's Airport Line links Center City Philadelphia with all Philadelphia International Airport (PHL) terminals. On weekdays, Saturdays, Sundays and the special Christmas Day schedule, the first train toward the airport leaves Fern Rock Transit Center at about 4:03 a.m., stops at Jefferson Station at 4:20 a.m. and Suburban Station at 4:25 a.m., and reaches Airport Terminal A at 4:47 a.m. For earlier trips, overnight SEPTA buses 37 and 108 reach the airport terminals between about 2:48 and 3:26 a.m., and taxis, ride apps and pre-booked rides are available.",
+ "listings": [
+  {
+   "name": "SEPTA Airport Line (Center City to PHL terminals)",
+   "website": "https://www.phl.org/getting-around/public-transportation",
+   "locationNote": "Regional Rail line between Center City Philadelphia and the airport; trains toward the airport stop at Temple University, Jefferson Station, Suburban Station, William H. Gray III 30th Street Station and Penn Medicine Station, then Eastwick and Airport Terminal A, Terminal B, Terminals C & D and Terminals E & F",
+   "phone": "215-580-7800 (SEPTA customer service)",
+   "hours": "Toward the airport, weekdays: first train (401) leaves Fern Rock Transit Center at 4:03 a.m. (Temple University 4:13, Jefferson Station 4:20, Suburban Station 4:25, 30th Street Station 4:29, Penn Medicine Station 4:32 a.m.) and reaches Airport Terminal A at 4:47 a.m. (Terminal B 4:48, Terminals C & D 4:50, Terminals E & F 4:52 a.m.); next trains reach Terminal A at 5:17, 5:47 and 6:17 a.m. Saturday, Sunday and major holidays: first train leaves Fern Rock Transit Center at 4:03 a.m. (Jefferson 4:20, Suburban 4:25, 30th Street 4:30 a.m.) and reaches Terminal A at 4:47 a.m.; next arrivals at Terminal A 5:17, 5:47 and 6:17 a.m. (SEPTA Airport Line timetable effective July 5, 2026, as published December 25, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "First arrival at Airport Terminal A 4:47 a.m. on weekdays, Saturdays, Sundays and major holidays (first train leaves Fern Rock Transit Center 4:03 a.m. and Jefferson Station 4:20 a.m.); then about every 30 minutes"
+    },
+    {
+     "label": "Fare",
+     "value": "Airport Line trips to or from Center City stations: $8.75 with SEPTA Key, contactless or Quick Trip, $11.00 bought on board; these rates apply at all times (SEPTA fare information, as listed on 2026-12-25)"
+    },
+    {
+     "label": "Christmas Day",
+     "value": "On the special Christmas Day schedule (December 25, 2026), the first train toward the airport leaves Fern Rock Transit Center at 4:04 a.m. (Jefferson 4:20, Suburban 4:25, 30th Street 4:30 a.m.) and reaches Terminal A at 4:47 a.m.; the next trains reach Terminal A at 5:17 and 6:17 a.m., and the Airport Line runs every 60 minutes"
+    },
+    {
+     "label": "Best for",
+     "value": "Center City, University City, Temple University and Fern Rock riders heading to any PHL terminal"
+    }
+   ],
+   "notes": "PHL says Airport Line trains run every 30 minutes. SEPTA says Regional Rail operates on Sunday schedules on major holidays, except Christmas Day, when trains run on a special schedule.",
+   "sources": [
+    {
+     "label": "SEPTA Airport Line timetable (PDF, effective July 5, 2026)",
+     "url": "https://s3.amazonaws.com/schedules.septa.org/current/AIR.pdf"
+    },
+    {
+     "label": "SEPTA Airport Line Christmas Day schedule (PDF, December 25, 2026)",
+     "url": "https://wwww.septa.org/wp-content/uploads/2026/12/2026_1225_AIR_Web.pdf"
+    },
+    {
+     "label": "PHL public transportation page",
+     "url": "https://www.phl.org/getting-around/public-transportation"
+    },
+    {
+     "label": "SEPTA fare information",
+     "url": "https://www.septa.org/fares/"
+    },
+    {
+     "label": "SEPTA holiday service schedules",
+     "url": "https://www.septa.org/holidays/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "SEPTA Bus Route 37 (Broad-Snyder to Chester Transit Center via the airport)",
+   "website": "https://www.phl.org/getting-around/public-transportation",
+   "locationNote": "SEPTA bus route from South Philadelphia (Broad Street and Snyder Avenue) to Chester Transit Center that serves the airport; PHL says Route 37 stops at Zone 1 of the Arrivals Road outside baggage claim",
+   "phone": "215-580-7800 (SEPTA customer service)",
+   "hours": "Toward Chester Transit Center, weekdays: first trip serving the airport leaves Broad Street and Snyder Avenue at 2:21 a.m. (20th Street and Passyunk 2:23, 61st Street and Passyunk 2:28, Island Avenue and Lindbergh Boulevard 2:36 a.m.) and arrives at International Terminal A at 2:48 a.m.; next trips arrive at Terminal A at 3:50 and 5:13 a.m. Saturday: leaves Broad and Snyder at 2:21 a.m. and arrives at Terminal A at 2:49 a.m. Sunday: leaves Broad and Snyder at 2:21 a.m. and arrives at Terminal A at 2:50 a.m. (SEPTA Route 37 timetable dated August 23, 2026, as published December 25, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "First trip serving the airport leaves Broad Street and Snyder Avenue at 2:21 a.m. every day; arrives at International Terminal A at 2:48 a.m. on weekdays, 2:49 a.m. on Saturday and 2:50 a.m. on Sunday"
+    },
+    {
+     "label": "Fare",
+     "value": "$2.90 per trip with contactless payment, SEPTA Key, Key Tix or cash (SEPTA fare information, as listed on 2026-12-25)"
+    },
+    {
+     "label": "Holiday service",
+     "value": "The Route 37 timetable says a Sunday schedule is operated on New Year's, Memorial, Independence, Labor, Thanksgiving and Christmas days"
+    },
+    {
+     "label": "Best for",
+     "value": "South Philadelphia riders and overnight trips before the first Airport Line train"
+    }
+   ],
+   "notes": "An earlier weekday trip leaves Broad Street and Snyder Avenue at 12:56 a.m., but the timetable shows no airport stops for it.",
+   "sources": [
+    {
+     "label": "SEPTA Route 37 timetable (PDF, August 23, 2026)",
+     "url": "https://s3.amazonaws.com/schedules.septa.org/current/37.pdf"
+    },
+    {
+     "label": "PHL public transportation page",
+     "url": "https://www.phl.org/getting-around/public-transportation"
+    },
+    {
+     "label": "SEPTA fare information",
+     "url": "https://www.septa.org/fares/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "SEPTA Bus Route 108 (69th Street Transit Center to the airport)",
+   "website": "https://www.phl.org/getting-around/public-transportation",
+   "locationNote": "SEPTA bus route from 69th Street Transit Center in Upper Darby to the airport; PHL says Route 108 runs from the airport to 69th Street Transportation Center and stops at Zone 1 of the Arrivals Road outside baggage claim",
+   "phone": "215-580-7800 (SEPTA customer service)",
+   "hours": "Toward the airport, weekdays: first trip leaves 69th Street Transit Center at 2:40 a.m. (Church Lane and Baltimore Avenue 2:48, 65th Street and Woodland Avenue 2:58, Passyunk and Island avenues 3:05 a.m.) and arrives at International Terminal B at 3:25 a.m.; next trips arrive at Terminal B at 4:20 and 5:04 a.m. Saturday and Sunday: first trip leaves 69th Street Transit Center at 2:40 a.m. and arrives at Terminal B at 3:26 a.m.; next arrival at Terminal B 4:16 a.m. (SEPTA Route 108 timetable dated August 24, 2026, as published December 25, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "First trip leaves 69th Street Transit Center at 2:40 a.m. every day; arrives at International Terminal B at 3:25 a.m. on weekdays and 3:26 a.m. on Saturday and Sunday"
+    },
+    {
+     "label": "Fare",
+     "value": "$2.90 per trip with contactless payment, SEPTA Key, Key Tix or cash (SEPTA fare information, as listed on 2026-12-25)"
+    },
+    {
+     "label": "Holiday service",
+     "value": "The Route 108 timetable says a Sunday schedule is operated on New Year's, Memorial, Independence, Labor, Thanksgiving and Christmas days"
+    },
+    {
+     "label": "Best for",
+     "value": "Upper Darby, Yeadon and Southwest Philadelphia riders, and overnight trips before the first Airport Line train"
+    }
+   ],
+   "sources": [
+    {
+     "label": "SEPTA Route 108 timetable (PDF, August 24, 2026)",
+     "url": "https://s3.amazonaws.com/schedules.septa.org/current/108.pdf"
+    },
+    {
+     "label": "PHL public transportation page",
+     "url": "https://www.phl.org/getting-around/public-transportation"
+    },
+    {
+     "label": "SEPTA fare information",
+     "url": "https://www.septa.org/fares/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "SEPTA Bus Route 115 (Darby Transit Center to Philadelphia International Airport)",
+   "website": "https://www.phl.org/getting-around/public-transportation",
+   "locationNote": "SEPTA bus route serving Delaware County and the airport; PHL says Route 115 runs from the airport to Darby Transit Center and Delaware and stops at Zone 1 of the Arrivals Road outside baggage claim",
+   "phone": "215-580-7800 (SEPTA customer service)",
+   "hours": "Toward Philadelphia International Airport, weekdays: first trip leaves Darby Transit Center at 3:43 a.m. (Sharon Hill Trolley Station 3:47 a.m.) and arrives at International Terminal B at 4:07 a.m.; next trips leave Darby at 4:47 and 5:15 a.m. and arrive at Terminal B at 5:20 and 5:49 a.m. Saturday: first trip leaves Darby Transit Center at 5:34 a.m. and arrives at Terminal B at 6:04 a.m. Sunday: first trip leaves Darby Transit Center at 5:35 a.m. and arrives at Terminal B at 6:02 a.m. (SEPTA Route 115 timetable dated August 24, 2026, as published December 25, 2026)",
+   "facts": [
+    {
+     "label": "First trip",
+     "value": "Weekday first trip leaves Darby Transit Center 3:43 a.m., arriving International Terminal B 4:07 a.m.; Saturday first arrival at Terminal B 6:04 a.m. and Sunday 6:02 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "$2.90 per trip with contactless payment, SEPTA Key, Key Tix or cash (SEPTA fare information, as listed on 2026-12-25)"
+    },
+    {
+     "label": "Holiday service",
+     "value": "The Route 115 timetable says a Sunday schedule is operated on New Year's, Memorial, Independence, Labor, Thanksgiving and Christmas days"
+    },
+    {
+     "label": "Best for",
+     "value": "Darby, Sharon Hill and Delaware County riders on weekday mornings"
+    }
+   ],
+   "notes": "The timetable marks the first weekday trip toward the airport with B: this trip bypasses Delmar Village, Folcroft Industrial Park, PNC and International Plaza.",
+   "sources": [
+    {
+     "label": "SEPTA Route 115 timetable (PDF, August 24, 2026)",
+     "url": "https://s3.amazonaws.com/schedules.septa.org/current/115.pdf"
+    },
+    {
+     "label": "PHL public transportation page",
+     "url": "https://www.phl.org/getting-around/public-transportation"
+    },
+    {
+     "label": "SEPTA fare information",
+     "url": "https://www.septa.org/fares/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Philadelphia taxis to PHL",
+   "website": "https://www.phl.org/getting-around/taxis-and-limousines",
+   "locationNote": "Medallion taxicabs serving the Philadelphia metro area; at PHL, taxicabs are accessed at Zone 5 on the S. Commercial Roadway. For a pre-dawn ride to the airport, book a taxi ahead",
+   "facts": [
+    {
+     "label": "Fare",
+     "value": "Flat rate from the Center City Zone to the airport: $32 per one-way trip regardless of the number of passengers (as listed on 2026-12-25)"
+    },
+    {
+     "label": "Metered rates",
+     "value": "PHL lists $2.70 for the first 1/10 mile, $0.25 each additional 1/10 mile and $0.25 for each 37.6 seconds of wait time; the Philadelphia Parking Authority's tariff page lists $0.30 for each additional 1/10 mile and for wait time (as listed on 2026-12-25)"
+    },
+    {
+     "label": "Dispatch",
+     "value": "PPA certified medallion taxicab dispatch companies listed by PHL: 215 Get-A-Cab 215-467-6666, Germantown Cab Co. 215-438-8888, Phila. Taxicab Service Inc. 215-666-6666 and Yellow Cab 215-333-3333"
+    },
+    {
+     "label": "Best for",
+     "value": "Door-to-door trips before the first Airport Line train, including from Center City at the flat rate"
+    }
+   ],
+   "sources": [
+    {
+     "label": "PHL taxis, limousines and shuttle services page",
+     "url": "https://www.phl.org/getting-around/taxis-and-limousines"
+    },
+    {
+     "label": "Philadelphia Parking Authority taxicab tariffs",
+     "url": "https://philapark.org/taxicab-tariffs/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Ride apps at PHL (Uber, Lyft and others)",
+   "website": "https://www.phl.org/getting-around/ride-app-services",
+   "locationNote": "App-based ride services at PHL use Ride App/Zone 7 on the S. Commercial Road outside each baggage claim; rides to the airport can be requested in the app from your pickup address",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Uber, Lyft or another app-based ride service"
+    },
+    {
+     "label": "Best for",
+     "value": "Door-to-door pre-dawn trips when booked in the app"
+    }
+   ],
+   "sources": [
+    {
+     "label": "PHL rideshare services page",
+     "url": "https://www.phl.org/getting-around/ride-app-services"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "SuperShuttle Philadelphia (pre-booked airport rides)",
+   "website": "https://www.supershuttle.com/locations/philadelphia-phl/",
+   "locationNote": "Advance-reservation airport rides serving Philadelphia International Airport (PHL), operated by Delaware Limo and Rosedale Livery",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Express direct service, ExecuCar black car, shared rides for large pre-booked groups, and high-occupancy vehicles"
+    },
+    {
+     "label": "Booking",
+     "value": "Advance reservations; the page recommends booking at least 24 hours prior to pickup to ensure availability"
+    },
+    {
+     "label": "Fare",
+     "value": "Upfront pricing; fare estimates on the page are general averages, and an exact quote needs your pickup and dropoff address"
+    },
+    {
+     "label": "Best for",
+     "value": "Pre-booked early-morning hotel or home pickups and groups with luggage"
+    }
+   ],
+   "sources": [
+    {
+     "label": "SuperShuttle Philadelphia location page",
+     "url": "https://www.supershuttle.com/locations/philadelphia-phl/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Delaware Express (airport shuttle)",
+   "website": "https://www.delexpress.com/airport-shuttle-service",
+   "locationNote": "Airport shuttle operator listed by PHL among sedan, limousine and van services; its airport shuttle page lists areas serviced including Delaware, Maryland, Center City, Philadelphia/Eastern PA, and Philadelphia, PA (PHL)",
+   "phone": "302-454-7800 or 800-648-5466 (as listed by PHL)",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Door-to-door airport shuttle service 24/7 by van, sedan, limo or bus; online booking available 24 hours a day"
+    },
+    {
+     "label": "Best for",
+     "value": "Pre-booked rides to PHL from Delaware, Center City and eastern Pennsylvania"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Delaware Express airport shuttle service page",
+     "url": "https://www.delexpress.com/airport-shuttle-service"
+    },
+    {
+     "label": "PHL taxis, limousines and shuttle services page",
+     "url": "https://www.phl.org/getting-around/taxis-and-limousines"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Lewes Bus (Lewes, DE to PHL)",
+   "website": "https://www.lewesbus.com/schedule",
+   "locationNote": "Scheduled shuttle between Lewes, Delaware and Philadelphia International Airport (PHL); listed by PHL among sedan, limousine and van services",
+   "phone": "(302) 470-6784",
+   "facts": [
+    {
+     "label": "Schedule",
+     "value": "Departs Lewes Transit Center at 6 AM and 2 PM; departs PHL at 9 AM and 5 PM (prices and schedules effective June 2025, as published on the schedule page)"
+    },
+    {
+     "label": "Fare",
+     "value": "$70 flat fare one-way, or $60 each for groups of 3+; veterans receive 10% off (as listed on 2026-12-25)"
+    },
+    {
+     "label": "Booking",
+     "value": "Reservations recommended at least 24 hours in advance; full payment required at time of booking"
+    },
+    {
+     "label": "Best for",
+     "value": "Travelers coming to PHL from Lewes and coastal Delaware"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Lewes Bus schedule and rates",
+     "url": "https://www.lewesbus.com/schedule"
+    },
+    {
+     "label": "PHL taxis, limousines and shuttle services page",
+     "url": "https://www.phl.org/getting-around/taxis-and-limousines"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  }
+ ],
+ "tips": [
+  "Before dawn: the first Airport Line train toward the airport leaves Fern Rock Transit Center at 4:03 a.m. and reaches Airport Terminal A at 4:47 a.m. on weekdays and weekends. Overnight, SEPTA Route 37 reaches International Terminal A at about 2:48 a.m. and Route 108 reaches International Terminal B at about 3:25 a.m.",
+  "Center City taxis: the flat rate from the Center City Zone to the airport is $32 per one-way trip regardless of the number of passengers (as listed on 2026-12-25).",
+  "Fares: the Airport Line is $8.75 between the airport and Center City stations with SEPTA Key or contactless payment, and SEPTA buses are $2.90 per trip (as listed on 2026-12-25).",
+  "Holidays: SEPTA Regional Rail runs on a special schedule on Christmas Day, when the Airport Line runs every 60 minutes; the first train toward the airport still reaches Terminal A at 4:47 a.m. on December 25, 2026. Bus routes 37, 108 and 115 run Sunday schedules on Christmas Day.",
+  "Airport stops: Route 37 arrives at International Terminal A, while Routes 108 and 115 arrive at International Terminal B; PHL says all three stop at Zone 1 of the Arrivals Road outside baggage claim."
+ ],
+ "faqs": [
+  {
+   "q": "What time is the first SEPTA Airport Line train to Philadelphia International Airport?",
+   "a": "The first train toward the airport leaves Fern Rock Transit Center at 4:03 a.m., Jefferson Station at 4:20 a.m. and Suburban Station at 4:25 a.m., and reaches Airport Terminal A at 4:47 a.m. on weekdays, Saturdays and Sundays (SEPTA Airport Line timetable, December 25, 2026)."
+  },
+  {
+   "q": "Is there a bus to PHL before the first Airport Line train?",
+   "a": "Yes. On weekdays, SEPTA Route 37 toward Chester Transit Center leaves Broad Street and Snyder Avenue at 2:21 a.m. and arrives at International Terminal A at 2:48 a.m., and Route 108 leaves 69th Street Transit Center at 2:40 a.m. and arrives at International Terminal B at 3:25 a.m. (SEPTA timetables, December 25, 2026)."
+  },
+  {
+   "q": "How much is a taxi from Center City Philadelphia to the airport?",
+   "a": "The flat rate from the Center City Zone to the airport is $32 per one-way trip regardless of the number of passengers (PHL, as listed on 2026-12-25)."
+  }
+ ]
+}
