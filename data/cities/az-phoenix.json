@@ -1,0 +1,440 @@
+{
+ "city": "Phoenix",
+ "state": "AZ",
+ "stateName": "Arizona",
+ "citySlug": "phoenix",
+ "lastUpdated": "2026-12-26",
+ "metaDescription": "Getting to Phoenix Sky Harbor International Airport (PHX) before dawn: first Valley Metro Rail A Line trains, early Route 13 and Route 44 buses, the 24-hour PHX Sky Train, taxis, rideshare and pre-booked shuttles.",
+ "intro": "Phoenix Sky Harbor International Airport (PHX) connects to Valley Metro Rail and buses through the free PHX Sky Train, which runs 24 hours a day. On Monday, December 28, 2026, the first Route 44 bus reaches the 44th Street Sky Train station at 4:23 a.m., the first Route 13 bus reaches the 24th Street station at 4:34 a.m., and the first light rail train from downtown Phoenix reaches 44th St/Washington at 5:43 a.m. For trips before transit starts, taxis, rideshare and pre-booked shuttles are listed below. Transit times are from the official schedule data checked December 26, 2026.",
+ "listings": [
+  {
+   "name": "Valley Metro Rail A Line — eastbound from downtown Phoenix",
+   "website": "https://www.valleymetro.org/maps-schedules/a",
+   "locationNote": "Downtown Phoenix to the 44th St/Washington station, then the free PHX Sky Train to the airport terminals",
+   "phone": "602-253-5000 (Valley Metro Customer Service)",
+   "facts": [
+    {
+     "label": "Weekday first trip",
+     "value": "Monday, December 28, 2026: leaves Downtown Phx Hub/Jefferson St at 5:26 a.m. and 3rd St/Jefferson at 5:28 a.m.; arrives at 44th St/Washington at 5:43 a.m."
+    },
+    {
+     "label": "Saturday first trip",
+     "value": "December 26, 2026: leaves Downtown Phx Hub/Jefferson St at 5:22 a.m.; arrives at 44th St/Washington at 5:39 a.m."
+    },
+    {
+     "label": "Sunday first trip",
+     "value": "December 27, 2026: leaves Downtown Phx Hub/Jefferson St at 5:41 a.m.; arrives at 44th St/Washington at 5:58 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Local 1-Ride $2; reduced fare $1; local daily maximum $4 (3 a.m.–2:59 a.m. the next day) (as listed on 2026-12-26)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Valley Metro route schedule",
+     "url": "https://www.valleymetro.org/maps-schedules/a"
+    },
+    {
+     "label": "Official Valley Metro GTFS schedule data (Phoenix Open Data)",
+     "url": "https://www.phoenixopendata.com/dataset/3eae9a4a-98b9-40c8-8df7-8c00c1756235/resource/28ccc0a5-49c8-495c-b91f-193de5ce2cb7/download/googletransit.zip"
+    },
+    {
+     "label": "PHX public transportation",
+     "url": "https://www.skyharbor.com/ground-transportation/public-transportation/"
+    },
+    {
+     "label": "Valley Metro fares",
+     "url": "https://www.valleymetro.org/fares"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "Valley Metro Rail A Line — westbound from Gilbert, Mesa and Tempe",
+   "website": "https://www.valleymetro.org/maps-schedules/a",
+   "locationNote": "East Valley stations to the 44th St/Washington station, then the free PHX Sky Train to the airport terminals",
+   "phone": "602-253-5000 (Valley Metro Customer Service)",
+   "facts": [
+    {
+     "label": "Weekday first trips",
+     "value": "Monday, December 28, 2026: first train from Gilbert Rd/Main St leaves at 4:32 a.m. (Mesa Dr/Main St 4:37 a.m.) and arrives at 44th St/Washington at 5:21 a.m. First from Priest Dr/Washington St leaves at 4:44 a.m. and arrives at 4:51 a.m. First from 50th St/Washington St leaves at 3:36 a.m. and arrives at 3:38 a.m."
+    },
+    {
+     "label": "Saturday first trips",
+     "value": "December 26, 2026: first train from Gilbert Rd/Main St leaves at 4:30 a.m. and arrives at 44th St/Washington at 5:19 a.m. First from Priest Dr/Washington St leaves at 4:44 a.m. and arrives at 4:50 a.m."
+    },
+    {
+     "label": "Sunday first trips",
+     "value": "December 27, 2026: first train from Gilbert Rd/Main St leaves at 4:37 a.m. and arrives at 44th St/Washington at 5:26 a.m. First from Priest Dr/Washington St leaves at 4:59 a.m. and arrives at 5:06 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Local 1-Ride $2; reduced fare $1; local daily maximum $4 (3 a.m.–2:59 a.m. the next day) (as listed on 2026-12-26)"
+    }
+   ],
+   "notes": "Some early trains start partway along the line, so the first train at each stop is not always the same trip.",
+   "sources": [
+    {
+     "label": "Valley Metro route schedule",
+     "url": "https://www.valleymetro.org/maps-schedules/a"
+    },
+    {
+     "label": "Official Valley Metro GTFS schedule data (Phoenix Open Data)",
+     "url": "https://www.phoenixopendata.com/dataset/3eae9a4a-98b9-40c8-8df7-8c00c1756235/resource/28ccc0a5-49c8-495c-b91f-193de5ce2cb7/download/googletransit.zip"
+    },
+    {
+     "label": "PHX public transportation",
+     "url": "https://www.skyharbor.com/ground-transportation/public-transportation/"
+    },
+    {
+     "label": "Valley Metro fares",
+     "url": "https://www.valleymetro.org/fares"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "Valley Metro Route 13 — Buckeye Rd",
+   "website": "https://valleymetro.org/maps-schedules/13",
+   "locationNote": "Eastbound along Buckeye Road to the 24th St PHX Sky Train Station; PHX places this stop on the northwest curb near Passenger Pick-Up #9",
+   "phone": "602-253-5000 (Valley Metro Customer Service)",
+   "facts": [
+    {
+     "label": "Weekday first trip",
+     "value": "Monday, December 28, 2026: leaves Buckeye Rd & 75th Av at 3:55 a.m. and Buckeye Rd & Central Av at 4:23 a.m.; arrives at 24th St PHX Sky Train Station at 4:34 a.m."
+    },
+    {
+     "label": "Saturday first trip",
+     "value": "December 26, 2026: leaves Buckeye Rd & 75th Av at 4:57 a.m. and Buckeye Rd & Central Av at 5:21 a.m.; arrives at 24th St PHX Sky Train Station at 5:33 a.m."
+    },
+    {
+     "label": "Sunday first trip",
+     "value": "December 27, 2026: leaves Buckeye Rd & 75th Av at 4:57 a.m. and Buckeye Rd & Central Av at 5:22 a.m.; arrives at 24th St PHX Sky Train Station at 5:33 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Local 1-Ride $2; reduced fare $1; local daily maximum $4 (3 a.m.–2:59 a.m. the next day) (as listed on 2026-12-26)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Valley Metro route schedule",
+     "url": "https://valleymetro.org/maps-schedules/13"
+    },
+    {
+     "label": "Official Valley Metro GTFS schedule data (Phoenix Open Data)",
+     "url": "https://www.phoenixopendata.com/dataset/3eae9a4a-98b9-40c8-8df7-8c00c1756235/resource/28ccc0a5-49c8-495c-b91f-193de5ce2cb7/download/googletransit.zip"
+    },
+    {
+     "label": "PHX public transportation",
+     "url": "https://www.skyharbor.com/ground-transportation/public-transportation/"
+    },
+    {
+     "label": "Valley Metro fares",
+     "url": "https://www.valleymetro.org/fares"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "Valley Metro Route 44 — 44th St/Tatum Blvd",
+   "website": "https://valleymetro.org/maps-schedules/44",
+   "locationNote": "Southbound toward Sky Train 44th St, connecting with the airport at the 44th Street PHX Sky Train Station",
+   "phone": "602-253-5000 (Valley Metro Customer Service)",
+   "facts": [
+    {
+     "label": "Weekday first trips",
+     "value": "Monday, December 28, 2026: first bus arrives at 44th St PHX Sky Train Station at 4:23 a.m.; it leaves 44th St & Camelback Rd at 4:04 a.m. First bus from Marriott Dr & Desert Ridge Marriott leaves at 3:53 a.m. (Paradise Valley TC 4:14 a.m.) and arrives at 4:53 a.m."
+    },
+    {
+     "label": "Saturday first trips",
+     "value": "December 26, 2026: first bus leaves Paradise Valley TC at 5:08 a.m. and arrives at 44th St PHX Sky Train Station at 5:42 a.m. First bus from Marriott Dr & Desert Ridge Marriott leaves at 5:17 a.m. and arrives at 6:12 a.m."
+    },
+    {
+     "label": "Sunday first trips",
+     "value": "December 27, 2026: first bus leaves Paradise Valley TC at 5:09 a.m. and arrives at 44th St PHX Sky Train Station at 5:43 a.m. First bus from Marriott Dr & Desert Ridge Marriott leaves at 5:18 a.m. and arrives at 6:13 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Local 1-Ride $2; reduced fare $1; local daily maximum $4 (3 a.m.–2:59 a.m. the next day) (as listed on 2026-12-26)"
+    }
+   ],
+   "notes": "Some early trips start partway along the route, so the first bus at each stop is not always the same trip.",
+   "sources": [
+    {
+     "label": "Valley Metro route schedule",
+     "url": "https://valleymetro.org/maps-schedules/44"
+    },
+    {
+     "label": "Official Valley Metro GTFS schedule data (Phoenix Open Data)",
+     "url": "https://www.phoenixopendata.com/dataset/3eae9a4a-98b9-40c8-8df7-8c00c1756235/resource/28ccc0a5-49c8-495c-b91f-193de5ce2cb7/download/googletransit.zip"
+    },
+    {
+     "label": "PHX public transportation",
+     "url": "https://www.skyharbor.com/ground-transportation/public-transportation/"
+    },
+    {
+     "label": "Valley Metro fares",
+     "url": "https://www.valleymetro.org/fares"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "PHX Sky Train",
+   "website": "https://www.skyharbor.com/ground-transportation/phx-sky-train/",
+   "locationNote": "Connects Valley Metro Rail at 44th and Washington streets, East Economy Parking, the airport terminals, 24th Street Economy Parking and the Rental Car Center",
+   "hours": "24 hours a day, seven days a week",
+   "facts": [
+    {
+     "label": "Fare",
+     "value": "Free to the public (as listed on 2026-12-26)"
+    },
+    {
+     "label": "Overnight service",
+     "value": "Between 10 p.m. and 5 a.m., service frequency may be reduced for nightly maintenance; wait times could be 15 minutes or more. From 5 a.m. to 10 p.m., average waits are approximately 3 1/2 to 7 minutes."
+    },
+    {
+     "label": "Overnight buses",
+     "value": "Every night from 10 p.m. to 5 a.m., additional buses leave the south side of the 44th Street PHX Sky Train Station for Terminal 3 outer curb by door 8 and Terminal 4 Level 2 outside door 22."
+    },
+    {
+     "label": "Terminals",
+     "value": "Terminal 3 station is on Level 5. At Terminal 4, the Sky Train is on Level 3, with a direct walk to the security checkpoint."
+    }
+   ],
+   "sources": [
+    {
+     "label": "PHX Sky Train page",
+     "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "PHX airport taxis",
+   "website": "https://www.skyharbor.com/ground-transportation/taxis-shuttles/",
+   "locationNote": "Airport taxi pickup: Terminal 3, north curb outside door #7; Terminal 4, Level 1, north curb outside door #7 or south curb outside door #4",
+   "phone": "Apache Taxi 480-804-1000; Mayflower Cab 602-955-1355; VIP Taxi 602-300-3000",
+   "facts": [
+    {
+     "label": "Fare",
+     "value": "First mile $7; each additional mile $2.60; each hour of traffic delay $36; minimum fare $18. Rates are the same regardless of company, number of passengers and number of bags (as listed on 2026-12-26)"
+    },
+    {
+     "label": "Downtown flat rate",
+     "value": "$20 from the airport to downtown Phoenix, bounded by Roosevelt Street (north), Lincoln Street (south), Seventh Avenue (west) and Seventh Street (east) (as listed on 2026-12-26)"
+    },
+    {
+     "label": "Accessibility and payment",
+     "value": "Wheelchair-accessible taxis available upon request; all major credit cards accepted"
+    }
+   ],
+   "sources": [
+    {
+     "label": "PHX taxis and shuttles",
+     "url": "https://www.skyharbor.com/ground-transportation/taxis-shuttles/"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "Apache Taxi",
+   "website": "https://apachetaxi.com/",
+   "address": {
+    "street": "820 N McClintock Dr #202",
+    "locality": "Tempe",
+    "region": "AZ",
+    "postalCode": "85288"
+   },
+   "phone": "480-804-1000",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Transportation to and from Phoenix Sky Harbor International Airport with scheduled pickups; book by phone or online"
+    },
+    {
+     "label": "Fare",
+     "value": "First mile $7.00; each additional mile $2.60; traffic delay $36.00 per hour; $18.00 minimum fare from airport only. Apache says pricing depends on distance, pickup location, destination, time and trip type (as listed on 2026-12-26)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Apache Taxi home page",
+     "url": "https://apachetaxi.com/"
+    },
+    {
+     "label": "Apache Taxi rates",
+     "url": "https://apachetaxi.com/rates"
+    },
+    {
+     "label": "PHX taxis and shuttles",
+     "url": "https://www.skyharbor.com/ground-transportation/taxis-shuttles/"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "VIP Taxi",
+   "website": "https://viptaxi.com/",
+   "address": {
+    "street": "2710 E. Washington Street",
+    "locality": "Phoenix",
+    "region": "AZ",
+    "postalCode": "85034"
+   },
+   "phone": "(602) 300-3000",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Airport rides and hotel transfers in Phoenix; listed by PHX as an airport taxi company"
+    },
+    {
+     "label": "Booking",
+     "value": "Call or text (602) 300-3000, book online, use the VIP Taxi app, or book through WhatsApp"
+    },
+    {
+     "label": "Fare",
+     "value": "Advertises no surge pricing"
+    }
+   ],
+   "sources": [
+    {
+     "label": "VIP Taxi home page",
+     "url": "https://viptaxi.com/"
+    },
+    {
+     "label": "PHX taxis and shuttles",
+     "url": "https://www.skyharbor.com/ground-transportation/taxis-shuttles/"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "Rideshare at PHX",
+   "website": "https://www.skyharbor.com/ground-transportation/ride-share/",
+   "locationNote": "Phoenix Sky Harbor International Airport; PHX lists Uber, Lyft, Wridz, Waymo and HUM",
+   "hours": "24 hours a day, seven days a week for most providers",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Request a ride through the provider's mobile app"
+    },
+    {
+     "label": "Waymo",
+     "value": "Waymo curbside pickup and drop-off at Terminal 3 and Terminal 4 rideshare locations, 24 hours a day, seven days a week"
+    }
+   ],
+   "sources": [
+    {
+     "label": "PHX ride share page",
+     "url": "https://www.skyharbor.com/ground-transportation/ride-share/"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "Onyx Express",
+   "website": "https://www.skyharbor.com/ground-transportation/taxis-shuttles/",
+   "locationNote": "Pre-arranged pickup provider listed by Phoenix Sky Harbor International Airport",
+   "phone": "(480) 837-8577 (as listed by PHX)",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Pre-arranged pickups; wheelchair-accessible vehicles available upon request"
+    }
+   ],
+   "sources": [
+    {
+     "label": "PHX taxis and shuttles",
+     "url": "https://www.skyharbor.com/ground-transportation/taxis-shuttles/"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "Airport Shuttle of Phoenix",
+   "website": "https://airportshuttleofphoenix.com/early-morning-phoenix-airport-shuttle",
+   "address": {
+    "street": "4600 E Washington St Ste 300",
+    "locality": "Phoenix",
+    "region": "AZ",
+    "postalCode": "85034"
+   },
+   "phone": "(480) 710-3441",
+   "hours": "24/7 door-to-door shuttle, SUV and car service; phone line for questions 7–5 pm MST",
+   "facts": [
+    {
+     "label": "Service",
+     "value": "Private, prearranged door-to-door rides to PHX departure curbs, including for Sky Harbor departures between 3 a.m. and 6 a.m."
+    },
+    {
+     "label": "Fare",
+     "value": "Flat quote based on pickup address, vehicle and party size. Operator reports typical early-morning private sedan and SUV fares of $69–$144 door-to-door; round trips save 10% off each way (as listed on 2026-12-26)"
+    },
+    {
+     "label": "Booking",
+     "value": "Book online; operator advises booking at least the evening before and providing a flight number"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Airport Shuttle of Phoenix early morning page",
+     "url": "https://airportshuttleofphoenix.com/early-morning-phoenix-airport-shuttle"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "name": "Groome Transportation — Phoenix Airport",
+   "website": "https://groometransportation.com/phoenix-airport/",
+   "locationNote": "Daily shuttle routes to and from Phoenix Sky Harbor (PHX) from Flagstaff, Prescott, Sedona, Tucson and surrounding areas",
+   "facts": [
+    {
+     "label": "Fare",
+     "value": "One-way base fares from $65 (Flagstaff), $55 (Prescott), $69 (Sedona) and $45 (Tucson); final price may vary by travel date and additional fees (as listed on 2026-12-26)"
+    },
+    {
+     "label": "Service",
+     "value": "Scheduled service with online booking; door-to-door home or hotel pickup on select routes"
+    },
+    {
+     "label": "Best for",
+     "value": "Travelers coming to PHX from other Arizona cities"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Groome Transportation Phoenix Airport page",
+     "url": "https://groometransportation.com/phoenix-airport/"
+    },
+    {
+     "label": "PHX intercity shuttles",
+     "url": "https://www.skyharbor.com/ground-transportation/taxis-shuttles/intercity-shuttles/"
+    }
+   ],
+   "lastChecked": "2026-12-26"
+  }
+ ],
+ "tips": [
+  "Valley Metro trains and buses stop at Sky Train stations, not at the terminals. Allow extra time for the Sky Train: between 10 p.m. and 5 a.m., waits could be 15 minutes or more during nightly maintenance.",
+  "Valley Metro local 1-ride fare is $2, and the local daily maximum is $4 (as listed on 2026-12-26). The PHX Sky Train is free.",
+  "PHX lists its $20 downtown taxi flat rate for trips from the airport to downtown Phoenix. Ask the taxi company about the fare for a trip to the airport.",
+  "Transit times above cover December 26–28, 2026. Check Valley Metro for your travel date, especially around holidays."
+ ],
+ "faqs": [
+  {
+   "q": "What time is the first light rail train from downtown Phoenix to Sky Harbor?",
+   "a": "On Monday, December 28, 2026, the first eastbound A Line train leaves Downtown Phx Hub/Jefferson St at 5:26 a.m. and arrives at 44th St/Washington at 5:43 a.m. On Saturday, December 26, it leaves at 5:22 a.m.; on Sunday, December 27, it leaves at 5:41 a.m. Transfer at 44th St/Washington to the PHX Sky Train."
+  },
+  {
+   "q": "Does the PHX Sky Train run overnight?",
+   "a": "Yes. PHX says the Sky Train is free and runs 24 hours a day, seven days a week. Between 10 p.m. and 5 a.m., service may be less frequent and waits could be 15 minutes or more."
+  },
+  {
+   "q": "Which bus gets to Phoenix Sky Harbor first on a weekday?",
+   "a": "On Monday, December 28, 2026, Route 44 arrives at 44th St PHX Sky Train Station at 4:23 a.m., after leaving 44th St & Camelback Rd at 4:04 a.m. Route 13 leaves Buckeye Rd & 75th Av at 3:55 a.m. and arrives at 24th St PHX Sky Train Station at 4:34 a.m."
+  }
+ ]
+}
