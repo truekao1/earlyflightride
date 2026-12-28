@@ -1,0 +1,451 @@
+{
+  "city": "San Francisco",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "san-francisco",
+  "lastUpdated": "2026-12-27",
+  "metaDescription": "Getting to San Francisco International Airport (SFO) before dawn: first BART trains from San Francisco, Oakland and Millbrae, overnight SamTrans buses, Marin and Groome shuttles, taxis and rideshare.",
+  "intro": "On Monday, December 28, 2026, the first direct BART train from downtown San Francisco leaves Embarcadero at 5:28 a.m. and reaches San Francisco International Airport (SFO) at 6:02 a.m. Weekend BART service starts later. Before then, SamTrans offers limited overnight buses, and regional shuttles from Marin, Sonoma County and Monterey leave before dawn. Times below are from official sources checked December 27, 2026.",
+  "listings": [
+    {
+      "name": "BART — Embarcadero, San Francisco to SFO",
+      "website": "https://www.bart.gov/stations/embr",
+      "locationNote": "Embarcadero station in downtown San Francisco to the SFO BART station on the Departures/Ticketing Level of the International Terminal (G Gates side)",
+      "facts": [
+        {
+          "label": "Weekday first trip",
+          "value": "Monday, December 28, 2026: leaves Embarcadero at 5:28 a.m. on the Red Line; arrives at SFO at 6:02 a.m."
+        },
+        {
+          "label": "Saturday first trip",
+          "value": "Saturday, January 2, 2027: leaves Embarcadero at 6:20 a.m. on the Yellow Line; arrives at SFO at 6:54 a.m."
+        },
+        {
+          "label": "Sunday first trip",
+          "value": "Sunday, December 27, 2026 and Sunday, January 3, 2027: leaves Embarcadero at 8:20 a.m. on the Yellow Line; arrives at SFO at 8:54 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$11.80 one way to SFO (as listed on 2026-12-27). Pay with Clipper or a contactless bank card."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official BART GTFS schedule data",
+          "url": "https://www.bart.gov/sites/default/files/2026-12/google_transit_20260810-20270108_v06.zip"
+        },
+        {
+          "label": "BART to SFO",
+          "url": "https://www.bart.gov/guide/airport/sfo"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "BART — 12th Street Oakland City Center to SFO",
+      "website": "https://www.bart.gov/stations/12th",
+      "locationNote": "12th Street / Oakland City Center station to the SFO BART station",
+      "facts": [
+        {
+          "label": "Weekday first trip",
+          "value": "Monday, December 28, 2026: leaves 12th Street / Oakland City Center at 5:16 a.m. on the Red Line; arrives at SFO at 6:02 a.m."
+        },
+        {
+          "label": "Saturday first trip",
+          "value": "Saturday, January 2, 2027: leaves 12th Street / Oakland City Center at 6:09 a.m. on the Yellow Line; arrives at SFO at 6:54 a.m."
+        },
+        {
+          "label": "Sunday first trip",
+          "value": "Sunday, December 27, 2026 and Sunday, January 3, 2027: leaves 12th Street / Oakland City Center at 8:09 a.m. on the Yellow Line; arrives at SFO at 8:54 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$12.20 one way to SFO (as listed on 2026-12-27). Pay with Clipper or a contactless bank card."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official BART GTFS schedule data",
+          "url": "https://www.bart.gov/sites/default/files/2026-12/google_transit_20260810-20270108_v06.zip"
+        },
+        {
+          "label": "BART to SFO",
+          "url": "https://www.bart.gov/guide/airport/sfo"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "BART — Millbrae to SFO",
+      "website": "https://www.bart.gov/stations/mlbr",
+      "locationNote": "Millbrae station, where Caltrain riders can transfer to BART, to the SFO BART station",
+      "facts": [
+        {
+          "label": "Weekday first trip",
+          "value": "Monday, December 28, 2026: leaves Millbrae at 5:02 a.m. on the Yellow Line; arrives at SFO at 5:06 a.m."
+        },
+        {
+          "label": "Saturday first trip",
+          "value": "Saturday, January 2, 2027: leaves Millbrae at 5:42 a.m. on the Yellow Line; arrives at SFO at 5:46 a.m."
+        },
+        {
+          "label": "Sunday first trip",
+          "value": "Sunday, December 27, 2026 and Sunday, January 3, 2027: leaves Millbrae at 7:42 a.m. on the Yellow Line; arrives at SFO at 7:46 a.m."
+        },
+        {
+          "label": "Fare",
+          "value": "$5.85 one way to SFO (as listed on 2026-12-27). Pay with Clipper or a contactless bank card."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official BART GTFS schedule data",
+          "url": "https://www.bart.gov/sites/default/files/2026-12/google_transit_20260810-20270108_v06.zip"
+        },
+        {
+          "label": "BART to SFO",
+          "url": "https://www.bart.gov/guide/airport/sfo"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "SamTrans Route 292",
+      "website": "https://www.samtrans.com/routes/292",
+      "locationNote": "San Francisco, Daly City, Brisbane, South San Francisco, SFO, Millbrae, Burlingame and San Mateo",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Stops directly at the SFO terminals. SFO describes this route as operating during the day and evening."
+        },
+        {
+          "label": "Airport stops",
+          "value": "SFO lists SamTrans terminal stops at Terminal 2 (Arrivals/Baggage Claim Level, center island adjacent to Courtyard 2), Terminal 3 (Arrivals/Baggage Claim Level, curbside adjacent to Courtyard 4) and the International Terminal (Level 1 at Courtyard A and curbside adjacent to Courtyard G)."
+        },
+        {
+          "label": "Fare",
+          "value": "Adult local/express fare $2.25 cash or mobile, $2.05 with Clipper; adult day pass $4.50 (as listed on 2026-12-27)"
+        },
+        {
+          "label": "First trip",
+          "value": "Check the current weekday, Saturday or Sunday timetable on the SamTrans route page."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SamTrans Route 292",
+          "url": "https://www.samtrans.com/routes/292"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        },
+        {
+          "label": "SamTrans fares",
+          "url": "https://www.samtrans.com/fares/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "SamTrans Route 397 — overnight",
+      "website": "https://www.samtrans.com/routes/397",
+      "locationNote": "San Francisco to Palo Alto Transit Center via SFO",
+      "notes": "SamTrans reports a detour on Route 397 in Burlingame and San Mateo due to Caltrans construction; some stops are temporarily closed.",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "SFO lists Route 397 as limited late-night service to and from SFO, running north to San Francisco and Daly City and south to Palo Alto."
+        },
+        {
+          "label": "Airport stops",
+          "value": "SFO lists SamTrans terminal stops at Terminal 2 (Arrivals/Baggage Claim Level, center island adjacent to Courtyard 2), Terminal 3 (Arrivals/Baggage Claim Level, curbside adjacent to Courtyard 4) and the International Terminal (Level 1 at Courtyard A and curbside adjacent to Courtyard G)."
+        },
+        {
+          "label": "Fare",
+          "value": "Adult local/express fare $2.25 cash or mobile, $2.05 with Clipper; adult day pass $4.50 (as listed on 2026-12-27)"
+        },
+        {
+          "label": "First trip",
+          "value": "Check the current weekday, Saturday or Sunday timetable on the SamTrans route page."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SamTrans Route 397",
+          "url": "https://www.samtrans.com/routes/397"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        },
+        {
+          "label": "SamTrans fares",
+          "url": "https://www.samtrans.com/fares/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "SamTrans ECR Owl",
+      "website": "https://www.samtrans.com/routes/ecro",
+      "locationNote": "Overnight SamTrans service between San Francisco, Daly City, SFO and Palo Alto",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "SFO lists ECR Owl as limited late-night service to and from SFO, north to San Francisco and Daly City and south to Palo Alto."
+        },
+        {
+          "label": "Fare",
+          "value": "Adult local/express fare $2.25 cash or mobile, $2.05 with Clipper; adult day pass $4.50 (as listed on 2026-12-27)"
+        },
+        {
+          "label": "First trip",
+          "value": "Check the current weekday, Saturday or Sunday timetable on the SamTrans route page."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SamTrans ECR Owl",
+          "url": "https://www.samtrans.com/routes/ecro"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        },
+        {
+          "label": "SamTrans fares",
+          "url": "https://www.samtrans.com/fares/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Marin Airporter",
+      "website": "https://marinairporter.com/",
+      "locationNote": "Seven pickup stops in Marin County, from Novato to Sausalito, to SFO",
+      "facts": [
+        {
+          "label": "Daily first trip",
+          "value": "Leaves Hamilton (Novato) at 3:40 a.m.; Smith Ranch Road (Terra Linda) 3:50 a.m.; Andersen Drive (San Rafael) 4:05 a.m.; Larkspur 4:15 a.m.; Seminary Drive 4:20 a.m.; Manzanita Park & Ride (Mill Valley) 4:23 a.m.; Spencer Avenue (Sausalito) 4:27 a.m. Approximate arrival at SFO 5:05 a.m. Schedule effective October 5, 2026."
+        },
+        {
+          "label": "Second trip",
+          "value": "Leaves Hamilton (Novato) at 4:50 a.m.; approximate arrival at SFO 6:25 a.m."
+        },
+        {
+          "label": "Reservations",
+          "value": "No reservations needed. Runs every day, including holidays."
+        },
+        {
+          "label": "Fare",
+          "value": "$31 for all stops; electronic payments include a $1 service charge. Up to two children 12 and under ride free with a paying adult (as listed on 2026-12-27)."
+        },
+        {
+          "label": "Parking",
+          "value": "Overnight parking $8 per day at 1081 Andersen Dr., San Rafael, and $6 per day at 1455 Hamilton Parkway, Novato (as listed on 2026-12-27)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Marin Airporter timetable",
+          "url": "https://tix.marinairporter.com/en/timetables"
+        },
+        {
+          "label": "Marin Airporter FAQs",
+          "url": "https://marinairporter.com/faqs/"
+        },
+        {
+          "label": "Marin Airporter",
+          "url": "https://marinairporter.com/"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Groome Transportation — Monterey to SFO",
+      "website": "https://groometransportation.com/monterey/",
+      "locationNote": "Monterey, Marina, Prunedale and San Jose airport to SFO",
+      "phone": "(831) 373-7777",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Leaves Monterey at 2:00 a.m.; Marina 2:20 a.m.; Prunedale 2:40 a.m.; San Jose Terminal B 3:45 a.m.; San Jose Terminal A 3:50 a.m. Arrives at SFO International Terminal at 4:45 a.m. and Terminals 1–3 at 4:50 a.m."
+        },
+        {
+          "label": "Second trip",
+          "value": "Leaves Monterey at 3:15 a.m.; arrives at SFO International Terminal at 6:00 a.m."
+        },
+        {
+          "label": "Reservations",
+          "value": "Advance reservations encouraged; Groome recommends at least 24 hours' notice. Some stops are by reservation only."
+        },
+        {
+          "label": "Fare",
+          "value": "To or from SFO from Monterey Shuttle Station/Marina: online discount starting at $57, call-in $62. From Prunedale Park & Ride: online discount starting at $51, call-in $56. Fares may vary by date and time (as listed on 2026-12-27)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Groome Transportation Monterey",
+          "url": "https://groometransportation.com/monterey/"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Groome Transportation — Sonoma County to SFO",
+      "website": "https://groometransportation.com/sonoma-county/sfo-oak/",
+      "locationNote": "Sonoma County Airport, Santa Rosa, Rohnert Park and Petaluma to SFO",
+      "phone": "707-837-8700",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Leaves Sonoma County Airport at 2:45 a.m.; Santa Rosa Park & Ride 3:00 a.m.; Rohnert Park Doubletree Hotel 3:15 a.m.; Petaluma Fairgrounds Terminal 3:30 a.m. Arrives at SFO at 5:00 a.m."
+        },
+        {
+          "label": "Second trip",
+          "value": "Leaves Sonoma County Airport at 3:45 a.m.; arrives at SFO at 6:00 a.m."
+        },
+        {
+          "label": "Reservations",
+          "value": "Reservations not required."
+        },
+        {
+          "label": "Fare",
+          "value": "One way to SFO from Sonoma County starting at $55 adult, $39 senior 62+, $53 military and student; one child 12 and under free per adult (as listed on 2026-12-27)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Groome Transportation Sonoma County",
+          "url": "https://groometransportation.com/sonoma-county/sfo-oak/"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "SFO airport taxis",
+      "website": "https://www.flysfo.com/passengers/ground-transportation/taxis",
+      "locationNote": "Taxi zones on the roadway center islands, Arrivals/Baggage Claim Level of all terminals",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Uniformed taxi coordinators are at the taxi zones from 7:00 a.m. to 2:00 a.m. Wheelchair accessible taxis are available."
+        },
+        {
+          "label": "Fare",
+          "value": "Metered fares to all destinations. A $6.00 exit surcharge is included in San Francisco taxicab fares for rides starting at SFO; it does not apply to rides dropping off at SFO (as listed on 2026-12-27). Contact a local taxi company for fares to SFO."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SFO taxis",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/taxis"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Rideshare at SFO — Lyft, Uber and Wingz",
+      "website": "https://www.flysfo.com/ride-app-pickup",
+      "locationNote": "Drop-offs at SFO terminals; pickups at the Domestic Garage and designated terminal locations",
+      "facts": [
+        {
+          "label": "Drop-off",
+          "value": "At domestic terminals, drop-offs are curbside on the Departures levels. SFO encourages passengers to request Arrivals level or garage drop-offs to avoid peak-time traffic."
+        },
+        {
+          "label": "Pickup",
+          "value": "Lyft and Uber domestic pickups are on Level 5 of the Domestic Garage. Wingz domestic pickups are on the Arrivals Level. At the International Terminal, pickups are on the Departures/Ticketing Level roadway center island, zones 12–17."
+        },
+        {
+          "label": "Coordinators",
+          "value": "Uniformed coordinators are at each zone from 7:00 a.m. to 2:00 a.m."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SFO ride app pickup",
+          "url": "https://www.flysfo.com/ride-app-pickup"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "SFO AirTrain",
+      "website": "https://www.flysfo.com/passengers/ground-transportation/getting-around-sfo",
+      "locationNote": "Within SFO, connecting terminals, the BART station, parking and the Rental Car Center",
+      "hours": "24 hours a day, year-round",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Free train connecting the BART station with the airport terminals."
+        },
+        {
+          "label": "Lines",
+          "value": "The Red Line connects all terminals, terminal garages, the BART station and the Grand Hyatt at SFO. Use the Blue Line for the Rental Car Center and Long-Term Parking."
+        },
+        {
+          "label": "Fare",
+          "value": "Free (as listed on 2026-12-27)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SFO AirTrain",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/getting-around-sfo"
+        },
+        {
+          "label": "SFO public transit and Airporters",
+          "url": "https://www.flysfo.com/passengers/ground-transportation/public-transit"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ],
+  "tips": [
+    "The SFO BART station is on the Departures/Ticketing Level of the International Terminal (G Gates side). Use the free AirTrain to reach other terminals.",
+    "BART starts later on Saturdays and Sundays. Check your specific travel date, especially around holidays.",
+    "SFO taxi and rideshare coordinators are stationed from 7:00 a.m. to 2:00 a.m.",
+    "Go>SFO Shuttle is limited to SFO workers with an airport security badge or employee badge."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first BART train from San Francisco to SFO?",
+      "a": "On Monday, December 28, 2026, the first direct train leaves Embarcadero at 5:28 a.m. and arrives at SFO at 6:02 a.m. On Saturday, January 2, 2027, it leaves at 6:20 a.m.; on Sunday, January 3, 2027, it leaves at 8:20 a.m."
+    },
+    {
+      "q": "Is there a bus to SFO overnight?",
+      "a": "SFO says SamTrans operates 24/7 from SFO, with limited late-night service on Routes ECR Owl and 397. Check SamTrans for times on your travel date."
+    },
+    {
+      "q": "Is the SFO AirTrain open early in the morning?",
+      "a": "Yes. SFO says AirTrain provides year-round service 24 hours a day, and there is no charge to board."
+    }
+  ]
+}
