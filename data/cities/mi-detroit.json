@@ -1,0 +1,347 @@
+{
+  "city": "Detroit",
+  "state": "MI",
+  "stateName": "Michigan",
+  "citySlug": "detroit",
+  "lastUpdated": "2026-12-28",
+  "metaDescription": "Getting to Detroit Metro Airport (DTW) before dawn: first departures for Detroit Air Xpress, Michigan Flyer and SMART buses, plus taxis, luxury sedans and rideshare.",
+  "intro": "Detroit Air Xpress leaves downtown Detroit for Detroit Metro Airport (DTW) daily at 3:30 AM and reaches McNamara Terminal at 4:00 AM. Michigan Flyer arrives even earlier from East Lansing, Brighton and Ann Arbor. SMART buses also start before dawn on weekdays, but their first trips arrive at DTW later. Times below are from official sources checked December 28, 2026.",
+  "listings": [
+    {
+      "name": "Detroit Air Xpress (DAX) — Downtown Detroit to DTW",
+      "website": "https://www.dax-bus.com/",
+      "locationNote": "Downtown Detroit stop near 1119 Washington Blvd., between Michigan Avenue and State Street",
+      "phone": "517-333-0400",
+      "facts": [
+        {
+          "label": "Daily first trip",
+          "value": "Monday–Sunday: leaves downtown Detroit at 3:30 AM; arrives at McNamara Terminal at 4:00 AM and Evans Terminal at 4:10 AM. Next downtown departure is at 4:30 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "McNamara Terminal Departures; Evans Terminal Ground Transportation"
+        },
+        {
+          "label": "Fare",
+          "value": "$6 in advance online or $8 when boarding; $4 discounted fare for seniors (65+), people with disabilities, youth ages 2–17 and college students (as listed on 2026-12-28)."
+        },
+        {
+          "label": "Service",
+          "value": "Nonstop service between downtown Detroit and DTW, 365 days a year"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Detroit Air Xpress (DAX) — Downtown Detroit to DTW official page",
+          "url": "https://www.dax-bus.com/"
+        },
+        {
+          "label": "DAX fares and schedule",
+          "url": "https://www.dax-bus.com/ride"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Michigan Flyer and AirRide — East Lansing, Brighton and Ann Arbor to DTW",
+      "website": "https://www.michiganflyer.com/schedule-route",
+      "locationNote": "Boards in East Lansing (333 Albert Ave.), Brighton (8650 W. Grand River) and Ann Arbor (500 E. Washington St., Liberty Square Garage)",
+      "phone": "517-333-0400",
+      "facts": [
+        {
+          "label": "Daily first trip",
+          "value": "Seven days a week: leaves East Lansing at 2:00 AM, Brighton at 2:50 AM and Ann Arbor at 3:20 AM; arrives at McNamara Terminal at 3:55 AM and Evans Terminal at 4:05 AM. Holiday schedules may vary."
+        },
+        {
+          "label": "Daily second trip",
+          "value": "Leaves East Lansing at 3:30 AM, Brighton at 4:20 AM and Ann Arbor at 4:50 AM; arrives at McNamara Terminal at 5:25 AM and Evans Terminal at 5:35 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "McNamara Terminal Departures Level, Ticketing & Check-In (Air France); Evans Terminal Ground Transportation Center, Stall #1"
+        },
+        {
+          "label": "Fare",
+          "value": "One way to DTW for one adult: $35 from East Lansing, $25 from Brighton and $16 from Ann Arbor (as listed on 2026-12-28). Tickets are non-refundable; two online changes are allowed before departure."
+        },
+        {
+          "label": "Booking",
+          "value": "Brighton departures require advance reservations. TheRide offers AirRide from Ann Arbor in partnership with Michigan Flyer and says to arrive at least 10 minutes before departure."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Michigan Flyer and AirRide — East Lansing, Brighton and Ann Arbor to DTW official page",
+          "url": "https://www.michiganflyer.com/schedule-route"
+        },
+        {
+          "label": "Michigan Flyer fares",
+          "url": "https://www.michiganflyer.com/fares"
+        },
+        {
+          "label": "TheRide airport service (AirRide)",
+          "url": "https://www.theride.org/services/airport-service"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "SMART Route 125 — Fort St-Eureka Rd",
+      "website": "https://www.smartbus.org/",
+      "locationNote": "From Jefferson & Coolidge to both DTW terminals",
+      "phone": "(866) 962-5515",
+      "facts": [
+        {
+          "label": "Weekday first trip",
+          "value": "Tuesday, December 29, 2026: leaves Jefferson & Coolidge at 5:00 AM; arrives at McNamara Terminal at 5:56 AM and Evans Terminal at 6:03 AM."
+        },
+        {
+          "label": "Saturday first trip",
+          "value": "Saturday, January 2, 2027: leaves Jefferson & Coolidge at 5:41 AM; arrives at McNamara Terminal at 6:34 AM and Evans Terminal at 6:41 AM."
+        },
+        {
+          "label": "Sunday first trip",
+          "value": "Sunday, January 3, 2027: leaves Jefferson & Coolidge at 6:10 AM; arrives at McNamara Terminal at 7:03 AM and Evans Terminal at 7:10 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "McNamara Terminal, then Evans Terminal"
+        },
+        {
+          "label": "Fare",
+          "value": "No reservations required; pay when boarding (per DTW). Check SMART for the current fare."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SMART Route 125 — Fort St-Eureka Rd official page",
+          "url": "https://www.smartbus.org/"
+        },
+        {
+          "label": "Official SMART GTFS schedule data",
+          "url": "https://apps1.smartbus.org/gtfs/smart_gtfs.zip"
+        },
+        {
+          "label": "DTW public transportation",
+          "url": "https://www.metroairport.com/parking-and-transportation/public-transportation/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "SMART Route 261 — FAST Michigan",
+      "website": "https://www.smartbus.org/",
+      "locationNote": "From Jefferson & Beaubien in downtown Detroit to both DTW terminals",
+      "phone": "(866) 962-5515",
+      "facts": [
+        {
+          "label": "Weekday first trip",
+          "value": "Tuesday, December 29, 2026: leaves Jefferson & Beaubien at 5:03 AM; arrives at McNamara Terminal at 6:09 AM and Evans Terminal at 6:16 AM."
+        },
+        {
+          "label": "Saturday first trip",
+          "value": "Saturday, January 2, 2027: leaves Jefferson & Beaubien at 4:55 AM; arrives at McNamara Terminal at 6:05 AM and Evans Terminal at 6:12 AM."
+        },
+        {
+          "label": "Sunday first trip",
+          "value": "Sunday, January 3, 2027: leaves Jefferson & Beaubien at 5:58 AM; arrives at McNamara Terminal at 7:07 AM and Evans Terminal at 7:14 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "McNamara Terminal, then Evans Terminal"
+        },
+        {
+          "label": "Fare",
+          "value": "No reservations required; pay when boarding (per DTW). Check SMART for the current fare."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SMART Route 261 — FAST Michigan official page",
+          "url": "https://www.smartbus.org/"
+        },
+        {
+          "label": "Official SMART GTFS schedule data",
+          "url": "https://apps1.smartbus.org/gtfs/smart_gtfs.zip"
+        },
+        {
+          "label": "DTW public transportation",
+          "url": "https://www.metroairport.com/parking-and-transportation/public-transportation/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "SMART Route 280 — Western Wayne Crosstown",
+      "website": "https://www.smartbus.org/",
+      "locationNote": "From Old Redford Meijer to DTW Evans Terminal",
+      "phone": "(866) 962-5515",
+      "facts": [
+        {
+          "label": "Weekday first trip",
+          "value": "Tuesday, December 29, 2026: leaves Old Redford Meijer at 4:46 AM; arrives at Evans Terminal at 5:55 AM."
+        },
+        {
+          "label": "Saturday first trip",
+          "value": "Saturday, January 2, 2027: leaves Old Redford Meijer at 5:00 AM; arrives at Evans Terminal at 5:55 AM."
+        },
+        {
+          "label": "Sunday first trip",
+          "value": "Sunday, January 3, 2027: leaves Old Redford Meijer at 5:00 AM; arrives at Evans Terminal at 5:54 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "Evans Terminal only"
+        },
+        {
+          "label": "Fare",
+          "value": "No reservations required; pay when boarding (per DTW). Check SMART for the current fare."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SMART Route 280 — Western Wayne Crosstown official page",
+          "url": "https://www.smartbus.org/"
+        },
+        {
+          "label": "Official SMART GTFS schedule data",
+          "url": "https://apps1.smartbus.org/gtfs/smart_gtfs.zip"
+        },
+        {
+          "label": "DTW public transportation",
+          "url": "https://www.metroairport.com/parking-and-transportation/public-transportation/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Metro Cab",
+      "website": "https://www.metrocabmichigan.com/",
+      "locationNote": "Prebooked pickups across Metro Detroit to DTW; at the airport, Ground Transportation Centers at both terminals",
+      "phone": "(734) 997-6500",
+      "hours": "24 hours a day, 7 days a week",
+      "facts": [
+        {
+          "label": "Booking",
+          "value": "Call or book by phone, web or mobile app to schedule a pickup in advance for DTW. Metro Cab lists a 24-hour dispatch center."
+        },
+        {
+          "label": "Airport location",
+          "value": "McNamara Terminal: middle of the Ground Transportation Center on Level 4. Evans Terminal: upper level of the Ground Transportation Center."
+        },
+        {
+          "label": "Fare",
+          "value": "DTW describes taxi and luxury sedan fares as metered and state-regulated. No specific fare amount is listed."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro Cab official page",
+          "url": "https://www.metrocabmichigan.com/"
+        },
+        {
+          "label": "DTW taxis and luxury sedans",
+          "url": "https://www.metroairport.com/parking-and-transportation/taxis-and-luxury-sedans/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Metro Cars — luxury sedans",
+      "website": "https://www.metroairport.com/parking-and-transportation/taxis-and-luxury-sedans/",
+      "locationNote": "Metro Cars / Metro Cab kiosks in the Ground Transportation Centers at both DTW terminals",
+      "phone": "(800) 456-1701",
+      "facts": [
+        {
+          "label": "Booking",
+          "value": "Contact Metro Cars or visit a kiosk to make a reservation for prearranged luxury transportation with a private driver."
+        },
+        {
+          "label": "Airport location",
+          "value": "McNamara Terminal: middle of the Ground Transportation Center on Level 4. Evans Terminal: upper level of the Ground Transportation Center."
+        },
+        {
+          "label": "Fare",
+          "value": "DTW describes taxi and luxury sedan fares as metered and state-regulated. No specific fare amount is listed."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro Cars — luxury sedans official page",
+          "url": "https://www.metroairport.com/parking-and-transportation/taxis-and-luxury-sedans/"
+        },
+        {
+          "label": "DTW transportation overview",
+          "url": "https://www.metroairport.com/parking-and-transportation/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Rideshare at DTW — Uber and Lyft",
+      "website": "https://www.metroairport.com/parking-and-transportation/rideshare/",
+      "locationNote": "Trips to and from DTW; airport pickups at designated rideshare areas",
+      "facts": [
+        {
+          "label": "Pickup",
+          "value": "McNamara Parking Garage, Level 4, or Evans Terminal Big Blue Deck, Level 1"
+        },
+        {
+          "label": "Booking",
+          "value": "Use rideshare service apps to book a ride to and from Detroit Metro Airport."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Rideshare at DTW — Uber and Lyft official page",
+          "url": "https://www.metroairport.com/parking-and-transportation/rideshare/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "DTW terminal-to-terminal shuttle",
+      "website": "https://www.metroairport.com/parking-and-transportation/shuttles/",
+      "locationNote": "Between McNamara and Evans terminals, from the Ground Transportation Center at each terminal",
+      "hours": "24/7",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Free shuttle between the McNamara and Evans terminals, departing approximately every 10 minutes"
+        },
+        {
+          "label": "Fare",
+          "value": "Free (as listed on 2026-12-28)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DTW terminal-to-terminal shuttle official page",
+          "url": "https://www.metroairport.com/parking-and-transportation/shuttles/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ],
+  "tips": [
+    "DTW has two terminals, McNamara and Evans. Enter and clear security at your airline’s terminal.",
+    "SMART Route 280 serves only Evans Terminal; a free shuttle runs between Evans and McNamara 24/7.",
+    "SMART’s published schedule data uses Sunday service on Friday, January 1, 2027.",
+    "DTW curbs are for active loading and unloading only. The airport says drivers who violate the rules receive a $70 ticket and unattended vehicles may be towed (as listed on 2026-12-28); use a free cell phone lot while waiting.",
+    "DAX is $6 when bought online in advance and $8 when boarding (as listed on 2026-12-28)."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first bus from downtown Detroit to DTW?",
+      "a": "Detroit Air Xpress leaves downtown Detroit daily at 3:30 AM, reaching McNamara Terminal at 4:00 AM and Evans Terminal at 4:10 AM."
+    },
+    {
+      "q": "How early does Michigan Flyer reach DTW?",
+      "a": "The first daily Michigan Flyer leaves East Lansing at 2:00 AM and Ann Arbor at 3:20 AM, reaching McNamara Terminal at 3:55 AM and Evans Terminal at 4:05 AM. Holiday schedules may vary."
+    },
+    {
+      "q": "Is there a taxi to DTW before dawn?",
+      "a": "Metro Cab says it provides airport transportation 24 hours a day, 7 days a week, and accepts advance reservations by phone, web and mobile app."
+    }
+  ]
+}
