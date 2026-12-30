@@ -1,0 +1,399 @@
+{
+  "city": "Minneapolis–St. Paul",
+  "state": "MN",
+  "stateName": "Minnesota",
+  "citySlug": "minneapolis-st-paul",
+  "lastUpdated": "2026-12-29",
+  "metaDescription": "Getting to Minneapolis–St. Paul Airport (MSP) before dawn: first Blue Line trains and buses from Minneapolis, St. Paul, Mall of America and nearby suburbs, plus taxis and rideshare.",
+  "intro": "The earliest trips listed here to Minneapolis–St. Paul International Airport (MSP) start at 3:00 AM, when Metro Transit Route 54 leaves Union Depot in St. Paul and reaches Terminal 1 at 3:26 AM. The first southbound Blue Line train leaves Cedar Riverside Station at 3:19 AM, but the first from downtown Minneapolis (Target Field) is at 4:46 AM. Times below are from official schedules for December 30, 2026 and January 2–3, 2027, checked on December 29, 2026.",
+  "listings": [
+    {
+      "name": "METRO Blue Line — Southbound from Minneapolis to MSP",
+      "website": "https://www.metrotransit.org/route/blue",
+      "locationNote": "Southbound trains toward Mall of America, starting as early as Cedar Riverside Station and Franklin Ave Station; downtown Minneapolis trains start at Target Field",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, December 30, 2026; Saturday, January 2, 2027; Sunday, January 3, 2027: 3:19 AM from Cedar Riverside Station; Terminal 1 at 3:36 AM and Terminal 2 at 3:38 AM."
+        },
+        {
+          "label": "First from downtown Minneapolis",
+          "value": "Wednesday, December 30, 2026; Saturday, January 2, 2027; Sunday, January 3, 2027: 4:46 AM from Target Field, 4:51 AM from Nicollet Mall Station and 4:52 AM from Government Plaza; Terminal 1 at 5:13 AM and Terminal 2 at 5:15 AM. The next Target Field departure is at 5:04 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "Terminal 1 Station (below the Red, Blue and Silver parking ramps); Terminal 2 Station (north side of the Orange Ramp)"
+        },
+        {
+          "label": "Fare",
+          "value": "Metro Transit local bus / METRO: adults (13–64) $2 at all times; youth (6–12), seniors (65+) and Medicare card holders $1. Valid for 2 1/2 hours (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro Transit Blue Line",
+          "url": "https://www.metrotransit.org/route/blue"
+        },
+        {
+          "label": "Official Metro Transit GTFS schedule data",
+          "url": "https://svc.metrotransit.org/mtgtfs/gtfs.zip"
+        },
+        {
+          "label": "Metro Transit fares",
+          "url": "https://www.metrotransit.org/fares"
+        },
+        {
+          "label": "MSP light rail transit",
+          "url": "https://www.mspairport.com/directions/ground-transportation/light-rail-transit"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "METRO Blue Line — Northbound from Mall of America to MSP",
+      "website": "https://www.metrotransit.org/route/blue",
+      "locationNote": "Mall of America Station; board northbound toward Mpls-Target Field",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, December 30, 2026; Saturday, January 2, 2027; Sunday, January 3, 2027: 4:13 AM from Mall of America Station; Terminal 2 at 4:21 AM and Terminal 1 at 4:25 AM."
+        },
+        {
+          "label": "Second trip",
+          "value": "4:52 AM from Mall of America Station; Terminal 2 at 5:00 AM and Terminal 1 at 5:04 AM, on the same three dates."
+        },
+        {
+          "label": "Airport stops",
+          "value": "Terminal 2 Station, then Terminal 1 Station"
+        },
+        {
+          "label": "Fare",
+          "value": "Metro Transit local bus / METRO: adults (13–64) $2 at all times; youth (6–12), seniors (65+) and Medicare card holders $1. Valid for 2 1/2 hours (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro Transit Blue Line",
+          "url": "https://www.metrotransit.org/route/blue"
+        },
+        {
+          "label": "Official Metro Transit GTFS schedule data",
+          "url": "https://svc.metrotransit.org/mtgtfs/gtfs.zip"
+        },
+        {
+          "label": "Metro Transit fares",
+          "url": "https://www.metrotransit.org/fares"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Metro Transit Route 54 — St. Paul to MSP",
+      "website": "https://www.metrotransit.org/route/54",
+      "locationNote": "From Union Depot in downtown St. Paul, west on 7th Street to MSP",
+      "phone": "612-373-3333",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, December 30, 2026; Saturday, January 2, 2027; Sunday, January 3, 2027: 3:00 AM from Union Depot & Gate A1 and 3:03 AM from Union Depot & Sibley Station; MSP Terminal 1 Transit Station at 3:26 AM."
+        },
+        {
+          "label": "Second trip",
+          "value": "3:55 AM from Union Depot & Gate A1; MSP Terminal 1 Transit Station at 4:21 AM, on the same three dates."
+        },
+        {
+          "label": "Airport stops",
+          "value": "MSP Terminal 1 Transit Station. MSP locates city bus stops in the Transit Center on Level 1 of the Silver Ramp. There is no Metro Transit bus pickup at Terminal 2."
+        },
+        {
+          "label": "Fare",
+          "value": "Metro Transit local bus / METRO: adults (13–64) $2 at all times; youth (6–12), seniors (65+) and Medicare card holders $1. Valid for 2 1/2 hours (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro Transit Route 54",
+          "url": "https://www.metrotransit.org/route/54"
+        },
+        {
+          "label": "Official Metro Transit GTFS schedule data",
+          "url": "https://svc.metrotransit.org/mtgtfs/gtfs.zip"
+        },
+        {
+          "label": "Metro Transit fares",
+          "url": "https://www.metrotransit.org/fares"
+        },
+        {
+          "label": "MSP bus service",
+          "url": "https://www.mspairport.com/directions/ground-transportation/bus-service"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Metro Transit Route 54 — Mall of America to MSP",
+      "website": "https://www.metrotransit.org/route/54",
+      "locationNote": "MOA Transit Station Gate C, toward Union Depot in St. Paul",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, December 30, 2026; Saturday, January 2, 2027; Sunday, January 3, 2027: 3:52 AM from MOA Transit Station Gate C; MSP Terminal 1 Transit Station at 4:02 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "MSP Terminal 1 Transit Station, Level 1 of the Silver Ramp"
+        },
+        {
+          "label": "Fare",
+          "value": "Metro Transit local bus / METRO: adults (13–64) $2 at all times; youth (6–12), seniors (65+) and Medicare card holders $1. Valid for 2 1/2 hours (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Metro Transit Route 54",
+          "url": "https://www.metrotransit.org/route/54"
+        },
+        {
+          "label": "Official Metro Transit GTFS schedule data",
+          "url": "https://svc.metrotransit.org/mtgtfs/gtfs.zip"
+        },
+        {
+          "label": "Metro Transit fares",
+          "url": "https://www.metrotransit.org/fares"
+        },
+        {
+          "label": "MSP bus service",
+          "url": "https://www.mspairport.com/directions/ground-transportation/bus-service"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "MVTA Route 495 — Shakopee, Savage and Burnsville to MSP",
+      "website": "https://www.mvta.com/msp-airport-service-2/",
+      "locationNote": "Mystic Lake Casino, via Shakopee, Savage, Burnsville Transit Station and Mall of America",
+      "phone": "(952) 882-7500",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, December 30, 2026; Saturday, January 2, 2027; Sunday, January 3, 2027: 3:18 AM from Mystic Lake Casino, 4:12 AM from Burnsville Transit Station Bay A and 4:32 AM from Mall of America Transit Station Gate F; MSP Terminal 1 Transit Station at 4:40 AM."
+        },
+        {
+          "label": "Second trip",
+          "value": "4:18 AM from Mystic Lake Casino; MSP Terminal 1 Transit Station at 5:40 AM, on the same three dates."
+        },
+        {
+          "label": "Airport stops",
+          "value": "Terminal 1 Transit Station"
+        },
+        {
+          "label": "Fare",
+          "value": "Adults (13–64) $2; youth (6–12) and seniors (65+) $1; children 5 and under free. Bring exact cash or use a Go-To Card (as listed on 2026-12-29)."
+        },
+        {
+          "label": "Parking",
+          "value": "MVTA offers free airport parking for preregistered customers at Burnsville Transit Station (100 Hwy 13 East, Burnsville), for up to 14 days (as listed on 2026-12-29)."
+        },
+        {
+          "label": "Luggage",
+          "value": "Luggage is welcome, limited to what you can carry onto the bus in one trip."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official MVTA GTFS schedule data",
+          "url": "https://srv.mvta.com/InfoPoint/GTFS-Zip.ashx"
+        },
+        {
+          "label": "MVTA MSP airport service",
+          "url": "https://www.mvta.com/msp-airport-service-2/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "SouthWest Transit Route 686 — Eden Prairie to MSP",
+      "website": "https://www.swtransit.org/schedules/",
+      "locationNote": "SouthWest Station park and ride at Technology Drive, Eden Prairie, via Mall of America",
+      "phone": "952-949-2287",
+      "facts": [
+        {
+          "label": "Weekday first trip",
+          "value": "Wednesday, December 30, 2026: 4:55 AM from SW Station P&R & Technology Dr and 5:38 AM from MOA Transit Station Gate J; MSP Terminal 1 Transit Station at 5:49 AM."
+        },
+        {
+          "label": "Second weekday trip",
+          "value": "Wednesday, December 30, 2026: 5:25 AM from SW Station; Mall of America at 5:43 AM; MSP Terminal 1 at 5:54 AM."
+        },
+        {
+          "label": "Weekend first trip",
+          "value": "Saturday, January 2 and Sunday, January 3, 2027: 4:55 AM from SW Station and 5:13 AM from MOA Transit Station Gate J; MSP Terminal 1 Transit Station at 5:24 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "Terminal 1 Transit Center on Level 1 of the Silver Ramp; Terminal 2 Ground Transportation Center on Level 1 of the Purple Ramp. Arrival times listed above are for Terminal 1."
+        },
+        {
+          "label": "Service",
+          "value": "SouthWest Transit says local 686L service runs Monday–Friday only; express 686X runs Monday–Sunday. Holiday schedules may change."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SouthWest Transit routes and schedules",
+          "url": "https://www.swtransit.org/schedules/"
+        },
+        {
+          "label": "Official Metro Transit GTFS schedule data",
+          "url": "https://svc.metrotransit.org/mtgtfs/gtfs.zip"
+        },
+        {
+          "label": "MSP bus service",
+          "url": "https://www.mspairport.com/directions/ground-transportation/bus-service"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "MVTA Route 436 — 46th St Station and Eagan to MSP",
+      "website": "https://www.mvta.com/msp-airport-service-2/",
+      "locationNote": "46th St Station Gate J toward Eagan, and Eagan Transit Station toward 46th St Station",
+      "phone": "(952) 882-7500",
+      "facts": [
+        {
+          "label": "Weekday first trips",
+          "value": "Wednesday, December 30, 2026: 6:43 AM from 46th St Station Gate J, arriving at MSP Terminal 1 at 6:56 AM; 7:34 AM from Eagan Transit Station, arriving at MSP Terminal 1 at 8:25 AM."
+        },
+        {
+          "label": "Weekend first trips",
+          "value": "Saturday, January 2 and Sunday, January 3, 2027: 7:30 AM from 46th St Station Gate J, arriving at MSP Terminal 1 at 7:43 AM; 7:46 AM from Eagan Transit Station, arriving at MSP Terminal 1 at 8:17 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "Terminal 1 Transit Center, Level 1 of the Silver Ramp"
+        },
+        {
+          "label": "Fare",
+          "value": "Adults (13–64) $2; youth (6–12) and seniors (65+) $1; children 5 and under free. Bring exact cash or use a Go-To Card (as listed on 2026-12-29)."
+        },
+        {
+          "label": "Parking",
+          "value": "Preregistered airport-only parking is available at Eagan Transit Station, 3470 Pilot Knob Rd, Eagan."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official MVTA GTFS schedule data",
+          "url": "https://srv.mvta.com/InfoPoint/GTFS-Zip.ashx"
+        },
+        {
+          "label": "MVTA MSP airport service",
+          "url": "https://www.mvta.com/msp-airport-service-2/"
+        },
+        {
+          "label": "MSP bus service",
+          "url": "https://www.mspairport.com/directions/ground-transportation/bus-service"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Metro Transit Route 345 — Woodlane Dr Station to MSP",
+      "website": "https://www.metrotransit.org/route/345",
+      "locationNote": "Woodlane Dr Station, on buses signed Airport / Mall of America",
+      "facts": [
+        {
+          "label": "Weekday first trip",
+          "value": "Wednesday, December 30, 2026: 6:02 AM from Woodlane Dr Station Gate B; MSP Terminal 1 Transit Station at 6:35 AM."
+        },
+        {
+          "label": "Weekend first trip",
+          "value": "Saturday, January 2, 2027: 6:05 AM; Sunday, January 3, 2027: 6:06 AM from Woodlane Dr Station Gate B. Both arrive at MSP Terminal 1 Transit Station at 6:35 AM."
+        },
+        {
+          "label": "Airport stops",
+          "value": "MSP Terminal 1 Transit Station"
+        },
+        {
+          "label": "Fare",
+          "value": "Metro Transit local bus / METRO: adults (13–64) $2 at all times; youth (6–12), seniors (65+) and Medicare card holders $1. Valid for 2 1/2 hours (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official Metro Transit GTFS schedule data",
+          "url": "https://svc.metrotransit.org/mtgtfs/gtfs.zip"
+        },
+        {
+          "label": "Metro Transit fares",
+          "url": "https://www.metrotransit.org/fares"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "MSP airport taxis",
+      "website": "https://www.mspairport.com/directions/ground-transportation/taxi-service",
+      "locationNote": "Terminal 1: accessed via the Tram Level (Level T), following signs to the taxi starter booth. Terminal 2: Ground Transport Center, ground level of the Purple Ramp",
+      "facts": [
+        {
+          "label": "Availability",
+          "value": "Airport staff help travelers obtain taxis daily from 6:00 AM to 1:00 AM. During non-staffed hours, taxi service remains available as a self-service option."
+        },
+        {
+          "label": "Fares",
+          "value": "Average fare $39–$49 to downtown Minneapolis and $31–$38 to downtown St. Paul. Meter starts at $6.50 ($2.50 flag drop plus $4.00 airport access fee). A $23.50 zone fare applies within the airport zone and between MSP and Mall of America (as listed on 2026-12-29)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP taxi service",
+          "url": "https://www.mspairport.com/directions/ground-transportation/taxi-service"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Rideshare at MSP — Uber and Lyft",
+      "website": "https://www.mspairport.com/directions/ground-transportation/app-based-ride-services",
+      "locationNote": "Airport pickup: Terminal 1 Ground Transportation Center on Level 1 of the Green/Gold Parking Ramps; Terminal 2 second level of the Purple parking ramp",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "MSP lists Uber, Lyft and other app-based ride services for travel to and from the airport. Confirm the license plate and have the driver say your name before getting in."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP app-based ride services",
+          "url": "https://www.mspairport.com/directions/ground-transportation/app-based-ride-services"
+        },
+        {
+          "label": "MSP ground transportation",
+          "url": "https://www.mspairport.com/directions/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "tips": [
+    "Most public buses to MSP use the Terminal 1 Transit Center on Level 1 of the Silver Ramp. MSP says light rail between Terminal 1 and Terminal 2 is free and runs 24 hours a day.",
+    "If you are starting in downtown Minneapolis, the 3:19 AM southbound Blue Line train from Cedar Riverside is too far south to board downtown. The first southbound train from Target Field leaves at 4:46 AM.",
+    "Route 686 takes longer on weekdays: its first trip leaves Eden Prairie at 4:55 AM and reaches Terminal 1 at 5:49 AM on the Wednesday schedule, compared with 5:24 AM on the weekend schedules.",
+    "Holiday schedules can differ from the dates listed here. Check the transit agency’s alerts before traveling over New Year’s."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first light rail from downtown Minneapolis to MSP?",
+      "a": "On December 30, 2026 and January 2–3, 2027, the first southbound Blue Line train leaves Target Field at 4:46 AM and Nicollet Mall Station at 4:51 AM, reaching Terminal 1 at 5:13 AM and Terminal 2 at 5:15 AM."
+    },
+    {
+      "q": "How can I get from downtown St. Paul to MSP before dawn?",
+      "a": "Metro Transit Route 54 leaves Union Depot & Gate A1 at 3:00 AM on December 30, 2026 and January 2–3, 2027, reaching MSP Terminal 1 Transit Station at 3:26 AM."
+    },
+    {
+      "q": "Are taxis available at MSP overnight?",
+      "a": "Yes. MSP says taxi service remains available outside staffed hours. Airport staff are available to help obtain a taxi from 6:00 AM to 1:00 AM daily."
+    }
+  ]
+}
