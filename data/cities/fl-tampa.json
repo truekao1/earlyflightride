@@ -1,0 +1,379 @@
+{
+  "city": "Tampa",
+  "state": "FL",
+  "stateName": "Florida",
+  "citySlug": "tampa",
+  "lastUpdated": "2026-12-30",
+  "metaDescription": "Getting to Tampa International Airport (TPA) for early flights: first HART and PSTA buses from downtown Tampa, Town 'n' Country, St. Petersburg and Ulmerton, plus taxis, rideshare and private cars.",
+  "intro": "The earliest weekday bus to Tampa International Airport is HART Route 30, which leaves Northwest Transfer Center at 3:55 AM and reaches the airport's Rental Car Center at 4:23 AM (Wednesday, January 6, 2027 schedule). PSTA's 727 Airport Express leaves downtown St. Petersburg at 4:20 AM daily. All public buses listed here stop at the Rental Car Center, where the 24-hour SkyConnect train connects to the Main Terminal. Checked on December 30, 2026.",
+  "listings": [
+    {
+      "name": "HART Route 30 — Northwest Transfer Center to TPA",
+      "website": "https://www.gohart.org/Pages/maps-schedules.aspx",
+      "locationNote": "Eastbound along Kennedy Boulevard from Northwest Transfer Center through Town 'n' Country to the airport, continuing to Marion Transit Center",
+      "phone": "(813) 254-4278",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, January 6, 2027 and Thursday, December 31, 2026: 3:55 AM from Northwest Transfer Center, reaching Airport Rental Car Center at 4:23 AM. Next bus leaves Northwest Transfer Center at 4:55 AM."
+        },
+        {
+          "label": "Weekend and holiday first trip",
+          "value": "Friday, January 1, 2027; Saturday, January 2, 2027; Sunday, January 3, 2027: 5:00 AM from Northwest Transfer Center, reaching Airport Rental Car Center at 5:32 AM."
+        },
+        {
+          "label": "Airport stop",
+          "value": "Airport Rental Car Center, remote curb. Take the free SkyConnect train to the Main Terminal; SkyConnect operates 24 hours a day, 7 days a week."
+        },
+        {
+          "label": "Fare",
+          "value": "HART local bus with Flamingo Fares: regular $2.00 per trip, daily fare cap $4.00; discount $1.00 per trip, daily fare cap $2.00 (as listed on 2026-12-30)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HART maps and schedules",
+          "url": "https://www.gohart.org/Pages/maps-schedules.aspx"
+        },
+        {
+          "label": "Official HART GTFS schedule data",
+          "url": "https://www.gohart.org/google/google_transit.zip"
+        },
+        {
+          "label": "HART fares",
+          "url": "https://www.gohart.org/Pages/fares-cards.aspx"
+        },
+        {
+          "label": "Tampa International Airport ground transportation",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Tampa International Airport FAQ (SkyConnect)",
+          "url": "https://www.tampaairport.com/about-us/airport-faq"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "HART Route 30 — Downtown Tampa to TPA",
+      "website": "https://www.gohart.org/Pages/maps-schedules.aspx",
+      "locationNote": "Westbound from Marion Transit Center in downtown Tampa along Kennedy Boulevard",
+      "phone": "(813) 254-4278",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, January 6, 2027 and Thursday, December 31, 2026: 4:30 AM from Marion Transit Center, reaching Airport Rental Car Center at 5:01 AM. Next bus leaves Marion Transit Center at 5:30 AM."
+        },
+        {
+          "label": "Weekend and holiday first trip",
+          "value": "Friday, January 1, 2027; Saturday, January 2, 2027; Sunday, January 3, 2027: 5:30 AM from Marion Transit Center, reaching Airport Rental Car Center at 6:01 AM."
+        },
+        {
+          "label": "Airport stop",
+          "value": "Airport Rental Car Center, remote curb. Take the free SkyConnect train to the Main Terminal; SkyConnect operates 24 hours a day, 7 days a week."
+        },
+        {
+          "label": "Fare",
+          "value": "HART local bus with Flamingo Fares: regular $2.00 per trip, daily fare cap $4.00; discount $1.00 per trip, daily fare cap $2.00 (as listed on 2026-12-30)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HART maps and schedules",
+          "url": "https://www.gohart.org/Pages/maps-schedules.aspx"
+        },
+        {
+          "label": "Official HART GTFS schedule data",
+          "url": "https://www.gohart.org/google/google_transit.zip"
+        },
+        {
+          "label": "HART fares",
+          "url": "https://www.gohart.org/Pages/fares-cards.aspx"
+        },
+        {
+          "label": "Tampa International Airport ground transportation",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Tampa International Airport FAQ (SkyConnect)",
+          "url": "https://www.tampaairport.com/about-us/airport-faq"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "HART Route 10 — Downtown Tampa to TPA",
+      "website": "https://www.gohart.org/Pages/maps-schedules.aspx",
+      "locationNote": "From Marion Transit Center in downtown Tampa via Cypress Street to the airport",
+      "phone": "(813) 254-4278",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, January 6, 2027 and Thursday, December 31, 2026: 5:00 AM from Marion Transit Center, reaching Airport Rental Car Center at 5:20 AM."
+        },
+        {
+          "label": "Weekend and holiday first trip",
+          "value": "Friday, January 1, 2027; Saturday, January 2, 2027; Sunday, January 3, 2027: 5:00 AM from Marion Transit Center, reaching Airport Rental Car Center at 5:23 AM."
+        },
+        {
+          "label": "Airport stop",
+          "value": "Airport Rental Car Center, remote curb. Take the free SkyConnect train to the Main Terminal; SkyConnect operates 24 hours a day, 7 days a week."
+        },
+        {
+          "label": "Fare",
+          "value": "HART local bus with Flamingo Fares: regular $2.00 per trip, daily fare cap $4.00; discount $1.00 per trip, daily fare cap $2.00 (as listed on 2026-12-30)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HART maps and schedules",
+          "url": "https://www.gohart.org/Pages/maps-schedules.aspx"
+        },
+        {
+          "label": "Official HART GTFS schedule data",
+          "url": "https://www.gohart.org/google/google_transit.zip"
+        },
+        {
+          "label": "HART fares",
+          "url": "https://www.gohart.org/Pages/fares-cards.aspx"
+        },
+        {
+          "label": "Tampa International Airport ground transportation",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Tampa International Airport FAQ (SkyConnect)",
+          "url": "https://www.tampaairport.com/about-us/airport-faq"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "HART Route 32 — Netpark Transfer Center to TPA",
+      "website": "https://www.gohart.org/Pages/maps-schedules.aspx",
+      "locationNote": "From Netpark Transfer Center via Dr. Martin Luther King Jr. Boulevard to the airport",
+      "phone": "(813) 254-4278",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Wednesday, January 6, 2027: 4:50 AM from Netpark Transfer Center, reaching Airport Rental Car Center at 5:22 AM."
+        },
+        {
+          "label": "December 31 first trip",
+          "value": "Thursday, December 31, 2026: 5:20 AM from Netpark Transfer Center, reaching Airport Rental Car Center at 5:50 AM."
+        },
+        {
+          "label": "Weekend and holiday first trip",
+          "value": "Friday, January 1, 2027 and Saturday, January 2, 2027: 5:25 AM from Netpark Transfer Center, reaching Airport Rental Car Center at 5:55 AM. Sunday, January 3, 2027: 5:25 AM from Netpark Transfer Center, arriving at 5:53 AM."
+        },
+        {
+          "label": "Airport stop",
+          "value": "Airport Rental Car Center, remote curb. Take the free SkyConnect train to the Main Terminal; SkyConnect operates 24 hours a day, 7 days a week."
+        },
+        {
+          "label": "Fare",
+          "value": "HART local bus with Flamingo Fares: regular $2.00 per trip, daily fare cap $4.00; discount $1.00 per trip, daily fare cap $2.00 (as listed on 2026-12-30)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HART maps and schedules",
+          "url": "https://www.gohart.org/Pages/maps-schedules.aspx"
+        },
+        {
+          "label": "Official HART GTFS schedule data",
+          "url": "https://www.gohart.org/google/google_transit.zip"
+        },
+        {
+          "label": "HART fares",
+          "url": "https://www.gohart.org/Pages/fares-cards.aspx"
+        },
+        {
+          "label": "Tampa International Airport ground transportation",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Tampa International Airport FAQ (SkyConnect)",
+          "url": "https://www.tampaairport.com/about-us/airport-faq"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "PSTA 727 Airport Express — Downtown St. Petersburg to TPA",
+      "website": "https://psta.net/routes/route-727/",
+      "locationNote": "Northbound from 2nd Ave NE + Beach Drive in downtown St. Petersburg, via Interstate 275 and the Howard Frankland Bridge",
+      "phone": "(727) 540-1900",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Monday–Sunday: 4:20 AM from 2nd Ave NE + Beach Drive, reaching TPA Rental Car Facility at 4:55 AM. Next bus leaves at 5:35 AM and arrives at 6:10 AM."
+        },
+        {
+          "label": "Service",
+          "value": "Premium, limited-stop express bus service between downtown St. Petersburg and Tampa International Airport. Times may vary with traffic or weather."
+        },
+        {
+          "label": "Airport stop",
+          "value": "Airport Rental Car Center, remote curb. Take the free SkyConnect train to the Main Terminal; SkyConnect operates 24 hours a day, 7 days a week."
+        },
+        {
+          "label": "Fare",
+          "value": "PSTA lists a regular single ride at $2.25 with cash or Flamingo Fares and $2.36 with credit/debit tap-to-pay; reduced fare is $1.10 cash or Flamingo Fares and $1.18 tap-to-pay (as listed on 2026-12-30). Check with PSTA to confirm the fare for express service."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PSTA 727 Airport Express schedule",
+          "url": "https://psta.net/routes/route-727/"
+        },
+        {
+          "label": "PSTA fares",
+          "url": "https://psta.net/rider-info/fares/"
+        },
+        {
+          "label": "Tampa International Airport ground transportation",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Tampa International Airport FAQ (SkyConnect)",
+          "url": "https://www.tampaairport.com/about-us/airport-faq"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "PSTA 300 Airport Express — Ulmerton Park N Ride to TPA",
+      "website": "https://psta.net/services/300-airport-express/",
+      "locationNote": "From Ulmerton Park N Ride at Ulmerton and Starkey Road, via PSTA 34th St Complex Shelter D",
+      "phone": "(727) 540-1900",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Monday–Friday: 5:30 AM from Ulmerton Park N Ride, 5:42 AM at PSTA 34th St Complex Shelter D, reaching TPA Rental Car Facility at 6:02 AM. Next bus leaves Ulmerton Park N Ride at 6:10 AM."
+        },
+        {
+          "label": "Service",
+          "value": "Weekday service only; no weekend trips are listed. PSTA describes the route as running eight trips daily, Monday through Friday. PSTA lists free parking at Ulmerton and Starkey Road (as listed on 2026-12-30). Buses have luggage racks."
+        },
+        {
+          "label": "Airport stop",
+          "value": "Airport Rental Car Center, remote curb. Take the free SkyConnect train to the Main Terminal; SkyConnect operates 24 hours a day, 7 days a week."
+        },
+        {
+          "label": "Fare",
+          "value": "PSTA lists a regular single ride at $2.25 with cash or Flamingo Fares and $2.36 with credit/debit tap-to-pay; reduced fare is $1.10 cash or Flamingo Fares and $1.18 tap-to-pay (as listed on 2026-12-30). Check with PSTA to confirm the fare for express service."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PSTA 300 Airport Express",
+          "url": "https://psta.net/services/300-airport-express/"
+        },
+        {
+          "label": "PSTA fares",
+          "url": "https://psta.net/rider-info/fares/"
+        },
+        {
+          "label": "Tampa International Airport ground transportation",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Tampa International Airport FAQ (SkyConnect)",
+          "url": "https://www.tampaairport.com/about-us/airport-faq"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "TPA taxis — Yellow Cab",
+      "website": "https://www.tampaairport.com/ground-transportation",
+      "locationNote": "Airport pickup at the curbside outside the Baggage Claim Level, Ground Transportation Areas Red 1 and Blue 2; contact Yellow Cab for other trips",
+      "phone": "(813) 253-0121",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Taxi fares listed by TPA: $3.50 for the first 1/5 of a mile or part thereof, plus $2.85 per mile. Minimum fee from the airport $22; flat rate $40 from the airport to downtown Tampa and the cruise terminal (as listed on 2026-12-30)."
+        },
+        {
+          "label": "Booking",
+          "value": "TPA lists Yellow Cab at (813) 253-0121 for more information. The airport page does not list separate overnight hours."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tampa International Airport ground transportation",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Rideshare to TPA — Uber and Lyft",
+      "website": "https://www.tampaairport.com/ground-transportation",
+      "locationNote": "Drop-off at any public access location, including Ticketing, Baggage Claim or the SkyCenter One office building remote curbside",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "TPA says a $6.50 service fee is added to the cost of the fare for guests being picked up at the airport by Lyft or Uber (as listed on 2026-12-30). The airport describes this fee under ride app pickup."
+        },
+        {
+          "label": "Airport pickup",
+          "value": "Red Express Curbside, Blue Express Curbside, or the SkyCenter One office building remote curbside"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tampa International Airport ground transportation",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "GO Airport Shuttle — private prearranged rides",
+      "website": "https://gowithus.com/airports/tampa-international-airport-tpa/",
+      "locationNote": "Door-to-door private transportation in the Tampa Bay area",
+      "phone": "773-363-0001",
+      "hours": "Available 24/7, including early flights (per the operator)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Private transfers starting at $136; SUVs from $222; private vans for groups from $290. All taxes, fees and gratuity included, with no surge pricing (as listed on 2026-12-30)."
+        },
+        {
+          "label": "Booking",
+          "value": "The operator recommends booking in advance to guarantee availability."
+        }
+      ],
+      "sources": [
+        {
+          "label": "GO Airport Shuttle — Tampa International Airport",
+          "url": "https://gowithus.com/airports/tampa-international-airport-tpa/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ],
+  "tips": [
+    "HART and PSTA buses stop at the remote curb of the Rental Car Center. Allow time for the free SkyConnect train to the Main Terminal; the airport says SkyConnect runs 24 hours a day with decreased frequency overnight.",
+    "Several HART routes start later on weekends. HART lists New Year's Day, January 1, 2027, as Sunday-level bus service.",
+    "PSTA 300 Airport Express runs Monday through Friday only. From St. Petersburg, PSTA 727 runs daily.",
+    "TPA's remote bag check at the Rental Car Center is available 5:00 AM to 5:00 PM daily, and passengers must check in there at least 90 minutes before departure.",
+    "Before dawn, check HART's and PSTA's current schedules and alerts. PSTA lists a New Year's Eve detour for the 727 Airport Express from 5:15 PM on December 31, 2026 to 1:00 AM on January 1, 2027."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first bus from downtown Tampa to TPA?",
+      "a": "On Wednesday, January 6, 2027, HART Route 30 leaves Marion Transit Center at 4:30 AM and reaches Airport Rental Car Center at 5:01 AM. HART Route 10 leaves Marion Transit Center at 5:00 AM and arrives at 5:20 AM."
+    },
+    {
+      "q": "Can I take a bus from St. Petersburg to TPA before dawn?",
+      "a": "Yes. PSTA 727 Airport Express leaves 2nd Ave NE + Beach Drive at 4:20 AM Monday through Sunday and reaches TPA Rental Car Facility at 4:55 AM."
+    },
+    {
+      "q": "Is SkyConnect open before dawn at Tampa airport?",
+      "a": "Yes. Tampa International Airport says SkyConnect operates 24 hours a day, 7 days a week, with decreased frequency during overnight hours."
+    }
+  ]
+}
