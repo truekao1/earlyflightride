@@ -1,0 +1,344 @@
+{
+  "city": "Riverside",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "riverside",
+  "lastUpdated": "2026-12-31",
+  "metaDescription": "Getting to Ontario International Airport (ONT) in the Riverside–San Bernardino area for early flights: first Omnitrans buses from Pomona, Fontana and Rancho Cucamonga, plus taxis, private cars and hotel shuttles.",
+  "intro": "This page covers Riverside, San Bernardino, Ontario and the rest of the Inland Empire, using Ontario International Airport (ONT). The earliest weekday bus, Omnitrans Route 61, leaves Pomona Transit Center at 3:55 AM and reaches Terminal 2 at 4:27 AM. Taxis and prearranged private rides are alternatives before buses start and on weekend mornings, when the first buses leave later. Checked on December 31, 2026.",
+  "listings": [
+    {
+      "name": "Omnitrans Route 61 — eastbound from Pomona",
+      "website": "https://omnitrans.org/routes/route-61/",
+      "locationNote": "From Pomona Transit Center along Holt Boulevard to Ontario Airport Terminal 2 and Terminal 4",
+      "phone": "1 (800) 966-6428",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Monday–Friday: 3:55 AM from Pomona Transit Center; arrives Terminal 2 at 4:27 AM and Terminal 4 at 4:28 AM. Saturday: 5:20 AM from Pomona Transit Center; Terminal 2 at 5:54 AM, Terminal 4 at 5:55 AM. Sunday: 5:00 AM from Pomona Transit Center; Terminal 2 at 5:31 AM, Terminal 4 at 5:32 AM. Per the August 2026 timetable."
+        },
+        {
+          "label": "Second trip",
+          "value": "Monday–Friday: 4:30 AM from Pomona Transit Center; Terminal 2 at 5:04 AM, Terminal 4 at 5:05 AM."
+        },
+        {
+          "label": "Fare",
+          "value": "Full fare $2.00 single ride; $6.00 1-day pass (as listed on 2026-12-31)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Omnitrans Route 61 map and schedule",
+          "url": "https://omnitrans.org/routes/route-61/"
+        },
+        {
+          "label": "Omnitrans fares",
+          "url": "https://omnitrans.org/fares/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Omnitrans Route 61 — westbound from Fontana and Ontario Mills",
+      "website": "https://omnitrans.org/routes/route-61/",
+      "locationNote": "From Fontana Metrolink Transit Center via Ontario Mills Mall to Ontario Airport Terminal 2 and Terminal 4",
+      "phone": "1 (800) 966-6428",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Monday–Friday: 4:05 AM from Fontana Metrolink Transit Center and 4:33–4:34 AM at Ontario Mills Mall; arrives Terminal 2 at 4:45 AM and Terminal 4 at 4:46 AM. Saturday: 4:40 AM from Fontana Metrolink Transit Center; Terminal 2 at 5:22 AM, Terminal 4 at 5:23 AM. Sunday: 5:01 AM from Fontana Metrolink Transit Center; Terminal 2 at 5:40 AM, Terminal 4 at 5:41 AM. Per the August 2026 timetable."
+        },
+        {
+          "label": "Fare",
+          "value": "Full fare $2.00 single ride; $6.00 1-day pass (as listed on 2026-12-31)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Omnitrans Route 61 map and schedule",
+          "url": "https://omnitrans.org/routes/route-61/"
+        },
+        {
+          "label": "Omnitrans fares",
+          "url": "https://omnitrans.org/fares/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Omnitrans ONT Connect (Route 380) — from Rancho Cucamonga",
+      "website": "https://omnitrans.org/routes/ontconnect/",
+      "locationNote": "Non-stop shuttle from Rancho Cucamonga Metrolink to Ontario Airport Terminal 2",
+      "phone": "1 (800) 966-6428",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Monday–Friday: 4:18 AM from Rancho Cucamonga Metrolink, arriving at Terminal 2 at 4:33 AM. Saturday and Sunday: 7:10 AM from Rancho Cucamonga Metrolink, arriving at Terminal 2 at 7:27 AM."
+        },
+        {
+          "label": "Second trip",
+          "value": "Monday–Friday: 5:18 AM from Rancho Cucamonga Metrolink, arriving at Terminal 2 at 5:33 AM."
+        },
+        {
+          "label": "Fare",
+          "value": "$2 per ride, or free transfer from Metrolink (as listed on 2026-12-31)."
+        },
+        {
+          "label": "Frequency",
+          "value": "Omnitrans lists service 7 days a week: every 35–60 minutes, and every 60 minutes on Saturdays and Sundays."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Omnitrans ONT Connect schedule",
+          "url": "https://omnitrans.org/routes/ontconnect/"
+        },
+        {
+          "label": "Omnitrans ONTConnect service page",
+          "url": "https://omnitrans.org/ontconnect/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Bell Cab — Ontario Airport taxi",
+      "website": "https://www.flyontario.com/to-from-airport/parking-transport/commercial-vehicle-service",
+      "locationNote": "Ontario International Airport's only partner taxi company; dispatch by phone for pickups. Airport taxi ranks are in front of every terminal on the outer island.",
+      "phone": "(909) 884-1111",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Taxi prices vary by location, destination and timing; contact the taxi company for rates."
+        },
+        {
+          "label": "Accessibility",
+          "value": "The airport states that airport taxis are not wheelchair accessible."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ontario International Airport commercial vehicle services",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/commercial-vehicle-service"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "GO Airport Shuttle — Ontario Airport",
+      "website": "https://gowithus.com/airports/ontario-airport-ont/",
+      "locationNote": "Door-to-door private car and direct shuttle van service to and from Ontario International Airport",
+      "phone": "773-363-0001",
+      "hours": "24/7, including early flights (per the operator)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Private car service starts at $93 for a sedan seating up to 3 passengers; Direct Shuttle vans start at $131 and seat up to 7. Upfront pricing with no surge fees (as listed on 2026-12-31)."
+        },
+        {
+          "label": "Booking",
+          "value": "The operator says booking in advance helps ensure the ride is ready. Live flight tracking is included on all rides."
+        }
+      ],
+      "sources": [
+        {
+          "label": "GO Airport Shuttle — Ontario Airport",
+          "url": "https://gowithus.com/airports/ontario-airport-ont/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Perfect Transportation — Riverside",
+      "website": "https://ptlexecutive.com/",
+      "locationNote": "Riverside-based executive car and limousine service to Southern California airports, including Ontario (ONT)",
+      "phone": "800-951-3017",
+      "hours": "24 hours a day, every day, including holidays (per the operator)",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Executive car and limousine transportation to LAX, Ontario (ONT), John Wayne (SNA) and Long Beach (LGB). Listed by Ontario International Airport among limousine companies serving the airport."
+        },
+        {
+          "label": "Fare",
+          "value": "The operator advertises upfront pricing but does not publish a fare amount on its home page."
+        },
+        {
+          "label": "Booking",
+          "value": "Ontario International Airport says advance reservations are required for limousine trips to ONT."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perfect Transportation website",
+          "url": "https://ptlexecutive.com/"
+        },
+        {
+          "label": "Ontario International Airport commercial vehicle services",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/commercial-vehicle-service"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Best-VIP — chauffeured service",
+      "website": "https://www.best-vip.com/",
+      "locationNote": "Chauffeured transportation from Orange County and surrounding areas, including Ontario International Airport (ONT)",
+      "phone": "866-323-2378",
+      "hours": "24/7/365 (per the operator)",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Chauffeured airport transportation, including service for Ontario International Airport. Listed by Ontario International Airport among limousine companies serving the airport."
+        },
+        {
+          "label": "Fare",
+          "value": "No fare amount published on the pages checked."
+        },
+        {
+          "label": "Booking",
+          "value": "Ontario International Airport says advance reservations are required for limousine trips to ONT."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Best-VIP website",
+          "url": "https://www.best-vip.com/"
+        },
+        {
+          "label": "Ontario International Airport commercial vehicle services",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/commercial-vehicle-service"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "24-7 Ride — from Riverside",
+      "website": "https://247ride.com/shuttles/riverside-airport-shuttle/",
+      "locationNote": "Private rides from homes, offices and hotels in Riverside to Ontario Airport and other Southern California airports",
+      "phone": "(888) 700-1222",
+      "hours": "Around the clock (per the operator)",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Fare is quoted before booking is confirmed. The operator says no additional taxes, fuel surcharges or miscellaneous fees are added at checkout (as listed on 2026-12-31)."
+        },
+        {
+          "label": "Car seats",
+          "value": "Toddler, infant and booster seats available; add them when booking."
+        }
+      ],
+      "sources": [
+        {
+          "label": "24-7 Ride — Riverside airport shuttle",
+          "url": "https://247ride.com/shuttles/riverside-airport-shuttle/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "SuperShuttle / ExecuCar — Ontario Airport",
+      "website": "https://www.supershuttle.com/airports/ont-airport-ontario/",
+      "locationNote": "Prearranged private pickup from home, hotel or office to Ontario International Airport",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Black car sedan, SUV and private van service to and from Ontario International Airport."
+        },
+        {
+          "label": "Fare",
+          "value": "Upfront pricing; no fixed fare amount is published on the airport page."
+        },
+        {
+          "label": "Booking",
+          "value": "Advance booking is recommended, especially for early morning flights. The booking locks in the pickup time."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SuperShuttle — Ontario Airport",
+          "url": "https://www.supershuttle.com/airports/ont-airport-ontario/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Prime Time Rideshare — prearranged airport rides",
+      "website": "https://www.primetimerideshare.com/",
+      "locationNote": "One of the rideshare providers listed by Ontario International Airport",
+      "phone": "(844) 466-7654",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Prearranged airport rides in Express, Express SUV, Express Plus, Executive Sedan and Executive SUV vehicles."
+        },
+        {
+          "label": "Fare",
+          "value": "No-surge pricing; the operator says the fare shown is the fare paid (as listed on 2026-12-31)."
+        },
+        {
+          "label": "Booking",
+          "value": "Rides can be reserved ahead of time."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Prime Time Rideshare website",
+          "url": "https://www.primetimerideshare.com/"
+        },
+        {
+          "label": "Ontario International Airport commercial vehicle services",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/commercial-vehicle-service"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Ontario Airport Inn — guest airport shuttle",
+      "website": "https://ontarioairportinn.com/airport/",
+      "locationNote": "Courtesy shuttle for guests of Ontario Airport Inn",
+      "phone": "909-983-3600",
+      "hours": "Shuttle available 24/7; hotel departures by appointment on the half hour",
+      "facts": [
+        {
+          "label": "Fare",
+          "value": "Complimentary shuttle service for hotel guests (as listed on 2026-12-31)."
+        },
+        {
+          "label": "Booking",
+          "value": "Guests can schedule their departure at check-in. Ontario International Airport recommends arranging hotel transportation 72 hours in advance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ontario Airport Inn — airport shuttle",
+          "url": "https://ontarioairportinn.com/airport/"
+        },
+        {
+          "label": "Ontario International Airport shuttles",
+          "url": "https://flyontario.com/to-from-airport/parking-transport/shuttles"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ],
+  "tips": [
+    "Weekend bus service starts later. On Saturday and Sunday, the first ONT Connect shuttle from Rancho Cucamonga Metrolink to ONT leaves at 7:10 AM.",
+    "Ontario International Airport recommends arranging hotel courtesy shuttles 72 hours in advance.",
+    "Limousine trips to Ontario International Airport require advance reservations with the limousine operator.",
+    "Check Omnitrans service alerts and holiday schedules before traveling."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first bus to Ontario International Airport?",
+      "a": "On Monday–Friday, Omnitrans Route 61 leaves Pomona Transit Center at 3:55 AM and reaches Terminal 2 at 4:27 AM. From Fontana Metrolink Transit Center, the first weekday Route 61 leaves at 4:05 AM and reaches Terminal 2 at 4:45 AM."
+    },
+    {
+      "q": "Which taxi company serves Ontario International Airport?",
+      "a": "Ontario International Airport partners only with Bell Cab. Bell Cab's dispatch number is (909) 884-1111."
+    },
+    {
+      "q": "How do I get a ride to ONT from Riverside before dawn?",
+      "a": "Book a taxi or private car ahead of time. Bell Cab serves the airport, and Perfect Transportation (based in Riverside) and 24-7 Ride both say they operate around the clock."
+    }
+  ]
+}
