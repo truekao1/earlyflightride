@@ -1,0 +1,354 @@
+{
+  "city": "San Diego",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "san-diego",
+  "lastUpdated": "2027-01-01",
+  "metaDescription": "Getting to San Diego International Airport (SAN) for early flights: MTS Route 992 reaches Terminal 1 at 4:34 AM daily, plus the free Flyer from Old Town, overnight buses, taxis and shuttles.",
+  "intro": "This page covers early-morning trips to San Diego International Airport (SAN). Every day, the first MTS Route 992 leaves 4th Av. & Broadway in downtown at 4:21 AM and reaches Terminal 1 at 4:34 AM. The first free San Diego Flyer leaves Old Town Transit Center at 4:50 AM. For earlier trips, the airport lists taxi companies, rideshare and shuttles for hire. Checked on January 1, 2027.",
+  "listings": [
+    {
+      "name": "MTS Route 992 — downtown San Diego to the airport",
+      "website": "https://www.sdmts.com/sites/default/files/routes/pdf/992.pdf",
+      "locationNote": "From 4th Av. & Broadway via America Plaza / Santa Fe Depot (Broadway & Kettner Bl.) to Terminal 1 and Terminal 2, 2nd Level Departures",
+      "phone": "619-233-3004",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Everyday: 4:21 AM from 4th Av. & Broadway; 4:26 AM at America Plaza / Santa Fe Depot; 4:34 AM at Terminal 1 and 4:38 AM at Terminal 2. Per the timetable effective September 6, 2026."
+        },
+        {
+          "label": "Following trips",
+          "value": "Everyday: 4:35 AM and 4:50 AM from 4th Av. & Broadway, reaching Terminal 1 at 4:48 AM and 5:03 AM respectively. The 5:05 AM bus reaches Terminal 1 at 5:18 AM."
+        },
+        {
+          "label": "Fare",
+          "value": "MTS Bus one-way: adult $3; PRONTO LIFE $2.50; reduced fare $1.50 (as listed on 2027-01-01). PRONTO one-way fares include unlimited transfers for two hours."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MTS Route 992 timetable",
+          "url": "https://www.sdmts.com/sites/default/files/routes/pdf/992.pdf"
+        },
+        {
+          "label": "MTS fare chart",
+          "url": "https://www.sdmts.com/fares/fare-chart"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "San Diego Flyer — free shuttle from Old Town Transit Center",
+      "website": "https://www.san.org/before-you-go-travel-tips/public-transportation/",
+      "locationNote": "From Old Town Transit Center to San Diego International Airport Terminal 1 and Terminal 2",
+      "phone": "619-694-7427",
+      "facts": [
+        {
+          "label": "First trip",
+          "value": "Daily: 4:50 AM from Old Town Station; arrives Terminal 1 at 5:05 AM and Terminal 2 at 5:10 AM. Per the Flyer schedule PDF linked from the airport's public transportation page."
+        },
+        {
+          "label": "Following trips",
+          "value": "Daily: 5:10 AM, 5:30 AM and 5:50 AM from Old Town Station; Terminal 1 at 5:25 AM, 5:45 AM and 6:05 AM respectively."
+        },
+        {
+          "label": "Fare",
+          "value": "Free (as listed on 2027-01-01)."
+        },
+        {
+          "label": "Service",
+          "value": "ADA accessible, with air conditioning and luggage racks. Stops at Terminal transportation islands."
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Diego Flyer schedule",
+          "url": "https://www.san.org/wp-content/uploads/2025/09/July-2024-SD-Flyer-Schedule.pdf"
+        },
+        {
+          "label": "SAN public transportation",
+          "url": "https://www.san.org/before-you-go-travel-tips/public-transportation/"
+        },
+        {
+          "label": "SAN airport courtesy shuttles",
+          "url": "https://www.san.org/before-you-go-travel-tips/courtesy-shuttles/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "MTS Route 910 — overnight bus from San Ysidro to downtown",
+      "website": "https://www.sdmts.com/sites/default/files/routes/pdf/910.pdf",
+      "locationNote": "From San Ysidro Transit Center via Iris Ave, Palomar St., 24th St., 12th & Imperial and City College to Santa Fe Depot; transfer to Route 992 for the airport",
+      "phone": "619-233-3004",
+      "facts": [
+        {
+          "label": "Connection to the first airport bus",
+          "value": "Everyday: 2:57 AM from San Ysidro Transit Center; 3:25 AM at 24th St.; 3:38 AM at 12th & Imperial; arrives Santa Fe Depot at 3:54 AM. The first Route 992 leaves America Plaza / Santa Fe Depot at 4:26 AM. Per the timetable effective June 7, 2026."
+        },
+        {
+          "label": "Following trips",
+          "value": "Everyday: 3:22 AM from San Ysidro Transit Center, arriving Santa Fe Depot at 4:19 AM; 3:42 AM from San Ysidro Transit Center, arriving Santa Fe Depot at 4:39 AM."
+        },
+        {
+          "label": "Fare",
+          "value": "MTS Bus one-way: adult $3; PRONTO LIFE $2.50; reduced fare $1.50 (as listed on 2027-01-01). PRONTO one-way fares include unlimited transfers for two hours."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MTS Route 910 timetable",
+          "url": "https://www.sdmts.com/sites/default/files/routes/pdf/910.pdf"
+        },
+        {
+          "label": "MTS Route 992 timetable",
+          "url": "https://www.sdmts.com/sites/default/files/routes/pdf/992.pdf"
+        },
+        {
+          "label": "SAN public transportation",
+          "url": "https://www.san.org/before-you-go-travel-tips/public-transportation/"
+        },
+        {
+          "label": "MTS fare chart",
+          "url": "https://www.sdmts.com/fares/fare-chart"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Yellow Radio Service — taxi",
+      "website": "https://www.san.org/before-you-go-travel-tips/ride-services/",
+      "locationNote": "Company address listed by the airport: 3473 Kurtz St., San Diego",
+      "phone": "(619) 444-4444",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Taxi company listed on San Diego International Airport's Ride Services page."
+        },
+        {
+          "label": "Payment",
+          "value": "All major credit cards accepted."
+        },
+        {
+          "label": "Other phone",
+          "value": "Additional phone listed by the airport: 858.444.4444."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "American Radio Service — taxi",
+      "website": "https://www.san.org/before-you-go-travel-tips/ride-services/",
+      "locationNote": "Company address listed by the airport: 433 10th Ave., San Diego",
+      "phone": "(619) 234-1111",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Taxi company listed on San Diego International Airport's Ride Services page."
+        },
+        {
+          "label": "Payment",
+          "value": "All major credit cards upon request."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Orange Radio Service — taxi",
+      "website": "https://www.san.org/before-you-go-travel-tips/ride-services/",
+      "locationNote": "Company address listed by the airport: 3911 Pacific Hwy. #208, San Diego",
+      "phone": "(619) 223-5555",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Taxi company listed on San Diego International Airport's Ride Services page."
+        },
+        {
+          "label": "Payment",
+          "value": "All major credit cards upon request."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "San Diego Dispatch — taxi",
+      "website": "https://www.san.org/before-you-go-travel-tips/ride-services/",
+      "locationNote": "Company address listed by the airport: 3485 Kurtz St., San Diego",
+      "phone": "(619) 226-8294",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Taxi company listed on San Diego International Airport's Ride Services page."
+        },
+        {
+          "label": "Payment",
+          "value": "Major credit cards upon request."
+        },
+        {
+          "label": "Other phone",
+          "value": "Additional phone listed by the airport: 800.368.2947."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "USA Radio Dispatch — taxi",
+      "website": "https://www.san.org/before-you-go-travel-tips/ride-services/",
+      "locationNote": "Company address listed by the airport: 2660 Imperial Ave., San Diego",
+      "phone": "(619) 231-1144",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Taxi company listed on San Diego International Airport's Ride Services page."
+        },
+        {
+          "label": "Payment",
+          "value": "All major cards upon request."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Uber, Lyft, Wingz and PrimeTime — rideshare",
+      "website": "https://www.san.org/before-you-go-travel-tips/ride-services/",
+      "locationNote": "Curbside drop-off at San Diego International Airport Terminals 1 and 2",
+      "phone": null,
+      "facts": [
+        {
+          "label": "Service",
+          "value": "The airport lists Uber, Lyft, Wingz and PrimeTime as authorized rideshare companies. Travelers can be dropped off curbside at both Terminal 1 and Terminal 2."
+        },
+        {
+          "label": "Airport pickup",
+          "value": "Terminal 1: use the pedestrian crosswalk after exiting baggage claim. Terminal 2: use the main crosswalk to Transportation Plaza; rideshare pickup is in the second lane."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Sea Breeze Shuttle",
+      "website": "https://seabreezeshuttle.com/",
+      "locationNote": "Airport shuttle for hire listed by San Diego International Airport; serves San Diego",
+      "phone": "(619) 204-5744",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Listed by the airport under Shuttles for Hire. The operator offers charter services for groups, including airport transfers."
+        },
+        {
+          "label": "Booking",
+          "value": "The airport recommends coordinating with the shuttle company in advance; policies, services and rates may vary."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        },
+        {
+          "label": "Sea Breeze Shuttle website",
+          "url": "https://seabreezeshuttle.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "San Diego Direct Coronado Livery",
+      "website": "https://www.san.org/before-you-go-travel-tips/ride-services/",
+      "locationNote": "Airport shuttle for hire listed by San Diego International Airport",
+      "phone": "(619) 542-1924",
+      "facts": [
+        {
+          "label": "Service",
+          "value": "Listed by the airport under Shuttles for Hire."
+        },
+        {
+          "label": "Booking",
+          "value": "The airport recommends coordinating with the shuttle company in advance; policies, services and rates may vary."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Hotel and motel courtesy shuttles to and from SAN",
+      "website": "https://www.san.org/before-you-go-travel-tips/ride-services/",
+      "locationNote": "Airport transportation islands outside Terminal 1 and Terminal 2 at San Diego International Airport",
+      "phone": null,
+      "facts": [
+        {
+          "label": "Airport pickup",
+          "value": "Hotel and motel shuttle service is provided at the designated Transportation Islands outside Terminal 1 and Terminal 2."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAN airport ride services",
+          "url": "https://www.san.org/before-you-go-travel-tips/ride-services/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ],
+  "tips": [
+    "The Trolley does not stop at San Diego International Airport. Connect to the airport with MTS Route 992 or the San Diego Flyer.",
+    "The airport's public transportation page describes Route 992 as operating from 4:15 AM, while the MTS timetable effective September 6, 2026 shows the first departure at 4:21 AM from 4th Av. & Broadway. Check the MTS timetable before traveling.",
+    "Use only rides you have requested or that the taxi customer service representative has arranged. The airport says soliciting by drivers is not allowed on airport property."
+  ],
+  "faqs": [
+    {
+      "q": "What time is the first bus to San Diego International Airport?",
+      "a": "Every day, MTS Route 992 leaves 4th Av. & Broadway at 4:21 AM and America Plaza / Santa Fe Depot at 4:26 AM. It reaches Terminal 1 at 4:34 AM and Terminal 2 at 4:38 AM."
+    },
+    {
+      "q": "Is there a free shuttle to San Diego International Airport?",
+      "a": "Yes. The free San Diego Flyer runs daily from Old Town Transit Center to Terminals 1 and 2. Its schedule shows the first departure at 4:50 AM, arriving at Terminal 1 at 5:05 AM (as listed on 2027-01-01)."
+    },
+    {
+      "q": "Which taxi companies serve San Diego International Airport?",
+      "a": "San Diego International Airport lists Yellow Radio Service, American Radio Service, Orange Radio Service, San Diego Dispatch and USA Radio Dispatch as taxi companies."
+    }
+  ]
+}
